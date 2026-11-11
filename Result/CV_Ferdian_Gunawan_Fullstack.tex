@@ -1,0 +1,202 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage[a4paper,left=0.55in,right=0.55in,top=0.38in,bottom=0.38in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage[hidelinks,pdfencoding=auto,psdextra]{hyperref}
+
+% Clean Professional Color Palette (Deep Tech Slate Blue Accent)
+\definecolor{primary}{RGB}{12, 74, 110}        % Deep Tech Slate / Cyan Accent
+\definecolor{darkgray}{RGB}{30, 30, 30}
+\definecolor{textgray}{RGB}{50, 50, 50}
+\definecolor{linegray}{RGB}{180, 180, 180}
+\definecolor{linkblue}{RGB}{0, 95, 160}
+
+\color{darkgray}
+
+% PDF Metadata for ATS Scanning
+\hypersetup{
+    pdftitle={Ferdian Gunawan - Fullstack Engineer Resume},
+    pdfauthor={Ferdian Gunawan},
+    pdfsubject={Fullstack Engineer - Mobile Applications, Backend Systems, and Web Development},
+    pdfkeywords={Fullstack Engineer, Senior Software Engineer, Next.js, React, Vue.js, Nuxt.js, TypeScript, Flutter, Dart, iOS, Swift, Android, Kotlin, MethodChannel, Go, Golang, Node.js, Laravel, PHP, RESTful APIs, WebSockets, PostgreSQL, MySQL, Redis, Supabase, Firebase, AWS Amplify, Cognito, Offline-First, Transactional Sync, Docker, CI/CD, GitHub Actions, Codemagic, Sentry, Crashlytics, Point of Sale, POS, E-Commerce, Kick Avenue, Smartven, Garapin, United Tractors}
+}
+
+% Section Title Formatting
+\titleformat{\section}
+  {\large\bfseries\color{primary}\uppercase}
+  {}{0em}
+  {}[\vspace{-0.35em}\rule{\textwidth}{0.85pt}\vspace{-0.35em}]
+
+\titlespacing*{\section}{0pt}{4.0pt}{1.8pt}
+
+% Bullet List Formatting
+\setlist[itemize]{
+  leftmargin=1.15em,
+  labelsep=0.45em,
+  itemsep=0.7pt,
+  parsep=0pt,
+  topsep=0.4pt,
+  partopsep=0pt
+}
+\renewcommand{\labelitemi}{\small\textbullet}
+
+\begin{document}
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%   HEADER
+%----------------------------------------------------------------------------------------
+\begin{center}
+    {\Huge \textbf{\color{primary}FERDIAN GUNAWAN}}\\[0.20em]
+    {\large \textbf{Fullstack Engineer}}\\[0.30em]
+    \small
+    Jakarta, Indonesia \enspace$\bullet$\enspace 
+    (+62) 856-786-3202 \enspace$\bullet$\enspace 
+    \href{mailto:ferdiangunawan18@gmail.com}{\color{linkblue}ferdiangunawan18@gmail.com}\\[0.18em]
+    \href{https://linkedin.com/in/ferdiangunawan}{\color{linkblue}linkedin.com/in/ferdiangunawan} \enspace$\bullet$\enspace 
+    \href{https://github.com/ferdiangunawan}{\color{linkblue}github.com/ferdiangunawan}
+\end{center}
+\vspace{-0.75em}
+
+%----------------------------------------------------------------------------------------
+%   PROFESSIONAL SUMMARY
+%----------------------------------------------------------------------------------------
+\section{Professional Summary}
+\small
+\textbf{Fullstack Engineer with 6+ years of production experience}, focused on \textbf{Flutter mobile applications and backend development} with \textbf{Laravel, Go, and Node.js}. Builds e-commerce, merchant POS, and enterprise applications, with experience in mobile architecture, API integration, database queries, and production support. Additional web development experience with \textbf{Next.js, React, Vue.js, and Nuxt.js}. At Kick Avenue, primarily develops mobile and backend systems, with supporting contributions to the Next.js storefront.
+
+%----------------------------------------------------------------------------------------
+%   CORE TECHNICAL COMPETENCIES
+%----------------------------------------------------------------------------------------
+\section{Core Technical Competencies}
+\small
+\begin{itemize}[leftmargin=0em,label={}]
+    \item \textbf{Mobile Client Architecture:} Flutter, Dart, Bloc, Riverpod, Swift (iOS), Kotlin (Android), MethodChannel, Offline Sync.
+    \item \textbf{Backend \& API Systems:} Go (Golang), Node.js (NestJS, Express, Fastify), Laravel (PHP), RESTful APIs, WebSockets, JSON Schemas.
+    \item \textbf{Databases \& Data Stores:} PostgreSQL, MySQL, Redis (Caching \& Queuing), Supabase, Firebase / Firestore, Query Tuning.
+    \item \textbf{Web Frontend Engineering:} Next.js (App Router, SSR), React, Vue.js, Nuxt.js, TypeScript, Tailwind CSS, PWAs.
+    \item \textbf{Cloud, DevOps \& Quality:} AWS (Amplify, Cognito, S3), Docker, CI/CD (GitHub Actions, Codemagic, Xcode Cloud), Sentry.
+    \item \textbf{AI Tooling \& Automation:} Retrieval-Augmented Generation (RAG), n8n, Model Context Protocol (MCP), Automated Code Reviews.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   WORK EXPERIENCE (PAGE 1)
+%----------------------------------------------------------------------------------------
+\section{Work Experience}
+\small
+
+\noindent\textbf{Kick Avenue} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Fullstack Engineer} \hfill \textit{Aug 2025 --- Present}
+\begin{itemize}
+    \item Led the \textbf{Flutter app revamp and refactoring}, including architecture and technical decisions for the Pok\'emon card scanner feature; improved mobile checkout journeys using GA4 funnel analysis.
+    \item Reduced mobile app size from approximately \textbf{119 MB to 68 MB} through asset audits and Android R8 shrinking; fixed memory leaks and scrolling issues, sustaining a \textbf{99.9\%+ crash-free rate}; automated mobile releases with \textbf{Codemagic, Xcode Cloud, and Shorebird}.
+    \item Contributed to \textbf{Laravel and Go backend services}, co-designing JSON API schemas and optimizing SQL/ORM queries to reduce payload over-fetching and lower API latency by \textbf{35\%}.
+    \item Integrated \textbf{AWS Cognito}, \textbf{AWS Amplify}, and OAuth providers across mobile clients and backend session handlers, with shared authentication flows for the Next.js storefront.
+    \item Diagnosed production incidents escalated by Operations, Finance, and Customer Support; wrote and executed database remediation scripts to resolve transactional discrepancies.
+    \item Contributed to \textbf{Next.js} storefront and checkout improvements; built contextual install banners and deep links into the mobile app, expanding weekly web-to-app customer acquisition \textbf{3x in six weeks}.
+\end{itemize}
+
+\vspace{0.15em}
+\noindent\textbf{RSM Medical} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Lead Systems Consultant (Contract)} \hfill \textit{May 2025 --- Aug 2025}
+\begin{itemize}
+    \item \textbf{B2B Distribution Platform \& Inventory APIs:} Architected an end-to-end medical distribution platform comprising a \textbf{Next.js} administrative portal, \textbf{PostgreSQL} schemas for real-time warehouse inventory tracking, and client B2B ordering apps.
+    \item Built portfolio projects using \textbf{Go (Golang)}, \textbf{retrieval-augmented generation (RAG)}, and \textbf{n8n} workflow automation.
+\end{itemize}
+
+\vspace{0.15em}
+\noindent\textbf{Dealls (YC W22)} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Mobile Engineer} \hfill \textit{Jan 2023 --- May 2025}
+\begin{itemize}
+    \item Developed \textbf{Flutter mobile features} for Kantorku HRIS and Dealls Jobs, including Attendance, Leave, Scheduling, and Mentorship, for \textbf{100K+ users}; completed the Flutter null-safety migration \textbf{2 months ahead of schedule}.
+    \item Automated \textbf{mobile build and release pipelines} with \textbf{Codemagic} and GitHub Actions, reducing release turnaround from \textbf{2 days to under 45 minutes}; integrated \textbf{Firebase Crashlytics and Sentry} for mobile app monitoring.
+\end{itemize}
+
+\vspace{0.15em}
+\noindent\textbf{Majoo Indonesia} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Mobile Engineer --- Merchant POS Solutions} \hfill \textit{Apr 2022 --- Jan 2023}
+\begin{itemize}
+    \item Built \textbf{Flutter POS cashier features} for retail and F\&B merchants, including offline transaction queuing and synchronization with backend APIs when connectivity resumed.
+    \item Resolved Bluetooth and socket communication issues with thermal receipt printers through native \textbf{MethodChannel} integrations.
+    \item Migrated the legacy Android codebase to \textbf{Flutter with iOS support}, \textbf{cutting maintenance overhead by 50\%}; built a reusable mobile component library for 10-inch tablets and phones.
+\end{itemize}
+
+\newpage
+
+%----------------------------------------------------------------------------------------
+%   WORK EXPERIENCE CONTINUED (PAGE 2)
+%----------------------------------------------------------------------------------------
+\section{Work Experience (Continued)}
+\small
+
+\noindent\textbf{Smartven} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Fullstack / Web Engineer (Vue.js, Nuxt.js \& Flutter)} \hfill \textit{Jan 2022 --- Apr 2022}
+\begin{itemize}
+    \item \textbf{Smart Vending Web Portals \& Kiosks (Vue.js, Nuxt.js \& Flutter):} Developed responsive management web portals and unattended kiosk client applications using \textbf{Vue.js}, \textbf{Nuxt.js (SSR)}, and \textbf{Flutter Web} for smart retail vending machines.
+    \item Contributed to \textbf{Laravel and NestJS backend development} for the smart vending platform.
+    \item \textbf{Resilient Offline Caching \& Network Fault Tolerance:} Engineered service worker caching, local state queuing, and fault-tolerant retry logic across Vue/Nuxt web apps and Flutter kiosks to ensure uninterrupted vending operations and local payment processing during intermittent connectivity.
+    \item \textbf{IoT Controller \& Real-Time Telemetry APIs:} Integrated Vue/Nuxt dashboard interfaces and kiosk clients with IoT machine controller APIs via \textbf{WebSockets} and REST, streaming real-time inventory levels, dispense verifications, and temperature diagnostics.
+\end{itemize}
+
+\vspace{0.25em}
+\noindent\textbf{Garapin} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Fullstack Engineer (Part-time / Contract)} \hfill \textit{Feb 2020 --- Jan 2023}
+\begin{itemize}
+    \item \textbf{Fullstack Manufacturer E-Commerce (Next.js \& Flutter):} Architected and deployed end-to-end B2B/B2C manufacturer e-commerce web applications using \textbf{Next.js (React)} and mobile apps using \textbf{Flutter}, backed by \textbf{Node.js (Firebase Cloud Functions)}.
+    \item \textbf{Serverless Backend \& Order Pipeline:} Designed serverless Node.js backend functions to handle order creation, automated PDF invoice generation, payment gateway webhooks, and asynchronous multi-vendor notification dispatch.
+    \item \textbf{Database Architecture \& Logistics API Integration:} Structured Firestore document databases with transactional write batches; integrated 3rd-party logistics (JNE, SiCepat) and automated inventory synchronization APIs, \textbf{cutting manual order processing time by 70\%}.
+\end{itemize}
+
+\vspace{0.25em}
+\noindent\textbf{United Tractors} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Research Engineer --- IoT \& Embedded Systems} \hfill \textit{Nov 2019 --- Nov 2021}
+\begin{itemize}
+    \item \textbf{Award-Winning Industrial IoT Fleet Monitoring System:} Researched, designed, and deployed a complete end-to-end heavy equipment telemetry monitoring system combining hardware sensors (\textbf{Arduino}), an ingestion backend (\textbf{Node.js}), and interactive cross-platform dashboards (\textbf{Flutter}). Awarded \textbf{1st Place Winner (INTIM Category)} in the United Tractors Value Innovation Awards.
+    \item \textbf{Real-Time Telemetry Ingestion Pipeline:} Built a resilient \textbf{Node.js} backend pipeline processing live sensor data (engine temperature, hydraulic pressure, vibration, GPS coordinates, fuel rate) streamed over \textbf{MQTT} and HTTP from field machinery.
+    \item \textbf{Diagnostic Operator Dashboards \& Alerting:} Developed mobile and web operator dashboards (\textbf{Flutter}) with interactive time-series charts and automated alert triggers for critical equipment faults, enabling predictive maintenance that reduced unplanned machinery downtime.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   FEATURED PRODUCTS & OPEN SOURCE
+%----------------------------------------------------------------------------------------
+\section{Open Source Packages \& Developer Ecosystem}
+\small
+\begin{itemize}
+    \item \href{https://pub.dev/packages/adaptive_screen_flutter}{\color{linkblue}\textbf{adaptive\_screen\_flutter}} (Pub.dev): Open-source utility package for dynamic screen adaptation and responsive layout scaling across web, mobile, tablet, and desktop viewports.
+    \item \href{https://pub.dev/packages/virtual_keyboard_flutter}{\color{linkblue}\textbf{virtual\_keyboard\_flutter}} (Pub.dev): Configurable on-screen virtual keyboard package tailored for Flutter Web kiosks, POS registers, and embedded touch displays.
+    \item \textbf{Dart Getter (VS Code Marketplace):} Published developer productivity extension automating boilerplate getter and setter generation for Dart and Flutter classes.
+    \item \textbf{Agentic AI Systems (MCP):} Author of \href{https://github.com/ferdiangunawan/debate-agent-mcp}{\color{linkblue}\texttt{debate-agent-mcp}} and \href{https://github.com/ferdiangunawan/rpi-stack}{\color{linkblue}\texttt{rpi-stack}} utilizing Model Context Protocol (MCP) for autonomous code analysis, API contract verification, and test orchestration.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   PRODUCTION PLATFORMS & PORTFOLIO
+%----------------------------------------------------------------------------------------
+\section{Selected Production Platforms}
+\small
+\begin{itemize}
+    \item \textbf{Kick Avenue Marketplace (Mobile, Backend \& Web):} Flutter mobile apps and Laravel/Go backend services for luxury collectibles trading, with additional contributions to the Next.js storefront.
+    \item \textbf{Smartven Vending Management System:} Vue.js / Nuxt.js dashboards and Flutter kiosk applications powering automated unattended retail.
+    \item \textbf{Kantorku HRIS \& Dealls Mobile Apps:} Flutter mobile applications for HRIS and job recruitment, serving \textbf{100K+ active users}.
+    \item \textbf{Majoo Indonesia POS Apps:} Flutter cashier applications for tablets and phones, with iOS support, offline transaction synchronization, and native printer integrations.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   EDUCATION, CERTIFICATIONS & AWARDS
+%----------------------------------------------------------------------------------------
+\section{Education \& Honors}
+\small
+\noindent\textbf{Polytechnic of Astra} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Associate Degree / Diploma in Mechanical Engineering} \hfill \textit{Sep 2016 --- Sep 2019}
+\vspace{0.30em}
+\begin{itemize}
+    \item \textbf{Honors \& Awards:} 1st Place Winner, INTIM Category --- United Tractors Value Innovation Awards (IoT Telemetry System).
+    \item \textbf{Certifications:} Mobile Application Development, Swift iOS Engineering (Dicoding).
+    \item \textbf{Languages:} English (Professional Working Proficiency), Indonesian (Native).
+\end{itemize}
+
+\end{document}

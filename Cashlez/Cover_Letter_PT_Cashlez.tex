@@ -1,0 +1,99 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage[a4paper,left=0.8in,right=0.8in,top=0.7in,bottom=0.7in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks,pdfencoding=auto,psdextra]{hyperref}
+
+% Clean Professional Palette (Navy / Slate)
+\definecolor{primary}{RGB}{12, 65, 128}      % Professional Deep Blue
+\definecolor{darkgray}{RGB}{35, 35, 35}
+\definecolor{linkblue}{RGB}{0, 95, 160}
+
+\color{darkgray}
+
+% PDF Metadata
+\hypersetup{
+    pdftitle={Cover Letter - Ferdian Gunawan - Flutter Developer},
+    pdfauthor={Ferdian Gunawan},
+    pdfsubject={Application for Flutter Developer at PT Cashlez Worldwide Indonesia}
+}
+
+% Bullet List Formatting
+\setlist[itemize]{
+  leftmargin=1.2em,
+  labelsep=0.5em,
+  itemsep=3pt,
+  parsep=0pt,
+  topsep=2pt,
+  partopsep=0pt
+}
+\renewcommand{\labelitemi}{\small\textbullet}
+
+\begin{document}
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%   HEADER
+%----------------------------------------------------------------------------------------
+\begin{center}
+    {\LARGE \textbf{\color{primary}FERDIAN GUNAWAN}}\\[0.25em]
+    {\large \textbf{Senior Software Engineer --- Mobile (Flutter)}}\\[0.35em]
+    \small
+    Jakarta, Indonesia \enspace$\bullet$\enspace 
+    (+62) 856-786-3202 \enspace$\bullet$\enspace 
+    \href{mailto:ferdiangunawan18@gmail.com}{\color{linkblue}ferdiangunawan18@gmail.com}\\[0.2em]
+    \href{https://linkedin.com/in/ferdiangunawan}{\color{linkblue}linkedin.com/in/ferdiangunawan} \enspace$\bullet$\enspace 
+    \href{https://github.com/ferdiangunawan}{\color{linkblue}github.com/ferdiangunawan}
+\end{center}
+
+\vspace{0.2em}
+\noindent\rule{\textwidth}{0.8pt}
+\vspace{0.8em}
+
+%----------------------------------------------------------------------------------------
+%   RECIPIENT & DATE
+%----------------------------------------------------------------------------------------
+\noindent
+\textbf{Date:} 28 October 2026\\[0.3em]
+\textbf{To:} Hiring Team\\
+\textbf{Company:} PT Cashlez Worldwide Indonesia\\
+\textbf{Location:} Central Jakarta, Jakarta\\
+\textbf{Position:} Flutter Developer
+
+\vspace{1.0em}
+
+%----------------------------------------------------------------------------------------
+%   LETTER BODY
+%----------------------------------------------------------------------------------------
+\noindent Dear Cashlez Hiring Team,
+
+\vspace{0.6em}
+I am writing to express my strong interest in the \textbf{Flutter Developer} position at \textbf{PT Cashlez Worldwide Indonesia}. With over 6 years of production experience developing cross-platform mobile applications in Flutter and Dart, my work has centered on architecting merchant Point-of-Sale (POS) systems, optimizing digital payment checkout flows, and bridging native iOS/Android platform capabilities.
+
+\vspace{0.6em}
+Given Cashlez's focus on mPOS hardware, digital payment acceptance, and seamless merchant transactions, my background directly aligns with your operational and technical requirements:
+
+\begin{itemize}
+    \item \textbf{Merchant POS \& Payment Checkout (Majoo Indonesia):} Engineered core POS cashier capabilities for retail and F\&B merchants, including offline-first transaction queuing, multi-register order synchronization, and catalog updates. Diagnosed and resolved critical Bluetooth thermal receipt printer connectivity drops and buffer sync issues via native platform channels, ensuring zero lost transactions during busy cashier rush hours.
+    \item \textbf{High-Volume Checkout \& Native Platform Engineering (Kick Avenue):} Revamped mobile checkout journeys using GA4 funnel telemetry, driving 47\% more shoppers to checkout. Built bidirectional \texttt{MethodChannel} interfaces bridging Flutter with native iOS (Swift) and Android (Kotlin), while managing CI/CD delivery pipelines via Xcode Cloud and maintaining a 99.9\% crash-free session rate.
+    \item \textbf{Architecture, State Management \& Quality:} Experienced in Clean Architecture, BLoC, and Riverpod across multiple production codebases. Directed sound null-safety migrations, built automated deployment pipelines on Codemagic (reducing release cycles from 2 days to under 45 minutes), and published open-source Flutter utility packages on Pub.dev (\texttt{adaptive\_screen\_flutter}, \texttt{virtual\_keyboard\_flutter}).
+\end{itemize}
+
+\vspace{0.6em}
+Digital payment solutions demand rock-solid stability---merchants cannot afford dropped transactions, unhandled socket timeouts, or peripheral printer disconnects during peak checkout hours. I bring hands-on experience solving these exact production challenges, from native SDK debugging and performance profiling to frontline on-call operational triage.
+
+\vspace{0.6em}
+Based in Jakarta, I would welcome the opportunity to discuss how my Flutter experience, merchant POS background, and native iOS/Android integration skills can contribute to Cashlez's fintech products.
+
+\vspace{0.6em}
+Thank you for your time and consideration.
+
+\vspace{1.2em}
+\noindent Sincerely,\\[0.8em]
+\textbf{Ferdian Gunawan}\\
+Senior Software Engineer --- Mobile (Flutter)
+
+\end{document}

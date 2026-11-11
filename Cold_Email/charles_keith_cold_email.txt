@@ -1,0 +1,24 @@
+TO: hr.global@charleskeith.com
+SUBJECT: Mobile App Developer (Flutter / Global E-Commerce Apps) — Ferdian Gunawan
+
+Hi Charles & Keith Talent Team,
+
+I noticed your opening for the Mobile App Developer role supporting your global e-commerce mobile experience. 
+
+Coming from a 2+ year background as Senior Mobile Engineer at Kick Avenue (Indonesia’s premier luxury & sneakers e-commerce marketplace), your tech stack and product mission immediately resonated with me.
+
+What I bring to Charles & Keith's mobile engineering:
+1. Deep E-Commerce Experience: Scaled checkout funnels, loyalty systems, and catalog caching for high-transaction retail buyers.
+2. Cross-Platform & Native Bridging: 6+ years in Flutter/Dart alongside native Swift (iOS) and Kotlin (Android) when custom device APIs or BFF integration are required.
+3. Proven Performance Gains: Achieved a 42% reduction in mobile app download size and maintained 99.9% crash-free sessions across major marketing campaigns.
+
+I would love to explore how my e-commerce mobile background aligns with your roadmap. Are you available for a brief 10-minute introductory call sometime this week?
+
+Resume attached for your review.
+- GitHub: https://github.com/ferdiangunawan
+- LinkedIn: https://linkedin.com/in/ferdiangunawan
+
+Warm regards,
+Ferdian Gunawan
+Senior Mobile Engineer
+WhatsApp: +62 856-786-3202 | ferdiangunawan18@gmail.com

@@ -1,0 +1,24 @@
+TO: contact@appetiser.com.au
+SUBJECT: Senior Flutter Contractor / Mobile Engineer (Remote APAC) — Ferdian Gunawan
+
+Hi Appetiser Leadership Team,
+
+I've long admired Appetiser's track record of shipping award-winning, top-charting mobile apps for global clients out of Melbourne.
+
+I know product studios like Appetiser value senior engineers who can take feature ownership from day one without hand-holding. I am a Senior Flutter & Native Mobile Engineer based in Indonesia (UTC+7, just 3-4 hours behind Melbourne), with 6+ years shipping production iOS and Android apps.
+
+Key highlights:
+- Full-Lifecycle Ownership: Shipped e-commerce marketplaces and POS cashier apps with 99.9% crash-free rates.
+- Native Platform Channels: Expert in writing custom Swift and Kotlin bridging when Flutter plugins fall short (Bluetooth hardware, payment SDKs, deep OS integration).
+- Speed to Market: Modernized CI/CD automation (Fastlane, Codemagic), cutting release deployment from 2 days down to 45 minutes.
+- Pub.dev contributor & VS Code extension author.
+
+Are you currently taking on senior remote Flutter contractors or mobile engineers for your upcoming client sprint pipelines?
+
+I'd be glad to share my portfolio or jump on a quick 10-minute intro chat.
+
+Best,
+Ferdian Gunawan
+Senior Mobile Engineer
+GitHub: https://github.com/ferdiangunawan | LinkedIn: https://linkedin.com/in/ferdiangunawan
+WhatsApp: +62 856-786-3202 | ferdiangunawan18@gmail.com

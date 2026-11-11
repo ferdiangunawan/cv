@@ -1,0 +1,16 @@
+Hi Cashlez Hiring Team,
+
+I am applying for the Flutter Developer role at PT Cashlez Worldwide Indonesia.
+
+With 6+ years of Flutter experience based in Jakarta, my background centers on merchant POS solutions, checkout optimization, and native platform integration:
+
+• Majoo Indonesia: Engineered core POS cashier flows for retail and F&B merchants, handling offline-first transaction sync and debugging critical Bluetooth thermal receipt printer connectivity issues via native platform channels.
+• Kick Avenue: Revamped mobile checkout journeys (+47% shoppers to checkout), engineered bidirectional MethodChannels bridging Flutter with native iOS (Swift) and Android (Kotlin), and sustained 99.9% crash-free sessions.
+• Architecture & Quality: Applied Clean Architecture, BLoC, and Riverpod across multiple codebases, built automated CI/CD pipelines (Codemagic, Xcode Cloud), and authored open-source Flutter packages on Pub.dev.
+
+Given Cashlez's focus on mPOS and digital payment reliability, where seamless transactions and hardware connectivity are essential, I would welcome the opportunity to discuss how my background fits your team.
+
+Best regards,
+Ferdian Gunawan
+Jakarta, Indonesia | (+62) 856-786-3202 | ferdiangunawan18@gmail.com
+linkedin.com/in/ferdiangunawan | github.com/ferdiangunawan

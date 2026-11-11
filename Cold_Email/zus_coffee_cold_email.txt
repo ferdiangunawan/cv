@@ -1,0 +1,24 @@
+TO: recruitment@zuscoffee.com
+SUBJECT: Senior Flutter Engineer (E-Commerce & High-Volume Ordering Apps) — Ferdian Gunawan
+
+Hi ZUS Coffee Tech & Talent Team,
+
+I've been following ZUS Coffee's rapid expansion and tech-driven ordering app across Malaysia and the region. I'm reaching out because I believe my background directly solves the core scaling challenges of high-volume F&B mobile apps.
+
+I am a Senior Mobile Engineer with 6+ years of Flutter/Dart experience. In my recent roles scaling e-commerce and POS ordering systems:
+- Maintained 99.9% crash-free stability across peak checkout traffic.
+- Built native Swift & Kotlin MethodChannels to integrate Bluetooth POS receipt printers, payment flows, and background sync.
+- Cut app bundle size by 42% (using R8/ProGuard & asset pipelines) and reduced release cycles from 2 days to under 45 minutes via automated CI/CD (Fastlane/Codemagic).
+- Active publisher on pub.dev and creator of a VS Code developer tool.
+
+Given your focus on delivering a zero-jank, seamless consumer ordering experience, would you be open to a brief 10-minute chat this week to explore how I could support your Flutter engineering team?
+
+My CV is attached. You can also view my code and open-source packages here:
+- GitHub: https://github.com/ferdiangunawan
+- LinkedIn: https://linkedin.com/in/ferdiangunawan
+
+Best regards,
+Ferdian Gunawan
+Senior Software Engineer (Mobile)
+Jakarta, Indonesia (UTC+7 / same timezone as Malaysia)
+WhatsApp: +62 856-786-3202 | ferdiangunawan18@gmail.com

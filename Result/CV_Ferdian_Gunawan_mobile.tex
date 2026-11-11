@@ -1,0 +1,182 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage[a4paper,left=0.6in,right=0.6in,top=0.48in,bottom=0.48in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[hidelinks,pdfencoding=auto,psdextra]{hyperref}
+
+% Professional color palette
+\definecolor{primary}{RGB}{0, 85, 48}
+\definecolor{darkgray}{RGB}{30, 30, 30}
+\definecolor{textgray}{RGB}{50, 50, 50}
+\definecolor{linegray}{RGB}{180, 180, 180}
+\definecolor{linkblue}{RGB}{0, 95, 160}
+
+\color{darkgray}
+
+% PDF metadata
+\hypersetup{
+    pdftitle={Ferdian Gunawan - Senior Software Engineer (Mobile - Flutter) Resume},
+    pdfauthor={Ferdian Gunawan},
+    pdfsubject={Senior Mobile Engineer - Flutter, Backend Development, and Web Contributions},
+    pdfkeywords={Flutter, Dart, Senior Mobile Engineer, Android, iOS, Swift, Kotlin, MethodChannel, Bloc, Riverpod, CI/CD, Codemagic, Xcode Cloud, Sentry, Crashlytics, Shorebird, Laravel, Go, Node.js, REST APIs, Next.js, TypeScript, POS, E-Commerce}
+}
+
+% Section Title Formatting
+\titleformat{\section}
+  {\large\bfseries\color{primary}\uppercase}
+  {}{0em}
+  {}[\vspace{-0.35em}\rule{\textwidth}{0.85pt}\vspace{-0.35em}]
+
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+
+% Bullet List Formatting
+\setlist[itemize]{
+  leftmargin=1.15em,
+  labelsep=0.45em,
+  itemsep=2pt,
+  parsep=0pt,
+  topsep=2pt,
+  partopsep=0pt
+}
+\renewcommand{\labelitemi}{\small\textbullet}
+
+\begin{document}
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%   HEADER
+%----------------------------------------------------------------------------------------
+\begin{center}
+    {\Huge \textbf{\color{primary}FERDIAN GUNAWAN}}\\[0.20em]
+    {\large \textbf{Senior Software Engineer --- Mobile (Flutter)}}\\[0.30em]
+    \small
+    Jakarta, Indonesia \enspace$\bullet$\enspace 
+    (+62) 856-786-3202 \enspace$\bullet$\enspace 
+    \href{mailto:ferdiangunawan18@gmail.com}{\color{linkblue}ferdiangunawan18@gmail.com}\\[0.18em]
+    \href{https://linkedin.com/in/ferdiangunawan}{\color{linkblue}linkedin.com/in/ferdiangunawan} \enspace$\bullet$\enspace 
+    \href{https://github.com/ferdiangunawan}{\color{linkblue}github.com/ferdiangunawan}
+\end{center}
+\vspace{-0.75em}
+\fontsize{10.5pt}{12.5pt}\selectfont
+\raggedright
+\hyphenpenalty=10000
+
+%----------------------------------------------------------------------------------------
+%   PROFESSIONAL SUMMARY
+%----------------------------------------------------------------------------------------
+\section{Professional Summary}
+\textbf{Senior Mobile Engineer with 6+ years of experience} building Flutter applications for e-commerce, merchant POS, and enterprise SaaS. Leads mobile architecture, native integrations, performance improvements, and release delivery. Contributes to \textbf{Laravel and Go backend services}, with additional \textbf{Next.js} web development experience.
+
+%----------------------------------------------------------------------------------------
+%   CORE TECHNICAL COMPETENCIES
+%----------------------------------------------------------------------------------------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0em,label={}]
+    \item \textbf{Mobile:} Flutter, Dart, Bloc, Riverpod, MVVM, Clean Architecture, offline data synchronization.
+    \item \textbf{Native:} Swift, Kotlin/Java, MethodChannel, Gradle, Android R8, Swift Package Manager.
+    \item \textbf{Quality:} Patrol, unit and widget testing, memory/GPU profiling, Sentry, Firebase Crashlytics.
+    \item \textbf{Delivery:} Codemagic, Xcode Cloud, GitHub Actions, Fastlane, Shorebird OTA updates.
+    \item \textbf{Backend \& Cloud:} Laravel, Go, Node.js, NestJS, REST APIs, SQL, Firebase, AWS Amplify/Cognito.
+    \item \textbf{Web:} Next.js, React, TypeScript.
+    \item \textbf{AI \& Automation:} RAG, n8n, Model Context Protocol (MCP).
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   WORK EXPERIENCE (PAGE 1)
+%----------------------------------------------------------------------------------------
+\section{Work Experience}
+
+\noindent\textbf{Kick Avenue} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Mobile Engineer / Mobile Lead} \hfill \textit{Aug 2025 --- Present}
+\begin{itemize}
+    \item Led the \textbf{Flutter app revamp and architecture}, mentored mobile engineers, and established code review standards.
+    \item Reduced mobile app size from approximately \textbf{119 MB to 68 MB}; fixed memory, storage, rendering, and scrolling issues that caused crashes.
+    \item Led technical decisions for the \textbf{Pok\'emon card scanner}; built Swift/Kotlin \textbf{MethodChannel} bridges for camera scanning.
+    \item Automated mobile builds and releases with \textbf{Codemagic and Xcode Cloud}; delivered \textbf{Shorebird OTA} updates and authored \textbf{Patrol} end-to-end tests.
+    \item Contributed to \textbf{Laravel and Go backend services}, API schemas, and SQL query optimization; integrated \textbf{AWS Amplify/Cognito} authentication across mobile clients and backend sessions.
+    \item Diagnosed production incidents for Operations, Finance, and Customer Support; executed database remediation scripts to resolve transactional discrepancies.
+    \item Contributed to \textbf{Next.js} storefront and checkout improvements, contextual install banners, and deep links into the mobile app.
+\end{itemize}
+
+\vspace{0.18em}
+\noindent\textbf{RSM Medical} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Lead Systems Consultant (Contract)} \hfill \textit{May 2025 --- Aug 2025}
+\begin{itemize}
+    \item Built warehouse inventory systems and B2B mobile and web ordering portals for medical supply distribution during a fixed-term engagement.
+    \item Built portfolio projects using \textbf{Go (Golang)}, \textbf{retrieval-augmented generation (RAG)}, and \textbf{n8n} workflow automation.
+\end{itemize}
+
+\vspace{0.18em}
+\noindent\textbf{Dealls (YC W22)} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Mobile Engineer} \hfill \textit{Jan 2023 --- May 2025}
+\begin{itemize}
+    \item Developed Attendance, Leave, Scheduling, and Mentorship features for Kantorku HRIS and Dealls Jobs, serving \textbf{100K+ users}.
+    \item Completed the Flutter null-safety migration \textbf{2 months ahead of schedule}.
+    \item Automated multi-environment delivery with \textbf{Codemagic}; integrated \textbf{Crashlytics and Sentry} and wrote unit and widget tests for core business flows.
+\end{itemize}
+
+\newpage
+\section{Work Experience (Continued)}
+
+\noindent\textbf{Majoo Indonesia} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Mobile Engineer --- Merchant POS Solutions} \hfill \textit{Apr 2022 --- Jan 2023}
+\begin{itemize}
+    \item Built \textbf{POS cashier features} with offline transaction queues, multi-register synchronization, and catalog updates.
+    \item Migrated the Android codebase to \textbf{Flutter with iOS support}; built reusable components for tablets and phones.
+    \item Resolved Bluetooth receipt-printer connection and buffer synchronization issues through native platform channels.
+\end{itemize}
+
+\vspace{0.18em}
+\noindent\textbf{Smartven} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Frontend Engineer (Flutter Web / Android)} \hfill \textit{Jan 2022 --- Apr 2022}
+\begin{itemize}
+    \item Built \textbf{Flutter Web PWAs and Android interfaces} for smart vending kiosks, with caching and offline communication.
+    \item Contributed to \textbf{Laravel and NestJS backend development} for the smart vending platform.
+\end{itemize}
+
+\vspace{0.35em}
+\noindent\textbf{Garapin} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Fullstack Engineer (Part-time / Contract)} \hfill \textit{Feb 2020 --- Jan 2023}
+\begin{itemize}
+    \item Built manufacturer e-commerce web and mobile applications with \textbf{Flutter and Node.js Firebase Functions}, including B2B order routing and inventory integrations.
+\end{itemize}
+
+\vspace{0.35em}
+\noindent\textbf{United Tractors} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Research Engineer} \hfill \textit{Nov 2019 --- Nov 2021}
+\begin{itemize}
+    \item Built a heavy-equipment monitoring system with \textbf{Flutter, Arduino, and Node.js}; won \textbf{1st place in the INTIM category} at the United Tractors Value Innovation Awards.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   FEATURED PRODUCTS & OPEN SOURCE
+%----------------------------------------------------------------------------------------
+\section{Open Source \& Developer Tools}
+\begin{itemize}
+    \item \href{https://pub.dev/packages/adaptive_screen_flutter}{\color{linkblue}\textbf{adaptive\_screen\_flutter}}: Responsive layout utilities for Flutter applications.
+    \item \href{https://pub.dev/packages/virtual_keyboard_flutter}{\color{linkblue}\textbf{virtual\_keyboard\_flutter}}: Configurable on-screen keyboard for Flutter kiosks and POS apps.
+    \item \href{https://marketplace.visualstudio.com/items?itemName=FerdianGunawan.dart-getter}{\color{linkblue}\textbf{Dart Getter}}: VS Code extension that generates Dart getters and setters.
+    \item \href{https://github.com/ferdiangunawan/debate-agent-mcp}{\color{linkblue}\textbf{debate-agent-mcp}} and \href{https://github.com/ferdiangunawan/rpi-stack}{\color{linkblue}\textbf{rpi-stack}}: Tools for code analysis and verification workflows.
+\end{itemize}
+
+\section{Published Apps}
+\noindent\textbf{Kick Avenue:} \href{https://play.google.com/store/apps/details?id=com.kickavenue.androidshop}{\color{linkblue}Google Play} / \href{https://apps.apple.com/id/app/kick-avenue-shop-hype-here/id1478394222}{\color{linkblue}App Store}\\
+\textbf{Dealls:} \href{https://play.google.com/store/apps/details?id=com.deallsjobs}{\color{linkblue}Google Play} / \href{https://apps.apple.com/id/app/dealls-jobs-loker-konsul-cv/id1624585434}{\color{linkblue}App Store}\\
+\textbf{Kantorku:} \href{https://play.google.com/store/apps/details?id=com.dealls.hris.kantorku}{\color{linkblue}Google Play} / \href{https://apps.apple.com/id/app/kantorku-hris-by-dealls/id6474457511}{\color{linkblue}App Store}\\
+\textbf{Majoo:} \href{https://play.google.com/store/apps/details?id=com.klopos}{\color{linkblue}Google Play} / \href{https://apps.apple.com/id/app/aplikasi-kasir-wirausaha-majoo/id1642259472}{\color{linkblue}App Store}
+
+%----------------------------------------------------------------------------------------
+%   EDUCATION, CERTIFICATIONS & AWARDS
+%----------------------------------------------------------------------------------------
+\section{Education}
+\noindent\textbf{Polytechnic of Astra} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Associate Degree / Diploma in Mechanical Engineering} \hfill \textit{Sep 2016 --- Sep 2019}
+\vspace{0.35em}
+
+\noindent\textbf{Languages:} English (Professional Working Proficiency), Indonesian (Native).
+
+\end{document}

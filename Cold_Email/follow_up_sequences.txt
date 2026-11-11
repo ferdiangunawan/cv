@@ -1,0 +1,34 @@
+=== FOLLOW-UP 1 (Sent on Day 3 or Day 4) ===
+Subject: Re: [Original Subject]
+
+Hi [First Name / Hiring Team],
+
+Following up on my note from earlier this week. I know you're busy scaling [Company Name], so I wanted to keep this brief.
+
+I recently open-sourced a developer tool and published packages on pub.dev helping engineers streamline code generation and state management:
+https://github.com/ferdiangunawan
+
+If [Company Name] is currently navigating Flutter performance bottlenecks, native module bridging, or automated CI/CD rollouts, I'd love to share how I solved these in high-scale consumer apps.
+
+Would 10 minutes sometime next week work for a brief intro?
+
+Best,
+Ferdian Gunawan
+WhatsApp: +62 856-786-3202 | ferdiangunawan18@gmail.com
+
+
+=== FOLLOW-UP 2: THE BREAKUP EMAIL (Sent on Day 7 or Day 8) ===
+Subject: Re: [Original Subject]
+
+Hi [First Name / Hiring Team],
+
+I assume you're all set on the mobile engineering front right now or your priorities are focused elsewhere, which is completely understandable!
+
+I'll stop following up so I don't clutter your inbox. If you ever need an experienced Senior Flutter / Mobile engineer to step in on a contract or full-time remote basis in the future, please feel free to reach back out anytime.
+
+Wishing you and the [Company Name] team continued success!
+
+Best regards,
+Ferdian Gunawan
+LinkedIn: https://linkedin.com/in/ferdiangunawan
+WhatsApp: +62 856-786-3202 | ferdiangunawan18@gmail.com
