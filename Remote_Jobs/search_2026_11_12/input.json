@@ -1,0 +1,18 @@
+{
+  "urls": [
+    "https://www.linkedin.com/jobs/search/?keywords=Flutter&location=Indonesia&sortBy=DD&f_TPR=r2592000",
+    "https://www.linkedin.com/jobs/search/?keywords=Senior+Mobile+Engineer&location=Indonesia&sortBy=DD&f_TPR=r2592000",
+    "https://www.linkedin.com/jobs/search/?keywords=Fullstack+Next.js+Node.js&location=Indonesia&sortBy=DD&f_TPR=r2592000",
+    "https://www.linkedin.com/jobs/search/?keywords=Laravel+React&location=Indonesia&sortBy=DD&f_TPR=r2592000",
+    "https://www.linkedin.com/jobs/search/?keywords=Golang+Backend+Engineer&location=Indonesia&sortBy=DD&f_TPR=r2592000",
+    "https://www.linkedin.com/jobs/search/?keywords=Flutter+Laravel&location=Indonesia&sortBy=DD&f_TPR=r2592000",
+    "https://www.linkedin.com/jobs/search/?keywords=Flutter&location=Indonesia&sortBy=DD&f_TPR=r2592000&f_WT=2",
+    "https://www.linkedin.com/jobs/search/?keywords=Senior+Flutter+worldwide&location=Worldwide&sortBy=DD&f_TPR=r2592000&f_WT=2",
+    "https://www.linkedin.com/jobs/search/?keywords=Flutter+Node.js&location=Worldwide&sortBy=DD&f_TPR=r2592000&f_WT=2",
+    "https://www.linkedin.com/jobs/search/?keywords=Fullstack+Next.js+Asia&location=Worldwide&sortBy=DD&f_TPR=r2592000&f_WT=2"
+  ],
+  "limitPerSource": 25,
+  "datePosted": "pastMonth",
+  "scrapeCompany": true,
+  "autoConvertToAiSearch": true
+}

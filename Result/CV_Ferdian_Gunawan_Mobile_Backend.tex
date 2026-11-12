@@ -23,7 +23,7 @@
     pdftitle={Ferdian Gunawan - Senior Mobile Engineer (Mobile & Backend) Resume},
     pdfauthor={Ferdian Gunawan},
     pdfsubject={Senior Mobile Engineer - Mobile Architecture & Backend Integration},
-    pdfkeywords={Senior Mobile Engineer, Mobile and Backend, Flutter, Dart, iOS, Swift, Android, Kotlin, MethodChannel, Go, Golang, Node.js, Laravel, PHP, RESTful APIs, WebSockets, PostgreSQL, MySQL, Redis, Supabase, Firebase, AWS Amplify, Cognito, Offline-First, Transactional Sync, Docker, CI/CD, GitHub Actions, Codemagic, Sentry, Crashlytics, Point of Sale, POS, E-Commerce, Kick Avenue, Smartven, Garapin, United Tractors}
+    pdfkeywords={Senior Mobile Engineer, Mobile and Backend, Desktop Application Engineer, Flutter, Flutter Desktop, Electron, Dart, iOS, Swift, Android, Kotlin, MethodChannel, Go, Golang, Node.js, Laravel, PHP, RESTful APIs, WebSockets, PostgreSQL, MySQL, Redis, Supabase, Firebase, AWS Amplify, Cognito, Offline-First, Transactional Sync, Docker, CI/CD, GitHub Actions, Codemagic, Sentry, Crashlytics, Point of Sale, POS, E-Commerce, Kick Avenue, Smartven, Garapin, United Tractors}
 }
 
 % Section Title Formatting
@@ -76,8 +76,8 @@
 \section{Core Technical Competencies}
 \small
 \begin{itemize}[leftmargin=0em,label={}]
-    \item \textbf{Mobile Architecture:} Flutter, Dart, Bloc, Riverpod, Clean Architecture, MethodChannel, Offline-First Data Sync.
-    \item \textbf{Native Mobile Platforms:} Swift (iOS), Kotlin (Android), Platform Channels, Gradle, SPM, Android R8 Shrinking.
+    \item \textbf{Mobile \& Desktop Clients:} Flutter, Flutter Desktop, Electron, Dart, Bloc, Riverpod, Swift (iOS), Kotlin, MethodChannel.
+    \item \textbf{Native Mobile \& Desktop Shells:} Swift (iOS), Kotlin (Android), Electron, Platform Channels, Gradle, SPM, Android R8.
     \item \textbf{Mobile Performance \& QA:} Memory/GPU Profiling, Frame-Drop Tuning, Sentry, Firebase Crashlytics, Shorebird OTA.
     \item \textbf{Backend \& API Systems:} Go (Golang), Node.js, Laravel (PHP), RESTful APIs, WebSockets, JSON Schema Design.
     \item \textbf{Databases \& Data Stores:} PostgreSQL, MySQL, Redis (Caching \& Queuing), Supabase, Firebase / Firestore.
@@ -120,9 +120,9 @@
 \noindent\textbf{Majoo Indonesia} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Senior Mobile Engineer --- Merchant POS Solutions} \hfill \textit{Apr 2022 --- Jan 2023}
 \begin{itemize}
-    \item \textbf{POS Architecture \& Offline-First Transaction Sync:} Engineered core Point-of-Sale (POS) cashier capabilities for retail and F\&B merchants, featuring offline-first local transaction queuing and bi-directional cloud backend synchronization upon network reconnection.
+    \item \textbf{POS Architecture \& Offline-First Transaction Sync:} Engineered core Point-of-Sale (POS) cashier capabilities across desktop registers and tablets, featuring offline-first local transaction queuing and bi-directional cloud backend synchronization upon network reconnection.
     \item \textbf{Hardware Platform Channels \& Peripheral Reliability:} Resolved low-level Bluetooth and socket protocol communication via native platform channels (MethodChannel) for thermal receipt printers, eliminating dropped print jobs during cashier rush hours.
-    \item \textbf{Cross-Platform Migration \& Design System:} Migrated legacy Android-only codebase to cross-platform \textbf{Flutter} with iOS support, \textbf{cutting maintenance overhead by 50\%}; architected a modular component library supporting 10-inch counter-top tablets and mobile handsets.
+    \item \textbf{Cross-Platform Migration \& Flutter Desktop POS:} Migrated legacy Android-only codebase to cross-platform \textbf{Flutter (iOS \& Flutter Desktop)}, \textbf{cutting maintenance overhead by 50\%}; architected a modular component library supporting counter-top desktop registers, 10-inch tablets, and mobile handsets.
 \end{itemize}
 
 \newpage
@@ -134,11 +134,11 @@
 \small
 
 \noindent\textbf{Smartven} \hfill \textbf{Jakarta, Indonesia}\\
-\textit{Mobile \& Web Engineer (Flutter / Android)} \hfill \textit{Jan 2022 --- Apr 2022}
+\textit{Desktop, Mobile \& Systems Engineer (Electron / Flutter Desktop)} \hfill \textit{Jan 2022 --- Apr 2022}
 \begin{itemize}
-    \item \textbf{Smart Vending PWA \& Kiosk Client Interfaces:} Developed responsive Progressive Web Apps (PWA) and Android kiosk client applications using \textbf{Flutter Web} and JavaScript/TypeScript for unattended retail vending machines.
-    \item \textbf{Resilient Offline Caching \& Network Fault Tolerance:} Engineered intelligent service worker caching, local state queuing, and fault-tolerant network retry logic to guarantee uninterrupted vending operations and local payment processing during intermittent cellular/WiFi connectivity.
-    \item \textbf{IoT Machine Controller \& Telemetry APIs:} Integrated kiosk client interfaces with backend telemetry and IoT machine controller APIs via \textbf{WebSockets} and REST, streaming real-time inventory levels, dispense verifications, and temperature diagnostics.
+    \item \textbf{Smart Vending Desktop Applications (Electron \& Flutter Desktop):} Developed cross-platform desktop applications using \textbf{Electron} and \textbf{Flutter Desktop}, alongside \textbf{Flutter Web} and \textbf{Android kiosk interfaces} for unattended retail vending machines.
+    \item \textbf{Resilient Offline Caching \& Network Fault Tolerance:} Engineered local state queuing, native IPC handling, and fault-tolerant retry logic across \textbf{Electron desktop} and \textbf{Android kiosk} clients to guarantee uninterrupted vending operations and offline payment processing.
+    \item \textbf{IoT Machine Controller \& Telemetry APIs:} Integrated desktop applications and kiosk client interfaces with backend telemetry and IoT controller APIs via \textbf{WebSockets} and REST, streaming real-time inventory levels, dispense verifications, and temperature diagnostics.
 \end{itemize}
 
 \vspace{0.25em}
@@ -167,7 +167,7 @@
 \begin{itemize}
     \item \href{https://pub.dev/packages/adaptive_screen_flutter}{\color{linkblue}\textbf{adaptive\_screen\_flutter}} (Pub.dev): Open-source utility package for dynamic screen adaptation and responsive layout scaling across web, mobile, tablet, and desktop viewports.
     \item \href{https://pub.dev/packages/virtual_keyboard_flutter}{\color{linkblue}\textbf{virtual\_keyboard\_flutter}} (Pub.dev): Configurable on-screen virtual keyboard package tailored for Flutter Web kiosks, POS registers, and embedded touch displays.
-    \item \textbf{Dart Getter (VS Code Marketplace):} Published developer productivity extension automating boilerplate getter and setter generation for Dart and Flutter classes.
+    \item \href{https://marketplace.visualstudio.com/items?itemName=FerdianGunawan.dart-getter}{\color{linkblue}\textbf{Dart Getter}} (VS Code Marketplace): Published developer productivity extension running on the \textbf{VS Code (Electron)} desktop runtime, automating boilerplate code generation for Dart and Flutter classes.
     \item \textbf{Agentic AI Systems (MCP):} Author of \href{https://github.com/ferdiangunawan/debate-agent-mcp}{\color{linkblue}\texttt{debate-agent-mcp}} and \href{https://github.com/ferdiangunawan/rpi-stack}{\color{linkblue}\texttt{rpi-stack}} utilizing Model Context Protocol (MCP) for autonomous code analysis, API contract verification, and test orchestration.
 \end{itemize}
 
@@ -179,7 +179,7 @@
 \begin{itemize}
     \item \textbf{Kick Avenue Marketplace (Mobile App):} Production Flutter e-commerce application on iOS and Android backed by monolithic Go/Laravel services powering luxury collectibles trading.
     \item \textbf{Kantorku HRIS \& Dealls Jobs Platforms:} Production mobile applications on iOS and Android for enterprise HRIS and job recruitment serving \textbf{100K+ active users}.
-    \item \textbf{Majoo Indonesia POS Ecosystem:} Retail and F\&B cashier applications across counter-top tablets and mobile registers with offline-first synchronization.
+    \item \textbf{Majoo Indonesia POS Ecosystem:} Retail and F\&B cashier applications across counter-top Flutter Desktop registers, tablets, and mobile devices with offline-first synchronization.
 \end{itemize}
 
 %----------------------------------------------------------------------------------------

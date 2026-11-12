@@ -1,0 +1,112 @@
+[
+  {
+    "section": "Indonesia",
+    "priority": 1,
+    "role": "Grab: Senior Software Engineer, Mobile, Flutter",
+    "url": "https://jobs.smartrecruiters.com/Grab/744000138988149-senior-software-engineer-mobile-flutter-",
+    "location": "Jakarta, onsite, full-time",
+    "cv": "Mobile",
+    "fit": "Closest match to Majoo merchant POS and Kick Avenue architecture, performance, incident response, release automation, and mentoring. Requires 5+ years of Flutter.",
+    "considerations": "Prepare examples of battery, storage, and runtime optimization. Employer API still returns the job and application URL, although its original release date is 22 July 2026."
+  },
+  {
+    "section": "Indonesia",
+    "priority": 2,
+    "role": "GTech Group: Mobile Developer Flutter",
+    "url": "https://www.kalibrr.id/id-ID/c/pt-gtech-digital-asia/jobs/275246/mobile-developer-flutter",
+    "location": "Tangerang, full-time",
+    "cv": "Mobile",
+    "fit": "Senior scope with BLoC/Riverpod, native channels, Swift/Kotlin, Codemagic, Patrol, performance, and team mentoring.",
+    "considerations": "Kalibrr specifies S1; your diploma differs. Confirm degree flexibility and the client project. Mobile security requirements include SSL pinning and root/jailbreak detection. Deadline shown: 2 January 2027."
+  },
+  {
+    "section": "Indonesia",
+    "priority": 3,
+    "role": "Meratus Group: Mobile Developer, Flutter",
+    "url": "https://www.careers-page.com/meratus/job/X944V94Y",
+    "location": "Jakarta",
+    "cv": "Mobile + Backend",
+    "fit": "Flutter, state management, REST APIs, performance, and backend knowledge match your mobile and inventory/logistics work.",
+    "considerations": "Advertised minimum is 2\u20133 years. Confirm senior-level responsibilities and compensation. Current employer page has an Apply for Position link."
+  },
+  {
+    "section": "Indonesia",
+    "priority": 4,
+    "role": "Grab: Senior Software Engineer, Fullstack, Merchant Experience",
+    "url": "https://www.grab.careers/en/jobs/744000159289379/senior-software-engineer-fullstack-merchant-experience/",
+    "location": "Jakarta, onsite, full-time",
+    "cv": "Mobile + Backend",
+    "fit": "Flutter merchant team with Go, React, MySQL, delivery automation, and production ownership.",
+    "considerations": "Stronger backend and distributed-systems depth than the mobile role; DynamoDB is not shown in your CV. Requires 6+ years with a fullstack focus. Released 3 November 2026."
+  },
+  {
+    "section": "Indonesia",
+    "priority": 5,
+    "role": "BRIK: Tech Lead",
+    "url": "https://id.linkedin.com/jobs/view/tech-lead-at-brik-4479329509",
+    "location": "Alam Sutera, Tangerang, WFO",
+    "cv": "Fullstack",
+    "fit": "Unusually broad overlap: Node.js, React/Next.js, Laravel, Flutter, PostgreSQL, inventory, manufacturing/distribution systems, and mentoring.",
+    "considerations": "Explicit S1 requirement. Confirm degree flexibility; scope includes technical leadership across internal systems. Apify posting date: 16 October 2026."
+  },
+  {
+    "section": "Indonesia",
+    "priority": 6,
+    "role": "Lion Parcel: Sr. Fullstack Engineer",
+    "url": "https://id.jobstreet.com/job/95467643",
+    "location": "Kalideres, Jakarta, outsourced contract",
+    "cv": "Fullstack",
+    "fit": "Go, React, Next.js, Vue, SQL, Redis, APIs, incident handling, and logistics integrations.",
+    "considerations": "Requires 5+ years of fullstack or similar experience. Clarify Go depth, contract length, and employer of record. Jobstreet displays a notice that this advertiser has not passed its hirer verification process."
+  },
+  {
+    "section": "Indonesia",
+    "priority": 7,
+    "role": "Kulu: Lead Product Engineer, Platform",
+    "url": "https://join.com/companies/frontierinteractionscom/16887309-lead-product-engineer-platform-or-idr-40-70m-p-m-equity",
+    "location": "Denpasar, Bali; moving toward in-person work",
+    "cv": "Fullstack",
+    "fit": "React/TypeScript, backend/API ownership, product decisions, AI products, and mentoring align with your broader experience.",
+    "considerations": "Relocation or regular presence in Bali is a practical consideration. Demands strong spoken English and frequent live collaboration. Advertised pay: IDR 40\u201370 million gross/month plus 0.2\u20130.5% equity."
+  },
+  {
+    "section": "Remote",
+    "priority": 1,
+    "role": "memodio: Flutter & Node.js Fullstack Engineer",
+    "url": "https://join.com/companies/memodio/16895086-flutter-and-node-js-fullstack-engineer-f-m-d-fully-remote",
+    "location": "Explicitly worldwide; employee or freelancer",
+    "cv": "Mobile + Backend",
+    "fit": "Most direct remote match: production Flutter, Node.js APIs, ownership, UX, and healthcare context. Backend knowledge is required without demanding equal specialization in both stacks.",
+    "considerations": "Four hours of daily overlap with Berlin business hours. For example, 15:00\u201319:00 WIB fits during CET, and 14:00\u201318:00 WIB during CEST. Tiny team and regulated medical software. Salary not visible on the verified employer page."
+  },
+  {
+    "section": "Remote",
+    "priority": 2,
+    "role": "UltaHost: Full-Stack JavaScript Developer, AI-Native",
+    "url": "https://id.linkedin.com/jobs/view/full-stack-javascript-developer-ai-native-at-ultahost-4485346286",
+    "location": "Jakarta-targeted listing; remote-first culture",
+    "cv": "Fullstack",
+    "fit": "Next.js, React, Node/NestJS, SQL, Redis, Docker, CI/CD, and MCP/AI tools closely match your listed technologies.",
+    "considerations": "Requires 4+ years of fullstack JavaScript specifically. Show concrete production evidence. Confirm fully remote terms and working hours; remote-first is the wording in the listing."
+  },
+  {
+    "section": "Remote",
+    "priority": 3,
+    "role": "Canonical: Web Frontend Engineer, JS, CSS, React, Flutter",
+    "url": "https://canonical.com/careers/5150422",
+    "location": "Explicitly home-based worldwide",
+    "cv": "Fullstack",
+    "fit": "Flutter plus React/TypeScript, performance, API design, and published open-source tools provide a credible match.",
+    "considerations": "Linux experience, strong academic screening or an alternative-career narrative, and travel twice yearly for events lasting up to two weeks. This is web/UI engineering, not purely mobile."
+  },
+  {
+    "section": "Remote",
+    "priority": 4,
+    "role": "Crossing Hurdles: Mobile Developer, Remote",
+    "url": "https://id.linkedin.com/jobs/view/mobile-developer-remote-at-crossing-hurdles-4477152480",
+    "location": "Explicit Indonesia listing; remote contract, 10\u201340 hours/week",
+    "cv": "Mobile",
+    "fit": "Mobile architecture, Dart/Swift/Kotlin, debugging, and verification work align with your mobile and AI tooling experience.",
+    "considerations": "Work is creating mobile coding tasks and deterministic verifiers for AI evaluation. Recruiter advertisement, not a confirmed direct employer offer. Advertised rate: US$50\u2013100/hour; actual hours and rate require confirmation."
+  }
+]

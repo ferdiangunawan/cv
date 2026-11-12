@@ -1,0 +1,18 @@
+To: hrd@datacakra.com
+Subject: Application - Mobile Developer (Android/iOS) - Ferdian Gunawan
+
+Dear Datacakra Hiring Team,
+
+I'm applying for the Mobile Developer (Android/iOS) role listed on your careers page. I'm a Senior Mobile Engineer with 6+ years of experience, including an industrial IoT project at United Tractors that combined Arduino sensors and LoRa communication with a Node.js backend and Flutter monitoring dashboards. The project won first place in the INTIM category at the United Tractors Value Innovation Awards.
+
+Datacakra's work on Rapidsense interests me because it connects directly with my experience turning equipment telemetry into useful mobile tools. At Majoo, I built offline transaction synchronization and integrated Bluetooth printers through native platform channels. At Smartven, I connected the Android application to the vending machine controller (VMC) using RS-232 serial communication.
+
+Alongside Flutter and Dart, I bring experience with Swift, Kotlin, Go, and Node.js, plus a Diploma in Mechanical Engineering from Polytechnic of Astra.
+
+I've attached my CV and cover letter. Would you be open to a short conversation about how this background could support your mobile and industrial client applications?
+
+Best regards,
+Ferdian Gunawan
+(+62) 856-786-3202 | ferdiangunawan18@gmail.com
+https://linkedin.com/in/ferdiangunawan
+https://github.com/ferdiangunawan

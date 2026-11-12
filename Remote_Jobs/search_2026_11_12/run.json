@@ -1,0 +1,109 @@
+{
+  "id": "9rmmn3ii2xnEHtVMn",
+  "actId": "hKByXkMQaC5Qt9UMN",
+  "userId": "PT2dbi4xteWcD4Bq4",
+  "startedAt": "2026-11-12T16:28:30.013Z",
+  "finishedAt": "2026-11-12T16:32:21.478Z",
+  "status": "SUCCEEDED",
+  "meta": {
+    "origin": "API",
+    "userAgent": "Python-urllib/3.14"
+  },
+  "stats": {
+    "inputBodyLen": 1312,
+    "migrationCount": 0,
+    "rebootCount": 0,
+    "restartCount": 0,
+    "durationMillis": 231325,
+    "resurrectCount": 0,
+    "runTimeSecs": 231.325,
+    "metamorph": 0,
+    "computeUnits": 0.06425694444444445,
+    "memAvgBytes": 153217429.91809124,
+    "memMaxBytes": 308764672,
+    "memCurrentBytes": 0,
+    "cpuAvgUsage": 5.927739128708733,
+    "cpuMaxUsage": 107.25400886637114,
+    "cpuCurrentUsage": 0,
+    "netRxBytes": 14695621,
+    "netTxBytes": 2513258
+  },
+  "options": {
+    "build": "latest",
+    "timeoutSecs": 600,
+    "memoryMbytes": 1024,
+    "maxItems": 250,
+    "maxTotalChargeUsd": 1.5,
+    "isMaxTotalChargeUsdSetByUser": true,
+    "diskMbytes": 1024
+  },
+  "buildId": "WAoTuoTNE08RflxN3",
+  "exitCode": 0,
+  "defaultKeyValueStoreId": "bye11m9JPrBu5G6Jg",
+  "defaultDatasetId": "ki5kn58jacmiLjgyq",
+  "defaultRequestQueueId": "AOYmLduSGlZxLVLuC",
+  "storageIds": {
+    "keyValueStores": {
+      "default": "bye11m9JPrBu5G6Jg"
+    },
+    "datasets": {
+      "default": "ki5kn58jacmiLjgyq"
+    },
+    "requestQueues": {
+      "default": "AOYmLduSGlZxLVLuC"
+    }
+  },
+  "pricingInfo": {
+    "minimalMaxTotalChargeUsd": 0.001,
+    "pricingModel": "PAY_PER_EVENT",
+    "isPriceChangeNotificationSuppressed": false,
+    "reasonForChange": "This price change only affects users on Apify free plan. Paying users are not affected. \n\nAn additional negligible cost per actor start is added which is just $0.05 per 1000 actor starts.",
+    "startedAt": "2026-08-14T03:25:44.416Z",
+    "createdAt": "2026-07-31T03:25:46.142Z",
+    "apifyMarginPercentage": 0.2,
+    "notifiedAboutFutureChangeAt": "2026-07-31T03:32:09.207Z",
+    "notifiedAboutChangeAt": "2026-08-19T08:06:18.517Z",
+    "pricingPerEvent": {
+      "actorChargeEvents": {
+        "apify-default-dataset-item": {
+          "eventTitle": "result",
+          "eventDescription": "Single result in the default dataset.",
+          "isOneTimeEvent": false,
+          "isPrimaryEvent": true,
+          "eventPriceUsd": 0.002
+        },
+        "apify-actor-start": {
+          "eventTitle": "Actor Start",
+          "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+          "isOneTimeEvent": true,
+          "eventPriceUsd": 5e-05
+        }
+      }
+    }
+  },
+  "chargedEventCounts": {
+    "apify-default-dataset-item": 235,
+    "apify-actor-start": 1
+  },
+  "platformUsageBillingModel": "DEVELOPER",
+  "accountedChargedEventCounts": {
+    "apify-default-dataset-item": 235,
+    "apify-actor-start": 1
+  },
+  "standby": null,
+  "generalAccess": "FOLLOW_USER_SETTING",
+  "buildNumber": "1.7.21",
+  "containerUrl": "https://fwii7spln380.runs.apify.net",
+  "usageTotalUsd": 0.47005,
+  "consoleUrl": "https://console.apify.com/view/runs/9rmmn3ii2xnEHtVMn",
+  "eventUsage": {
+    "apify-default-dataset-item": {
+      "eventTitle": "result",
+      "eventTotalUsd": 0.47000000000000003
+    },
+    "apify-actor-start": {
+      "eventTitle": "Actor Start",
+      "eventTotalUsd": 5e-05
+    }
+  }
+}
