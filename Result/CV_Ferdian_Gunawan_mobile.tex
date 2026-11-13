@@ -19,10 +19,10 @@
 
 % PDF metadata
 \hypersetup{
-    pdftitle={Ferdian Gunawan - Senior Software Engineer (Mobile - Flutter) Resume},
+    pdftitle={Ferdian Gunawan - Senior Mobile Developer (Flutter) Resume},
     pdfauthor={Ferdian Gunawan},
-    pdfsubject={Senior Mobile Engineer - Flutter, Backend Development, and Web Contributions},
-    pdfkeywords={Flutter, Dart, Senior Mobile Engineer, Android, iOS, Swift, Kotlin, MethodChannel, Bloc, Riverpod, CI/CD, Codemagic, Xcode Cloud, Sentry, Crashlytics, Shorebird, Laravel, Go, Node.js, REST APIs, Next.js, TypeScript, POS, E-Commerce}
+    pdfsubject={Senior Mobile Developer - Flutter Marketplace Development and Release Delivery},
+    pdfkeywords={Flutter, Dart, Senior Mobile Developer, Android, iOS, Swift, Kotlin, MethodChannel, BLoC, Riverpod, Hive, Local Storage, Push Notifications, Deep Links, Checkout, Marketplace, Affiliate, CI/CD, Codemagic, Xcode Cloud, Sentry, Crashlytics, Shorebird, Laravel, Go, REST APIs, Next.js, POS, E-Commerce}
 }
 
 % Section Title Formatting
@@ -52,7 +52,7 @@
 %----------------------------------------------------------------------------------------
 \begin{center}
     {\Huge \textbf{\color{primary}FERDIAN GUNAWAN}}\\[0.20em]
-    {\large \textbf{Senior Software Engineer --- Mobile (Flutter)}}\\[0.30em]
+    {\large \textbf{Senior Mobile Developer \textbar{} Flutter}}\\[0.30em]
     \small
     Jakarta, Indonesia \enspace$\bullet$\enspace 
     (+62) 856-786-3202 \enspace$\bullet$\enspace 
@@ -69,20 +69,22 @@
 %   PROFESSIONAL SUMMARY
 %----------------------------------------------------------------------------------------
 \section{Professional Summary}
-\textbf{Senior Mobile Engineer with 6+ years of experience} building Flutter applications for e-commerce, merchant POS, and enterprise SaaS. Leads mobile architecture, native integrations, performance improvements, and release delivery. Contributes to \textbf{Laravel and Go backend services}, with additional \textbf{Next.js} web development experience.
+\textbf{Senior Mobile Developer with 6+ years of experience} building Flutter applications for e-commerce, merchant POS, and enterprise SaaS. Owns end-to-end mobile delivery, from architecture, UI, and API integration through testing and Android/iOS releases. Builds backend services with \textbf{Laravel} and web applications with \textbf{Next.js}.
 
 %----------------------------------------------------------------------------------------
 %   CORE TECHNICAL COMPETENCIES
 %----------------------------------------------------------------------------------------
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0em,label={}]
-    \item \textbf{Mobile \& Desktop Clients:} Flutter, Flutter Desktop, Electron, Dart, Bloc, Riverpod, MVVM, Clean Architecture, Offline Sync.
+    \item \textbf{Mobile:} Flutter, Dart, BLoC, Riverpod, MVVM, Clean Architecture.
+    \item \textbf{Storage \& Integrations:} Hive local storage, offline sync, REST APIs, push notifications with images, deep links.
     \item \textbf{Native:} Swift, Kotlin/Java, MethodChannel, Gradle, Android R8, Swift Package Manager.
-    \item \textbf{Quality:} Patrol, unit and widget testing, memory/GPU profiling, Sentry, Firebase Crashlytics.
+    \item \textbf{Quality:} Patrol, unit and widget testing, memory/GPU profiling.
+    \item \textbf{Observability \& Analytics:} Sentry, Microsoft Clarity, Firebase Crashlytics, GA4, Grafana.
     \item \textbf{Delivery:} Codemagic, Xcode Cloud, GitHub Actions, Fastlane, Shorebird OTA updates.
-    \item \textbf{Backend \& Cloud:} Laravel, Go, Node.js, NestJS, REST APIs, SQL, Firebase, AWS Amplify/Cognito.
+    \item \textbf{Backend \& Cloud:} Laravel, Go, Node.js, NestJS, SQL, Firebase, AWS Amplify/Cognito.
     \item \textbf{Web:} Next.js, React, TypeScript.
-    \item \textbf{AI \& Automation:} RAG, n8n, Model Context Protocol (MCP).
+    \item \textbf{AI Workflows:} Codex, Claude, Gemini, Orca, MCP, agent skills, agent loops, RAG.
 \end{itemize}
 
 %----------------------------------------------------------------------------------------
@@ -93,24 +95,29 @@
 \noindent\textbf{Kick Avenue} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Senior Mobile Engineer / Mobile Lead} \hfill \textit{Aug 2025 --- Present}
 \begin{itemize}
-    \item Led the \textbf{Flutter app revamp and architecture}, mentored mobile engineers, and established code review standards.
-    \item Reduced mobile app size from approximately \textbf{119 MB to 68 MB}; fixed memory, storage, rendering, and scrolling issues that caused crashes.
-    \item Led technical decisions for the \textbf{Pok\'emon card scanner}; built Swift/Kotlin \textbf{MethodChannel} bridges for camera scanning.
-    \item Automated mobile builds and releases with \textbf{Codemagic and Xcode Cloud}; delivered \textbf{Shorebird OTA} updates and authored \textbf{Patrol} end-to-end tests.
-    \item Contributed to \textbf{Laravel and Go backend services}, API schemas, and SQL query optimization; integrated \textbf{AWS Amplify/Cognito} authentication across mobile clients and backend sessions.
-    \item Diagnosed production incidents for Operations, Finance, and Customer Support; executed database remediation scripts to resolve transactional discrepancies.
-    \item Contributed to \textbf{Next.js} storefront and checkout improvements, contextual install banners, and deep links into the mobile app.
+    \item Led \textbf{Flutter architecture and the app revamp} across checkout, buying, and selling flows; raised \textbf{code review standards}, mentored engineers, and managed \textbf{App Store and Google Play releases}.
+    \item Revamped the \textbf{checkout UX flow} in the Flutter app using GA4 funnel insights; refactored checkout business logic, increasing checkout completion by \textbf{47\%}.
+    \item Diagnosed and resolved \textbf{iOS-only OOM crashes}, \textbf{image rendering issues}, and \textbf{scroll lag}.
+    \item Led the \textbf{Swift Package Manager (SPM) migration}; adopted \textbf{Android R8 shrinking} and audited assets, reducing app size from approximately \textbf{119 MB to 68 MB}.
+    \item Implemented \textbf{push notifications with images} and developed a \textbf{custom push notification debugging tool} for developers and QA.
+    \item Defined the \textbf{deep-link strategy}, debugged routing, and built \textbf{contextual install banners} to support \textbf{web-to-app conversion, checkout conversion, and affiliate features}.
+    \item Used \textbf{Sentry, Microsoft Clarity, Firebase Crashlytics, GA4, and Grafana} for production monitoring, debugging, and user-journey analysis.
+    \item Automated builds with \textbf{Codemagic, Xcode Cloud, and Fastlane}, delivered \textbf{Shorebird OTA} updates, and authored \textbf{Patrol} end-to-end tests.
+    \item Contributed to \textbf{Laravel backend services}, API schemas, SQL query optimization, and \textbf{Next.js storefront and checkout improvements}; integrated \textbf{AWS Amplify/Cognito} authentication across mobile clients and backend sessions.
+    \item Built a \textbf{shared internal repository of AI agent skills and MCP tooling} for mobile and frontend development, code reviews, and releases.
 \end{itemize}
 
 \vspace{0.18em}
 \noindent\textbf{RSM Medical} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Lead Systems Consultant (Contract)} \hfill \textit{May 2025 --- Aug 2025}
 \begin{itemize}
-    \item Built warehouse inventory systems and B2B mobile and web ordering portals for medical supply distribution during a fixed-term engagement.
-    \item Built portfolio projects using \textbf{Go (Golang)}, \textbf{retrieval-augmented generation (RAG)}, and \textbf{n8n} workflow automation.
+    \item Built \textbf{Raya}, a warehouse application for medical inventory and documents, with a Go backend, Next.js portal, and PostgreSQL database to support operations and client requests.
+    \item Developed a \textbf{WhatsApp product inquiry bot} using retrieval-augmented generation (RAG) and n8n to answer client questions about medical products.
 \end{itemize}
 
-\vspace{0.18em}
+\newpage
+\section{Work Experience (Continued)}
+
 \noindent\textbf{Dealls (YC W22)} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Senior Mobile Engineer} \hfill \textit{Jan 2023 --- May 2025}
 \begin{itemize}
@@ -119,13 +126,11 @@
     \item Automated multi-environment delivery with \textbf{Codemagic}; integrated \textbf{Crashlytics and Sentry} and wrote unit and widget tests for core business flows.
 \end{itemize}
 
-\newpage
-\section{Work Experience (Continued)}
-
+\vspace{0.18em}
 \noindent\textbf{Majoo Indonesia} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Senior Mobile Engineer --- Merchant POS Solutions} \hfill \textit{Apr 2022 --- Jan 2023}
 \begin{itemize}
-    \item Built \textbf{POS cashier features} across desktop registers and tablets with offline transaction queues, multi-register synchronization, and catalog updates.
+    \item Built \textbf{POS cashier features} across desktop registers and tablets, using the \textbf{outbox pattern} for offline transaction queues, with multi-register synchronization and catalog updates.
     \item Migrated the Android codebase to \textbf{Flutter with iOS and Flutter Desktop support}; built reusable components for counter-top desktop registers, tablets, and phones.
     \item Resolved Bluetooth receipt-printer connection and buffer synchronization issues through native platform channels.
 \end{itemize}
@@ -159,8 +164,7 @@
 \begin{itemize}
     \item \href{https://pub.dev/packages/adaptive_screen_flutter}{\color{linkblue}\textbf{adaptive\_screen\_flutter}}: Responsive layout utilities for Flutter applications.
     \item \href{https://pub.dev/packages/virtual_keyboard_flutter}{\color{linkblue}\textbf{virtual\_keyboard\_flutter}}: Configurable on-screen keyboard for Flutter kiosks and POS apps.
-    \item \href{https://marketplace.visualstudio.com/items?itemName=FerdianGunawan.dart-getter}{\color{linkblue}\textbf{Dart Getter}}: Published developer productivity extension running on the \textbf{VS Code (Electron)} desktop runtime, generating Dart getters and setters.
-    \item \href{https://github.com/ferdiangunawan/debate-agent-mcp}{\color{linkblue}\textbf{debate-agent-mcp}} and \href{https://github.com/ferdiangunawan/rpi-stack}{\color{linkblue}\textbf{rpi-stack}}: Tools for code analysis and verification workflows.
+    \item \href{https://marketplace.visualstudio.com/items?itemName=FerdianGunawan.dart-getter}{\color{linkblue}\textbf{Dart Getter}}: Published a VS Code extension that generates getters and setters for Dart classes.
 \end{itemize}
 
 \section{Published Apps}

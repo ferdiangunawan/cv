@@ -23,7 +23,7 @@
     pdftitle={Ferdian Gunawan - Software Engineer Resume},
     pdfauthor={Ferdian Gunawan},
     pdfsubject={Software Engineer - Mobile, Web, Desktop, Backend, and Embedded Systems},
-    pdfkeywords={Software Engineer, Fullstack Engineer, Senior Software Engineer, Application Development, Mobile, Web, Desktop, Backend, Embedded Systems, IoT, Arduino, MQTT, Electron, Next.js, React, Vue.js, Nuxt.js, TypeScript, Flutter, Dart, iOS, Swift, Android, Kotlin, MethodChannel, Laravel, PHP, Node.js, Go, Golang, RESTful APIs, WebSockets, PostgreSQL, MySQL, Redis, Supabase, Firebase, AWS Amplify, Cognito, S3, Cloud, Offline Sync, Database Transactions, Pessimistic Locking, Containers, Docker, Kubernetes, CI/CD, GitHub Actions, Codemagic, Sentry, Grafana, Crashlytics, MCP, RAG, n8n, Point of Sale, E-Commerce, Kick Avenue, Raya, RSM Medical, Smartven, Garapin, United Tractors}
+    pdfkeywords={Software Engineer, Fullstack Engineer, Senior Software Engineer, Application Development, Mobile, Web, Desktop, Backend, Embedded Systems, IoT, Arduino, LoRa, RS-232, Serial Communication, MQTT, Electron, FFI, Foreign Function Interface, Next.js, React, Vue.js, Nuxt.js, TypeScript, Flutter, Dart, iOS, Swift, Android, Kotlin, MethodChannel, Hive, Local Storage, Push Notifications, Deep Links, Checkout, Marketplace, Affiliate, Laravel, PHP, Node.js, Go, Golang, RESTful APIs, WebSockets, PostgreSQL, MySQL, Redis, Supabase, Firebase, AWS Amplify, Cognito, S3, Cloud, Offline Sync, Database Transactions, Pessimistic Locking, Containers, Docker, Kubernetes, CI/CD, GitHub Actions, Codemagic, Sentry, Grafana, Crashlytics, MCP, RAG, n8n, Point of Sale, E-Commerce, Kick Avenue, Raya, RSM Medical, Smartven, Garapin, United Tractors}
 }
 
 % Section Title Formatting
@@ -69,7 +69,7 @@
 %----------------------------------------------------------------------------------------
 \section{Professional Summary}
 \normalsize
-\textbf{Software Engineer with 6+ years of experience} building mobile, web, and desktop applications, backend services, and embedded/IoT systems. Works on e-commerce, POS, enterprise applications, and industrial telemetry, with experience in application architecture, data consistency, offline synchronization, hardware integration, and production support.
+\textbf{Software Engineer with 6+ years of experience} building mobile, web, and desktop applications, backend services, and embedded/IoT systems. Owns end-to-end Flutter marketplace delivery and builds backend services with \textbf{Laravel} and web applications with \textbf{Next.js}. Experienced in offline sync, hardware integration, and production support.
 
 %----------------------------------------------------------------------------------------
 %   CORE TECHNICAL COMPETENCIES
@@ -77,16 +77,16 @@
 \section{Technical Skills}
 \normalsize
 \begin{itemize}[leftmargin=0em,label={}]
-    \item \textbf{Mobile \& Desktop Applications:} Flutter, Electron, Dart, FFI, Bloc, Riverpod, Swift (iOS), Kotlin, MethodChannel.
+    \item \textbf{Mobile \& Desktop Applications:} Flutter, Electron, Dart, FFI, BLoC, Riverpod, Swift (iOS), Kotlin, MethodChannel, push notifications, deep links.
     \item \textbf{Backend \& APIs:} Laravel (PHP), Node.js (NestJS, Express, Fastify), Go, REST APIs, WebSockets.
-    \item \textbf{Databases:} PostgreSQL, MySQL, Redis, Firestore, Supabase, SQL query tuning.
+    \item \textbf{Databases \& Local Storage:} PostgreSQL, MySQL, Redis, Firestore, Supabase, Hive, SQL query tuning.
     \item \textbf{Web Applications:} Next.js, React, Vue.js, Nuxt.js, TypeScript, Tailwind CSS, PWAs.
-    \item \textbf{Embedded \& IoT Systems:} Arduino, MQTT, HTTP, Machine Controller Integration, Sensor Telemetry.
+    \item \textbf{Embedded \& IoT Systems:} Arduino, LoRa, RS-232 serial, MQTT, HTTP, sensor telemetry.
     \item \textbf{Cloud \& Authentication:} AWS (Amplify, Cognito, S3), Firebase, OAuth.
     \item \textbf{Containers \& Orchestration:} Familiarity with Docker containers and Kubernetes.
-    \item \textbf{Build \& Release:} CI/CD, GitHub Actions, Codemagic, Xcode Cloud, Shorebird.
-    \item \textbf{Observability \& Support:} Sentry, Grafana, on-call incident response, root cause analysis.
-    \item \textbf{AI \& Automation:} RAG, n8n, Model Context Protocol (MCP), agent skills, automated code reviews.
+    \item \textbf{Build \& Release:} CI/CD, GitHub Actions, Codemagic, Xcode Cloud, Fastlane, Shorebird.
+    \item \textbf{Observability \& Analytics:} Sentry, Microsoft Clarity, Firebase Crashlytics, GA4, Grafana.
+    \item \textbf{AI Workflows \& Automation:} Codex, Claude, Gemini, Orca, MCP, agent skills, agent loops, RAG, n8n.
 \end{itemize}
 
 %----------------------------------------------------------------------------------------
@@ -98,13 +98,16 @@
 \noindent\textbf{Kick Avenue} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Senior Fullstack Engineer} \hfill \textit{Aug 2025 --- Present}
 \begin{itemize}
-    \item Led the \textbf{application revamp} and defined its architecture and image rendering strategy; developed custom plugins and resolved \textbf{iOS out-of-memory issues}.
-    \item Reduced application size from approximately \textbf{119 MB to 68 MB} through asset audits and Android R8 shrinking; fixed scrolling performance issues.
-    \item Delivered \textbf{Laravel features for selling, disbursement, and offers}; used database transactions and \textbf{pessimistic locking} to prevent duplicate offers under concurrent requests.
-    \item Handled \textbf{on-call incidents} and escalations from Operations, Finance, and Customer Support using Sentry and Grafana; delivered backend and application hotfixes, and wrote and ran database scripts to correct transactional discrepancies.
-    \item Improved \textbf{checkout flows} using GA4 funnel analysis, increasing checkout completion by \textbf{47\%}.
-    \item Contributed to the \textbf{Next.js storefront} and built install banners and deep links for web-to-app navigation.
-    \item Built a shared internal repository of \textbf{AI agent skills and MCP tooling} for UI implementation, animations, commits, pull requests, code reviews, and releases; enabled mobile and frontend teams to reuse and improve workflows aligned with mobile team conventions.
+    \item Led \textbf{Flutter architecture and the app revamp} across checkout, buying, and selling flows; raised \textbf{code review standards}, mentored engineers, and managed \textbf{App Store and Google Play releases}.
+    \item Diagnosed and resolved \textbf{iOS-only OOM crashes}, \textbf{image rendering issues}, and \textbf{scroll lag}.
+    \item Led the \textbf{Swift Package Manager (SPM) migration}; adopted \textbf{Android R8 shrinking} and audited assets, reducing app size from approximately \textbf{119 MB to 68 MB}.
+    \item Revamped the \textbf{checkout UX flow} in the Flutter app using GA4 funnel insights; refactored checkout business logic, increasing checkout completion by \textbf{47\%}.
+    \item Implemented \textbf{push notifications with images} and developed a \textbf{custom push notification debugging tool} for developers and QA.
+    \item Defined the \textbf{deep-link strategy}, debugged routing, and built \textbf{contextual install banners} to support \textbf{web-to-app conversion, checkout conversion, and affiliate features}.
+    \item Automated mobile release workflows with \textbf{Fastlane} and delivered over-the-air updates using \textbf{Shorebird}.
+    \item Maintained and improved \textbf{Laravel selling, disbursement, and offer features} and \textbf{Next.js storefront and checkout flows}; fixed database transaction handling and used \textbf{pessimistic locking} to prevent duplicate offers under concurrent requests.
+    \item Used \textbf{Sentry, Microsoft Clarity, Firebase Crashlytics, GA4, and Grafana} for production monitoring, debugging, and user-journey analysis; handled \textbf{on-call incidents}, delivered application/backend hotfixes, and corrected transactional discrepancies.
+    \item Built a \textbf{shared internal repository of AI agent skills and MCP tooling} for mobile and frontend development, code reviews, and releases.
 \end{itemize}
 
 \vspace{0.15em}
@@ -115,15 +118,6 @@
     \item Developed a \textbf{WhatsApp product inquiry bot} using retrieval-augmented generation (RAG) and n8n to answer client questions about medical products.
 \end{itemize}
 
-\vspace{0.15em}
-\noindent\textbf{Dealls (YC W22)} \hfill \textbf{Jakarta, Indonesia}\\
-\textit{Senior Mobile Engineer} \hfill \textit{Jan 2023 --- May 2025}
-\begin{itemize}
-    \item Developed attendance, leave, scheduling, and mentorship features for \textbf{Kantorku HRIS and Dealls Jobs, serving 100K+ active users}; completed the Flutter null-safety migration \textbf{2 months ahead of schedule}.
-    \item Implemented \textbf{GPS-based check-in and check-out}, retaining valid attendance records offline and synchronizing them when connectivity returned.
-    \item Set up build and release infrastructure with \textbf{Codemagic and GitHub Actions}, and integrated Firebase Crashlytics and Sentry for application monitoring.
-\end{itemize}
-
 \newpage
 
 %----------------------------------------------------------------------------------------
@@ -132,10 +126,19 @@
 \section{Work Experience (Continued)}
 \normalsize
 
+\noindent\textbf{Dealls (YC W22)} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Mobile Engineer} \hfill \textit{Jan 2023 --- May 2025}
+\begin{itemize}
+    \item Developed attendance, leave, scheduling, and mentorship features for \textbf{Kantorku HRIS and Dealls Jobs, serving 100K+ active users}; completed the Flutter null-safety migration \textbf{2 months ahead of schedule}.
+    \item Implemented \textbf{GPS-based check-in and check-out}, retaining valid attendance records offline and synchronizing them when connectivity returned.
+    \item Set up build and release infrastructure with \textbf{Codemagic and GitHub Actions}, and integrated Firebase Crashlytics and Sentry for application monitoring.
+\end{itemize}
+
+\vspace{0.25em}
 \noindent\textbf{Majoo Indonesia} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Senior Mobile \& Client Engineer --- Merchant POS Solutions} \hfill \textit{Apr 2022 --- Jan 2023}
 \begin{itemize}
-    \item Built \textbf{POS cashier features} for desktop registers and tablets, with offline transaction queues and API synchronization when connectivity resumed.
+    \item Built \textbf{POS cashier features} for desktop registers and tablets; used the \textbf{outbox pattern} to queue offline transactions and synchronize them through APIs when connectivity resumed.
     \item Resolved \textbf{Bluetooth and socket communication issues} with thermal receipt printers through native platform integrations.
     \item Migrated the Android codebase to \textbf{shared mobile and desktop applications} with iOS support; built reusable components for registers, tablets, and phones.
 \end{itemize}
@@ -145,7 +148,7 @@
 \textit{Desktop \& Fullstack Engineer} \hfill \textit{Jan 2022 --- Apr 2022}
 \begin{itemize}
     \item Developed \textbf{desktop applications, Android kiosks, and web portals} for smart vending machines using Electron, Flutter, Vue.js, and Nuxt.js.
-    \item Integrated native libraries into desktop applications using \textbf{Foreign Function Interface (FFI)}.
+    \item Integrated native libraries via \textbf{Foreign Function Interface (FFI)} and added \textbf{RS-232 serial communication} to desktop vending applications.
     \item Contributed to \textbf{Laravel and NestJS services} and integrated clients with REST/WebSocket controller APIs for inventory, dispense status, and temperature telemetry.
     \item Built \textbf{offline transaction queues, IPC socket handling, and retry logic} to support vending operations and payment processing during connectivity interruptions.
 \end{itemize}
@@ -164,7 +167,7 @@
 \textit{Research Engineer --- IoT \& Embedded Systems} \hfill \textit{Nov 2019 --- Nov 2021}
 \begin{itemize}
     \item Built an \textbf{industrial IoT monitoring system} combining Arduino sensors, a Node.js backend, and mobile/web dashboards; won \textbf{1st place in the INTIM category} at the United Tractors Value Innovation Awards.
-    \item Processed equipment telemetry over \textbf{MQTT and HTTP}, including temperature, pressure, vibration, GPS, and fuel data; built time-series dashboards and fault alerts for operators.
+    \item Integrated \textbf{LoRa wireless links and RS-232 serial interfaces} for equipment telemetry; processed sensor data over MQTT and HTTP for time-series dashboards and fault alerts.
 \end{itemize}
 
 %----------------------------------------------------------------------------------------

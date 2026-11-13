@@ -14,7 +14,7 @@ CV selection
 
 - [Mobile](../CV_Ferdian_Gunawan_mobile.pdf): strongest evidence for senior Flutter roles, mobile architecture, Swift/Kotlin integrations, performance, store releases, and mentoring.
 - [Mobile + Backend](../CV_Ferdian_Gunawan_Mobile_Backend.pdf): use for roles combining Flutter with Node.js, Laravel, or Go API work.
-- [Fullstack](../CV_Ferdian_Gunawan_Fullstack.pdf): use for React/Next.js, backend, internal systems, and product engineering roles.
+- [Software Engineer](../CV_Ferdian_Gunawan_software_engineer.pdf): use for React/Next.js, backend, internal systems, and product engineering roles.
 
 The candidate evidence comes from the current LaTeX sources in `Result/`. Overall experience is 6+ years; it should not be presented as 6+ years in each individual backend or frontend stack. The CV lists a mechanical engineering diploma, so mandatory S1 requirements are a real screening gap.
 

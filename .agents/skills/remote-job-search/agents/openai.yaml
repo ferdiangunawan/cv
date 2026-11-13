@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remote Job Search"
+  short_description: "Find remote jobs open to Indonesia and verify fit"
+  default_prompt: "Use $remote-job-search to find current remote Flutter jobs open to an Indonesia-based developer and save a sourced shortlist."
