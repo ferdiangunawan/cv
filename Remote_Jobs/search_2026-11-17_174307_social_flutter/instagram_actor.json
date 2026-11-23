@@ -1,0 +1,194 @@
+{
+  "actor": "apify~instagram-hashtag-scraper",
+  "actorId": "reGe1ST3OBgYZSsZJ",
+  "title": "Instagram Hashtag Scraper",
+  "pricingInfos": [
+    {
+      "pricingModel": "PRICE_PER_DATASET_ITEM",
+      "pricePerUnitUsd": 0.0023,
+      "reasonForChange": "",
+      "unitName": "results",
+      "startedAt": "2024-06-23T00:00:00.000Z",
+      "createdAt": "2024-06-06T12:17:45.655Z",
+      "apifyMarginPercentage": 0.2,
+      "notifiedAboutFutureChangeAt": "2024-06-06T12:18:24.682Z",
+      "notifiedAboutChangeAt": "2024-06-23T00:39:16.581Z"
+    },
+    {
+      "minimalMaxTotalChargeUsd": null,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Each result written to the dataset.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.0023,
+            "isPrimaryEvent": true
+          }
+        }
+      },
+      "createdAt": "2025-12-12T13:16:24.997Z",
+      "startedAt": "2025-12-12T13:16:24.997Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": null,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Each result written to the dataset.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.0023,
+            "isPrimaryEvent": true
+          }
+        }
+      },
+      "createdAt": "2026-02-20T11:55:22.117Z",
+      "startedAt": "2026-02-20T11:55:22.117Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": null,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Each result written to the dataset.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0026
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0021
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0019
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0014
+              }
+            },
+            "isPrimaryEvent": true
+          }
+        }
+      },
+      "createdAt": "2026-04-09T09:34:24.362Z",
+      "startedAt": "2026-04-09T09:34:24.362Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.0026,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": false,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Each result written to the dataset.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0026
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0021
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0019
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0014
+              }
+            },
+            "isPrimaryEvent": true
+          }
+        }
+      },
+      "createdAt": "2026-07-14T11:34:41.603Z",
+      "startedAt": "2026-07-14T11:34:41.603Z",
+      "apifyMarginPercentage": 0.2
+    }
+  ],
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 10000,
+    "memoryMbytes": 1024
+  },
+  "buildId": "b2XqpGGZJthH1aoQe",
+  "inputSchema": {
+    "title": "Input schema for Instagram hashtag scraper",
+    "type": "object",
+    "description": "This scraper will let you scrape Instagram posts or reels that include the hashtag of your choice. To scrape hashtag results, just type in a <b>#\ufe0f\u20e3 Hashtag</b>, choose <b>\ud83d\udcdd\ud83c\udf9e\ufe0f What you want to scrape</b>, and the <b>\ud83d\udcaf Number of results</b>. Alternatively, you could also choose to scrape by <b>\ud83d\udd0e Keyword instead of hashtag</b>. Then click &#9655;<b> Start </b>, and your data is on its way! <br><br>\u26a0\ufe0f Free usage covers just the first page of results. Upgrade to <a href='https://console.apify.com/billing/current-period' target='_blank' rel='noopener'>Starter plan</a> for full access. If you need any guidance, just <a href='https://apify.it/43PnE99' target='_blank' rel='noopener'>follow this video tutorial</a>. <br><br>\ud83c\udf9e\ufe0f If you would like to scrape reels in more detail, go for our <a href='https://console.apify.com/actors/xMc5Ga1oCONPmWJIa/input' target='_blank' rel='noopener'>Instagram Reel Scraper</a>. <br>\ud83d\udd25 If you would like to find popular reels by search (new feature), go for our <a href='https://console.apify.com/actors/DrF9mzPPEuVizVF4l/input' target='_blank' rel='noopener'>Instagram Search Scraper</a>. <br>\ud83d\udcca If you would like to discover what other hashtags are out there for your topic + their reach, go for our <a href='https://console.apify.com/actors/cHedUknx10dsaavpI' target='_blank' rel='noopener'>Instagram Analytics Scraper</a>.",
+    "schemaVersion": 1,
+    "properties": {
+      "hashtags": {
+        "title": "#\ufe0f\u20e3 Hashtags or keywords",
+        "type": "array",
+        "description": "Type in or paste the hashtag with or without <code>#</code> symbol.<br><br> \u26a0\ufe0f Each hashtag is treated as <strong>one single search term</strong>. If you put several words in one line (e.g. <code>travel photography food</code>), they'll be merged into a single hashtag (<code>#travelphotographyfood</code>). To search for terms separately, add each one as its own entry using the <strong>&#43; Add</strong> button \u2014 and use keyword search if you need multi-word phrases. <br><br>\ud83d\udd0e <strong>Searching by keyword?</strong> Add your keywords in this same field, then enable <strong>Scrape with a keyword instead of hashtag</strong> toggle below. You can add as many keywords as you like in one field, space-separated.",
+        "editor": "stringList",
+        "items": {
+          "type": "string",
+          "pattern": "^\\s*#?[^!?.,:;\\-+=*&%$#@/\\~^|<>()[\\]{}\"'`]+$"
+        },
+        "prefill": [
+          "natgeo"
+        ]
+      },
+      "keywordSearch": {
+        "title": "\ud83d\udd0e Scrape with a keyword instead of hashtag",
+        "type": "boolean",
+        "description": "Enable this option if you want to get posts or reels by a specific keyword instead of a hashtag. Add your keywords to the <strong>Hashtags or keywords</strong> field above. Unlike with hashtags, <b>multiple words are supported as keywords</b>, just add spaces between them. The dataset will be slightly different than the one produced by hashtag. <a href='https://apify.com/apify/instagram-hashtag-scraper#what-is-the-difference-between-extracting-instagram-data-by-hashtag-and-by-keyword' target='_blank' rel='noopener'>See examples here</a> with the difference between hashtag and keyword extraction.",
+        "editor": "checkbox"
+      },
+      "resultsType": {
+        "title": "\ud83d\udcdd \ud83c\udf9e\ufe0f Content type",
+        "type": "string",
+        "description": "Choose whether to scrape posts or reels for the selected hashtags or keywords.",
+        "editor": "select",
+        "enum": [
+          "posts",
+          "reels",
+          "stories"
+        ],
+        "enumTitles": [
+          "Scrape posts",
+          "Scrape reels",
+          " "
+        ],
+        "default": "posts",
+        "prefill": "posts"
+      },
+      "resultsLimit": {
+        "title": "\ud83d\udcaf Maximum posts or reels per hashtag or keyword",
+        "type": "integer",
+        "description": "Set the maximum number of results (reels or posts) you want to scrape. If you set this to <code>5</code>, you will scrape 5 posts for each hashtag or keyword you provide. With this setup, if you decide to add <code>7</code> different hashtags or keywords, you will scrape <code>35</code> posts altogether.<br><br>\u26a0\ufe0f Free usage covers just the first page of results. To get more pages, <a href='https://console.apify.com/billing/current-period' target='_blank' rel='noopener'>Upgrade your plan</a>.",
+        "editor": "number",
+        "prefill": 20,
+        "minimum": 1
+      }
+    },
+    "required": [
+      "hashtags"
+    ]
+  }
+}

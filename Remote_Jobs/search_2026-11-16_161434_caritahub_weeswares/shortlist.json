@@ -1,0 +1,108 @@
+{
+  "checked_at": "2026-11-16T16:14:34.796307+07:00",
+  "scope": "Find application routes for CaritaHub or WeesWares Flutter roles",
+  "company_relationship": {
+    "summary": "Weeswares identifies CaritaHub as its in-house senior-care platform.",
+    "source": "https://www.weeswares.com/"
+  },
+  "shortlist": [
+    {
+      "company": "PT. CaritaHub Peduli Lansia",
+      "role": "Flutter Developer",
+      "classification": "confirm_first",
+      "availability": "Accessible detail page presents an Apply button and no closed notice; an unfilled opening is not independently confirmed.",
+      "job_url": "https://glints.com/id/opportunities/jobs/flutter-developer/7724281b-2334-4e9f-bd3b-3c56a9860dc8",
+      "application_url": "https://glints.com/id/opportunities/jobs/flutter-developer/7724281b-2334-4e9f-bd3b-3c56a9860dc8",
+      "location": "Surabaya, Indonesia in board location/company office; hybrid",
+      "indonesia_eligibility": "Indonesia-based role; fully remote from Jakarta is unconfirmed.",
+      "employment": "Full-time",
+      "hours": "Undisclosed",
+      "pay": {
+        "currency": "IDR",
+        "minimum": 6000000,
+        "maximum": 10000000,
+        "period": "month",
+        "gross_or_net": "Undisclosed"
+      },
+      "candidate_floor": "Saved target is USD 1,200 gross/month. No foreign-exchange conversion performed; negotiate senior-level compensation rather than assume this range meets the target.",
+      "qualifications": "1-3 years; minimum high school/vocational high school. No compulsory CS degree shown.",
+      "fit": [
+        "Flutter state management and performance work at Kick Avenue",
+        "Android/iOS store releases and REST integration"
+      ],
+      "questions": [
+        "Is the role still hiring?",
+        "Is fully remote work from Jakarta allowed?",
+        "Is there a senior/lead opening with a different pay range?",
+        "Does this listing correspond to the Batam recruiter post?"
+      ],
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "sources": [
+        "https://glints.com/id/opportunities/jobs/flutter-developer/7724281b-2334-4e9f-bd3b-3c56a9860dc8",
+        "https://glints.com/id/find-jobs/loker-flutter-developer-batam"
+      ]
+    },
+    {
+      "company": "WeesWares Pte Ltd / CaritaHub",
+      "role": "Flutter Developer, mid-senior recruiting post",
+      "classification": "confirm_first",
+      "availability": "Older recruiting post remains accessible; current vacancy and form acceptance cannot be confirmed.",
+      "job_url": "https://www.linkedin.com/posts/fianurfitriana_weeswares-pte-ltd-caritahub-peduli-lansia-activity-7419564558454968320-zQ1a",
+      "application_url": "https://docs.google.com/forms/d/e/1FAIpQLSeKsP3jdRW6xaqBDrojsZpU5OaXFjzkwZACYNQC3lqQh7RvwA/viewform",
+      "redirect_chain": [
+        "https://lnkd.in/gkm9xfzM",
+        "https://bit.ly/RecruitmentCaritaHub",
+        "https://forms.gle/1Q731ND9BwuANvhW8",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeKsP3jdRW6xaqBDrojsZpU5OaXFjzkwZACYNQC3lqQh7RvwA/viewform"
+      ],
+      "redirect_verification": "bit.ly -> forms.gle -> docs.google.com verified with live HTTP redirects; Google destination returned HTTP 401. LinkedIn short-link opening failed in this run.",
+      "location": "Batam, Indonesia; hybrid, described as mostly remote",
+      "indonesia_eligibility": "Indonesia placement confirmed; remote work from Jakarta and required attendance unconfirmed.",
+      "pay": "Undisclosed; USD 1,200 gross/month floor unconfirmed",
+      "hours": "Undisclosed",
+      "employment": "Not explicit in this role-specific post",
+      "qualifications": "English required; Flutter/Dart, state management, API integration and store releases. Header says mid-senior, but text accepts 1-3 years and strong fresh-graduate portfolios.",
+      "fit": [
+        "Flutter architecture, Riverpod/BLoC and debugging",
+        "Release ownership across both app stores"
+      ],
+      "questions": [
+        "Is the Flutter opening currently accepting applications?",
+        "Is Batam attendance mandatory?",
+        "What is the senior/lead salary band?",
+        "Is GraphQL experience required?"
+      ],
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "sources": [
+        "https://www.linkedin.com/posts/fianurfitriana_weeswares-pte-ltd-caritahub-peduli-lansia-activity-7419564558454968320-zQ1a",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeKsP3jdRW6xaqBDrojsZpU5OaXFjzkwZACYNQC3lqQh7RvwA/viewform"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "role": "WeesWares Flutter Developer, remote freelance Indonesia",
+      "url": "https://id.linkedin.com/jobs/view/flutter-developer-at-weeswares-pte-ltd-4064808934",
+      "status": "LinkedIn explicitly says no longer accepting applications"
+    },
+    {
+      "role": "CaritaHub Flutter Developer Intern",
+      "url": "https://glints.com/id/opportunities/jobs/flutter-developer-intern/d1e81c1b-f195-41b2-8afe-53257d1ef715",
+      "status": "Closed; internship also below current senior target"
+    }
+  ],
+  "general_contacts": {
+    "source": "https://www.weeswares.com/",
+    "emails": [
+      "hello@caritahub.com",
+      "hello@weeswares.com"
+    ],
+    "note": "General inquiry addresses, not advertised Flutter application inboxes."
+  },
+  "limitations": [
+    "No application submitted, CV uploaded, or recruiter contacted.",
+    "No Apify run or paid scraping used.",
+    "A publicly displayed Apply button does not establish that the job remains unfilled."
+  ],
+  "cv_copy_check": "Root mobile PDF matches Result copy."
+}

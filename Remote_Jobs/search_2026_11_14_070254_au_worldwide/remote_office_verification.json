@@ -1,0 +1,27 @@
+{
+  "url": "https://remoteoffice.zohorecruit.com/jobs/Careers/776047000006458315",
+  "checked_at": "2026-11-14T07:02:54.799728+07:00",
+  "http_status": 200,
+  "final_url": "https://remoteoffice.zohorecruit.com/jobs/Careers/776047000006458315",
+  "selected_fields": {
+    "Country": [
+      "null"
+    ],
+    "City": [
+      "null"
+    ],
+    "Date_Opened": [
+      "\"2026-03-24\""
+    ],
+    "Publish": [
+      "true"
+    ],
+    "Posting_Title": [
+      "\"Mobile Front-End Developer (Flutter + Flutter Web\\/ React Native)\""
+    ],
+    "Job_Opening_Status": [],
+    "Remote_Job": [
+      "true"
+    ]
+  }
+}

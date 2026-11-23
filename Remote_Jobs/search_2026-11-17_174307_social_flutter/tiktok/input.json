@@ -1,0 +1,24 @@
+{
+  "searchQueries": [
+    "lowongan flutter developer",
+    "loker flutter developer",
+    "flutter developer hiring remote",
+    "flutter developer job indonesia"
+  ],
+  "searchSection": "/video",
+  "resultsPerPage": 25,
+  "videoSearchSorting": "LATEST",
+  "videoSearchDateFilter": "LAST_3_MONTHS",
+  "shouldDownloadVideos": false,
+  "shouldDownloadCovers": false,
+  "shouldDownloadSlideshowImages": false,
+  "shouldDownloadAvatars": false,
+  "shouldDownloadMusicCovers": false,
+  "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+  "aiVideoDescription": false,
+  "aiVideoSummary": false,
+  "commentsPerPost": 0,
+  "maxFollowersPerProfile": 0,
+  "maxFollowingPerProfile": 0,
+  "proxyCountryCode": "None"
+}

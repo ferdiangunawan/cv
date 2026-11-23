@@ -1,0 +1,346 @@
+{
+  "checked_date": "2026-11-15",
+  "timezone": "Asia/Jakarta",
+  "scope": "Company career pages and employer ATS listings requiring mobile plus backend; Indonesian onsite/hybrid included by user clarification, overseas roles must allow remote work from Indonesia.",
+  "method": "Public web discovery, employer-page review, ten bounded direct HTTP checks. Nine returned 200; Openfair returned 403 but was readable using the web reader. No blocked-page retries, paid scraping, messages or applications.",
+  "remote_salary_floor": {
+    "currency": "USD",
+    "gross_per_month": 1200,
+    "source": "Saved candidate preferences, not an opening salary request"
+  },
+  "onsite_salary_floor": null,
+  "candidate_evidence": [
+    "Result/CV_Ferdian_Gunawan_software_engineer.tex",
+    "Result/CV_Ferdian_Gunawan_Mobile_Backend.tex"
+  ],
+  "cv_recommendation": "Use the current software_engineer PDF for combined roles because it explicitly describes current Laravel ownership plus Node.js, Flutter and Next.js. Root PDFs match Result copies.",
+  "classification": "Apply now means the page presents recruitment and location eligibility, not proof that the role is unfilled. Confirm first marks material eligibility, scope or qualification questions. Watchlist is not a current recommendation.",
+  "source_check_file": "source_checks.json",
+  "shortlist": [
+    {
+      "id": "grab",
+      "company": "Grab",
+      "role": "Senior Software Engineer, Fullstack - Merchant Experience",
+      "group": "apply_now",
+      "scope": "Mobile plus backend; Go emphasis",
+      "source_type": "company_career_page",
+      "job_url": "https://www.grab.careers/en/jobs/744000159289379/senior-software-engineer-fullstack-merchant-experience/",
+      "application_url": "https://jobs.smartrecruiters.com/Grab/744000159289379-senior-software-engineer-fullstack-merchant-experience",
+      "application_status": "Apply link reached the SmartRecruiters application shell; form submission was not attempted.",
+      "availability": "Listed with Apply Now; employer JobPosting metadata dated 2026-11-03.",
+      "indonesia_eligibility": "Confirmed Jakarta role.",
+      "arrangement": "Full-time, onsite Jakarta; on-call rotation.",
+      "pay": "Undisclosed",
+      "salary_floor": "No fixed local salary floor applied.",
+      "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+      "fit": [
+        "Majoo merchant POS and Kick Avenue commerce match the product domain.",
+        "Flutter architecture, Laravel transaction handling, production incidents and CI/CD demonstrate work across the client and backend."
+      ],
+      "gaps": [
+        "Deep Go expertise and scaled distributed systems require stronger evidence than the CV currently provides.",
+        "Six-plus years is overall experience, not six-plus years in every backend technology. DynamoDB is not established.",
+        "No mandatory degree was listed on the reviewed job page."
+      ],
+      "hours": "Office schedule not published; mobile on-call explicitly listed.",
+      "sector": "Merchant software; no explicit banking, lending, insurance or gambling assignment described."
+    },
+    {
+      "id": "openfair",
+      "company": "Openfair",
+      "role": "Full Stack Flutter Developer",
+      "group": "apply_now",
+      "scope": "Flutter plus Firebase; custom backend/API ownership needs confirmation",
+      "source_type": "company_career_page",
+      "job_url": "https://openfair.co/job-opening/full-stack-flutter-developer",
+      "application_url": "https://airtable.com/embed/appyYu2Y6CSVVYEwy/pag4BDglxhvSMn8aH/form",
+      "application_email": "career@openfair.co",
+      "application_status": "Employer email published; linked Airtable embed resolves but fields were not extractable.",
+      "availability": "Still listed under Open Positions. No posting/closing date shown. Web reader retrieved the page; direct HTTP scrape returned 403 and was not retried.",
+      "indonesia_eligibility": "Employer explicitly says worldwide remote.",
+      "arrangement": "Full-time, long-term; at least 40 hours/week.",
+      "pay": "Advertised $80,000-135,000/year; currency and gross/net basis unspecified. Page also says hourly rate to be discussed.",
+      "salary_floor": "Not normalized or confirmed against USD 1,200/month until currency and applicable package are clarified.",
+      "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+      "fit": [
+        "Garapin Flutter and Firebase Cloud Functions are a close platform match.",
+        "Kick Avenue marketplace workflows and app releases match the product and delivery needs."
+      ],
+      "gaps": [
+        "Firebase is the stated backend; confirm how much work involves server logic rather than client integration.",
+        "Clarify currency, employment versus contracting, and current vacancy.",
+        "No mandatory degree listed."
+      ],
+      "hours": "Flexible hours advertised; required overlap not published.",
+      "sector": "Business-acquisition marketplace. Contains finance/insurance business categories; confirm assignment if those activities matter to sector screening."
+    },
+    {
+      "id": "memodio",
+      "company": "memodio",
+      "role": "Flutter & Node.js Fullstack Engineer",
+      "group": "confirm_first",
+      "scope": "Explicit Flutter client and Node.js API ownership",
+      "source_type": "employer_ATS_JOIN",
+      "job_url": "https://join.com/companies/memodio/16948142-flutter-and-node-js-fullstack-engineer-f-m-d-fully-remote",
+      "application_url": "https://join.com/companies/memodio/16948142-flutter-and-node-js-fullstack-engineer-f-m-d-fully-remote",
+      "application_status": "Apply now button visible; application dialog not exercised.",
+      "availability": "Accessible employer ATS advert; structured original date 2026-08-27. Dynamic updated timestamp is not treated as a new posting.",
+      "indonesia_eligibility": "Visible description explicitly permits worldwide work; JobPosting applicantLocationRequirements metadata says Germany. Confirm Indonesian contracting because the sources within the same page disagree.",
+      "arrangement": "Employment or freelance advertised; details show 37 hours/week.",
+      "pay": "Undisclosed in the current employer page and its JobPosting metadata. Third-party mirrors show EUR 35,000-55,000/year, not employer-confirmed.",
+      "salary_floor": "Unconfirmed against USD 1,200 gross/month.",
+      "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+      "fit": [
+        "Flutter app ownership and performance work at Kick Avenue match maintaining an existing production product.",
+        "Garapin Node.js APIs, functions and order integrations demonstrate backend delivery rather than mobile-only experience."
+      ],
+      "gaps": [
+        "Resolve country metadata mismatch before a substantial assessment.",
+        "Regulated medical software and accessibility for older users are useful learning areas; not mandatory prior experience.",
+        "No mandatory degree listed; English required and German optional."
+      ],
+      "hours": "At least four hours inside 09:00-17:00 Berlin in requirements; introduction instead says 09:00-18:00. Use the stricter window. 15:00-19:00 WIB supplies four hours in winter; 14:00-18:00 WIB in summer.",
+      "sector": "Digital medical treatment app; insurance reimbursement is its distribution/payment model, not an insurance-development assignment.",
+      "discovery": "Rechecked lead from the earlier search."
+    },
+    {
+      "id": "magentic_ai",
+      "company": "Magentic AI",
+      "role": "Full Stack Developer - React Native & Flutter",
+      "group": "confirm_first",
+      "scope": "Flutter or React Native, React/Next.js, Node.js APIs and databases",
+      "source_type": "company_career_page",
+      "job_url": "https://www.gomagentic.com/company/jobs/full-stack-developer-react-native-and-flutter",
+      "application_url": "https://www.gomagentic.com/company/jobs/full-stack-developer-react-native-and-flutter",
+      "application_status": "Apply for this Role control present; application dialog not exercised.",
+      "availability": "Listed on the company's jobs index; page and JobPosting date 2026-10-02.",
+      "indonesia_eligibility": "JobPosting metadata explicitly says Worldwide; visible advert says Remote without a country list. Promising evidence, but confirm Indonesia payroll/contracting.",
+      "arrangement": "Full-time remote; 2+ years required.",
+      "pay": "Undisclosed",
+      "salary_floor": "Unconfirmed against USD 1,200 gross/month.",
+      "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+      "fit": [
+        "Current Flutter, Next.js, Node.js/NestJS and SQL skills match the actual stack.",
+        "Push notifications, deep links, authentication and AI development tooling match several stated responsibilities."
+      ],
+      "gaps": [
+        "Requirements accept at least one of Flutter or React Native; both are an advantage, not mandatory despite the title.",
+        "Confirm senior scope, pay and actual client sector.",
+        "No mandatory degree listed."
+      ],
+      "hours": "Required overlap and office attendance not published.",
+      "sector": "AI/automation agency; specific client assignment not identified."
+    },
+    {
+      "id": "shortica",
+      "company": "Shortica",
+      "role": "Full Stack Engineer",
+      "group": "confirm_first",
+      "scope": "Explicit Node.js/Fastify services and Flutter mobile development",
+      "source_type": "company_career_page",
+      "job_url": "https://www.shortica.com/careers/13-fullstack",
+      "application_url": "https://www.shortica.com/careers/13-fullstack",
+      "application_email": "careers@shortica.com",
+      "application_status": "CV upload form and recruiting email visible.",
+      "availability": "Listed in current careers index; no dated posting/deadline visible.",
+      "indonesia_eligibility": "Unconfirmed. Advert says Remote / Israel, which does not establish worldwide hiring.",
+      "arrangement": "Full-time; 5+ years of software engineering.",
+      "pay": "Undisclosed",
+      "salary_floor": "Unconfirmed against USD 1,200 gross/month.",
+      "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+      "fit": [
+        "Flutter and Node.js production work match the two core responsibilities.",
+        "Consumer commerce delivery and incident work support end-to-end feature ownership."
+      ],
+      "gaps": [
+        "Ask whether an Indonesia-based contractor can join and what hours are required.",
+        "Production Kubernetes deployment/scaling is required; current CV states familiarity, not deep operational ownership.",
+        "No mandatory degree listed. Video/streaming is a bonus rather than proven experience."
+      ],
+      "hours": "Not published.",
+      "sector": "Short-form drama entertainment app; no gambling assignment described."
+    },
+    {
+      "id": "belli",
+      "company": "Belli",
+      "role": "Engineering openings across mobile, backend and frontend",
+      "group": "confirm_first",
+      "scope": "Separate roles; employer welcomes people strong in two areas, but combined role is not guaranteed",
+      "source_type": "company_career_page",
+      "job_url": "https://www.belli.ai/company/careers/engineering",
+      "application_url": "https://www.belli.ai/company/careers",
+      "application_email": "careers@belli.ai",
+      "application_status": "Apply link leads to careers page; published recruiting email offers a direct route.",
+      "availability": "Explicit rolling openings.",
+      "indonesia_eligibility": "Explicitly open to people based in Indonesia or Malaysia.",
+      "arrangement": "Remote with roughly two weeks of in-person onboarding, including airport work. Often starts paid part-time before full-time.",
+      "pay": "Undisclosed",
+      "salary_floor": "Full-time floor unconfirmed; part-time pay must be assessed separately.",
+      "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+      "fit": [
+        "Offline POS and operational integrations are relevant to cargo workflows.",
+        "Next.js, Go/PostgreSQL familiarity and WebSocket experience provide a possible cross-team contribution."
+      ],
+      "gaps": [
+        "React Native is the mobile requirement; Flutter is only a bonus. CV does not establish React Native production work.",
+        "Confirm combined scope, onboarding location, travel reimbursement, Go depth and senior-level budget.",
+        "Company explicitly warns of demanding hours and operational urgency. No degree requirement listed."
+      ],
+      "hours": "Not specified; operational incidents may happen at night.",
+      "sector": "Airline cargo software."
+    },
+    {
+      "id": "sanberhub",
+      "company": "Sanberhub / Sanbercode talent portal",
+      "role": "Mobile Developer",
+      "group": "confirm_first",
+      "scope": "Explicit Flutter and Node.js backend services",
+      "source_type": "company_talent_portal_not_confirmed_end_employer",
+      "job_url": "https://talent.sanbercode.com/career/opportunity/mobile-developer",
+      "application_url": "https://talent.sanbercode.com/career/opportunity/mobile-developer/apply",
+      "application_status": "Apply link published; web reader could not retrieve its destination.",
+      "availability": "Page says Active but original posting date is 2026-04-07. Reconfirm recruitment.",
+      "indonesia_eligibility": "Jakarta Pusat, WFO.",
+      "arrangement": "Full-time onsite.",
+      "pay": "IDR 7,000,000-9,000,000/month; gross/net unspecified.",
+      "salary_floor": "No fixed local floor applied; lower-priority given senior profile.",
+      "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+      "fit": [
+        "Flutter product development is directly relevant.",
+        "Node.js production backend work matches the explicit backend duty."
+      ],
+      "gaps": [
+        "Bachelor's in computing or a related field requested; mechanical-engineering diploma is a mismatch requiring flexibility.",
+        "2-3-year level and advertised pay are below the scope sought for senior roles.",
+        "Confirm end employer, client sector, current vacancy and working application route."
+      ],
+      "hours": "Office hours not published.",
+      "sector": "Client/end employer not identified."
+    },
+    {
+      "id": "koldatech",
+      "company": "KoldaTech",
+      "role": "Senior Flutter Developer",
+      "group": "apply_now",
+      "scope": "Adjacent mobile-first option; backend exposure is only a bonus",
+      "source_type": "company_career_page",
+      "job_url": "https://koldatech.com/careers-vacansy/7",
+      "application_url": "https://koldatech.com/careers-vacansy/apply/7",
+      "application_status": "Application form accessible.",
+      "availability": "Open role with application page; no date visible.",
+      "indonesia_eligibility": "Explicit worldwide remote.",
+      "arrangement": "Full-time or long-term contract.",
+      "pay": "Undisclosed",
+      "salary_floor": "Unconfirmed against USD 1,200 gross/month.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Flutter architecture, Riverpod/BLoC and app release ownership fit senior duties.",
+        "Kotlin/Swift integrations, open-source packages and backend experience match bonuses."
+      ],
+      "gaps": [
+        "Does not require backend ownership, so it is outside the strict combined-role shortlist.",
+        "Confirm client sector; agency lists finance, insurance and other industries.",
+        "No mandatory degree listed."
+      ],
+      "hours": "Distributed team; overlap not published.",
+      "sector": "Specific assignment unknown.",
+      "discovery": "Rechecked earlier lead."
+    },
+    {
+      "id": "meratus",
+      "company": "Meratus Group",
+      "role": "Mobile Developer (Flutter)",
+      "group": "confirm_first",
+      "scope": "Adjacent mobile-first role; backend knowledge is a bonus",
+      "source_type": "employer_ATS_Manatal",
+      "job_url": "https://www.careers-page.com/meratus/job/X944V94Y",
+      "application_url": "https://www.careers-page.com/meratus/job/X944V94Y/apply",
+      "application_status": "Application form accessible.",
+      "availability": "Employer ATS vacancy accessible; no posting date visible.",
+      "indonesia_eligibility": "Indonesian employer; role location not stated in reviewed ATS description. Confirm placement.",
+      "arrangement": "Attendance and contract type not stated on the reviewed role page.",
+      "pay": "Undisclosed",
+      "salary_floor": "Unconfirmed; no fixed local floor applied.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Enterprise mobile workflows and REST integration match Dealls and Majoo experience.",
+        "Flutter state management, stability and rendering work match core responsibilities."
+      ],
+      "gaps": [
+        "Backend concepts are an advantage, not server-development ownership.",
+        "Confirm senior scope, location, attendance and budget; advert asks for 2-3+ years.",
+        "No mandatory degree listed."
+      ],
+      "hours": "Not stated.",
+      "sector": "Logistics and ERP.",
+      "discovery": "Rechecked earlier lead."
+    },
+    {
+      "id": "walturn",
+      "company": "Walturn",
+      "role": "Senior Software Engineer - Flutter",
+      "group": "watchlist",
+      "scope": "Mobile-first; not a verified current combined opening",
+      "source_type": "company_career_page",
+      "job_url": "https://www.walturn.com/careers/senior-software-engineer-flutter",
+      "application_url": "https://forms.gle/ciPGpntdy67ueroM6",
+      "application_status": "Form link published, not submitted or fully verified.",
+      "availability": "Conflicting status: Active label, but deadline 2025-04-20 and expected start 2025-05-01.",
+      "indonesia_eligibility": "Indonesia explicitly listed; remote.",
+      "arrangement": "Full-time remote.",
+      "pay": "Undisclosed",
+      "salary_floor": "Unconfirmed against USD 1,200 gross/month.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Senior Flutter architecture and mentoring fit the role.",
+        "Native integrations, profiling, open-source work and release pipelines fit several requirements."
+      ],
+      "gaps": [
+        "Confirm a new hiring round before treating this as open.",
+        "Bachelor's degree requirement conflicts with diploma.",
+        "Adjacent mobile-first scope and unknown client assignment."
+      ],
+      "hours": "Not stated.",
+      "sector": "Agency assignment unknown.",
+      "discovery": "Rechecked earlier lead."
+    }
+  ],
+  "rejected": [
+    {
+      "company": "Code.id",
+      "role": "Flutter Frontend Developer",
+      "reason": "Employer-posted Kalibrr listing says closed.",
+      "url": "https://www.kalibrr.id/c/code-id/jobs/271801/flutter-frontend-developer"
+    },
+    {
+      "company": "AdIns",
+      "role": "Fullstack Developer",
+      "reason": "Insurance systems assignment conflicts with saved sector exclusions; also requires C#/.NET and a computing bachelor's.",
+      "url": "https://karirhub.kemnaker.go.id/lowongan-dalam-negeri/lowongan/fullstack-developer-01a1c424-5ec2-70b7-9cc5-25768adc04bb"
+    },
+    {
+      "company": "AppUp Labs",
+      "role": "Full Stack Developer",
+      "reason": "Employer specifies remote India; Flutter is handled by separate developers.",
+      "url": "https://www.appuplabs.com/careers/fullstack-developer"
+    },
+    {
+      "company": "Malao",
+      "role": "Flutter Full Stack Developer",
+      "reason": "Employer role document offers Munich relocation; not verified remote from Indonesia.",
+      "url": "https://malao.com/jobs/Flutter%20Full%20Stack%20Developer%20-%20Malao%20Role%20Description.pdf"
+    },
+    {
+      "company": "Workwox",
+      "role": "Flutter engineer",
+      "reason": "Remote restricted to Pakistan.",
+      "url": "https://www.workwox.com/careers"
+    },
+    {
+      "company": "Progress Group",
+      "role": "Mobile Developer - Flutter, Laravel / Node.js",
+      "reason": "Board match found at IDR 6.55-9 million/month onsite North Jakarta, but company career source and application route not verified. Omitted from primary shortlist.",
+      "url": "https://freehire.me/jobs/mobile-developer-flutter-laravel-node-js-progress-group-56qwa3gz"
+    }
+  ]
+}

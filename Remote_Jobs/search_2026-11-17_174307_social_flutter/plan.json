@@ -1,0 +1,26 @@
+{
+  "total_cap_usd": 1.5,
+  "approval": "not_authorized_user_selected_free_web_only",
+  "platforms": {
+    "instagram": {
+      "actor": "apify~instagram-hashtag-scraper",
+      "cap_usd": 0.4,
+      "max_items": 125,
+      "timeout": 600
+    },
+    "tiktok": {
+      "actor": "clockworks~tiktok-scraper",
+      "cap_usd": 0.85,
+      "max_items": 100,
+      "timeout": 600
+    },
+    "threads": {
+      "actor": "scrapersdelight~threads-keyword-search-scraper",
+      "cap_usd": 0.25,
+      "max_items": 150,
+      "timeout": 600
+    }
+  },
+  "authorized_spend_usd": 0,
+  "execution_method": "free_web_search"
+}

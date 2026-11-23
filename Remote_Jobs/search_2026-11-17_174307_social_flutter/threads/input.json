@@ -1,0 +1,18 @@
+{
+  "keywords": [
+    "lowongan flutter",
+    "loker flutter",
+    "hiring flutter",
+    "flutter developer remote",
+    "flutter developer indonesia",
+    "flutter freelance"
+  ],
+  "searchType": "both",
+  "passesPerSurface": 1,
+  "maxPostsPerKeyword": 25,
+  "maxItems": 150,
+  "postedWithinDays": 90,
+  "excludeReplies": false,
+  "onlyWithLinks": false,
+  "requestConcurrency": 2
+}

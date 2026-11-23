@@ -1,0 +1,135 @@
+{
+  "actor": "scrapersdelight~threads-keyword-search-scraper",
+  "actorId": "Cg2MaELd6ZJ0anAxA",
+  "title": "Threads Keyword & Hashtag Search Scraper \u2014 Posts + Metrics",
+  "pricingInfos": [
+    {
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": false,
+      "minimalMaxTotalChargeUsd": null,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "post-scraped": {
+            "eventTitle": "Per post returned",
+            "eventDescription": "Charged once for each Threads post delivered to the dataset \u2014 post text, URL, exact timestamp, likes, replies, reposts and quotes, media type and URLs, hashtags, mentions, outbound links, and the author's username, display name, id, profile URL and verified flag. Posts already returned earlier in the same run are de-duplicated and billed once. A keyword threads.com refuses to serve is not billed at all.",
+            "isOneTimeEvent": false,
+            "isPrimaryEvent": true,
+            "eventPriceUsd": 0.001
+          }
+        }
+      },
+      "startedAt": "2026-09-02T04:39:31.000Z",
+      "createdAt": "2026-09-02T04:39:32.364Z",
+      "apifyMarginPercentage": 0.2
+    }
+  ],
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 3600,
+    "memoryMbytes": 512
+  },
+  "buildId": "BRLt0wH8FiJmaTbWt",
+  "inputSchema": {
+    "title": "Threads Keyword & Hashtag Search Scraper input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+      "keywords": {
+        "title": "Keywords / hashtags",
+        "type": "array",
+        "description": "One search term per line. Plain words (`coffee shop`), hashtags (`#marketing`) and pasted Threads search URLs all work. Leave empty to run the built-in sample so you can see the output shape.",
+        "editor": "stringList",
+        "default": [],
+        "prefill": [
+          "coffee"
+        ]
+      },
+      "searchType": {
+        "title": "Which search surface",
+        "type": "string",
+        "description": "`top` is the main Threads search results page (serp_type=default). `tags` is the hashtag surface for the same term. They return overlapping but genuinely different sets \u2014 measured 2026-09-02, the two surfaces shared only 6-11 of ~21 posts each \u2014 so `both` is the default and yields the most unique posts per term.",
+        "enum": [
+          "both",
+          "top",
+          "tags"
+        ],
+        "enumTitles": [
+          "Both (most coverage)",
+          "Top results only",
+          "Hashtag surface only"
+        ],
+        "default": "both",
+        "editor": "select"
+      },
+      "passesPerSurface": {
+        "title": "Passes per surface",
+        "type": "integer",
+        "description": "How many times to re-request each surface. Threads has no logged-out pagination cursor, but the SERP rotates between requests, so extra passes surface posts the first one missed. Measured over 3 passes x 2 surfaces (6 requests): 52 unique posts for `coffee`, 54 for `marketing`, versus ~21 from a single request. You are billed per delivered post, so a pass that returns nothing new costs nothing.",
+        "default": 1,
+        "prefill": 1,
+        "minimum": 1,
+        "maximum": 5
+      },
+      "maxPostsPerKeyword": {
+        "title": "Max posts per keyword",
+        "type": "integer",
+        "description": "Stop collecting a term once this many posts have been delivered for it. The realistic ceiling from the logged-out search surfaces is roughly 50-70 unique posts per term, so a higher number simply means 'no per-term cap'. 0 = no cap.",
+        "default": 100,
+        "prefill": 25,
+        "minimum": 0
+      },
+      "maxItems": {
+        "title": "Max posts in total",
+        "type": "integer",
+        "description": "Hard stop for the whole run, across every keyword. Keeps a large keyword list from running away. 0 = no limit.",
+        "default": 1000,
+        "prefill": 25,
+        "minimum": 0
+      },
+      "minLikes": {
+        "title": "Minimum likes",
+        "type": "integer",
+        "description": "Only return posts with at least this many likes. Useful for cutting the long tail when you are looking for what actually got traction. 0 = keep everything.",
+        "default": 0,
+        "minimum": 0
+      },
+      "postedWithinDays": {
+        "title": "Only posts from the last N days",
+        "type": "integer",
+        "description": "Threads search mixes fresh posts with older high-performers \u2014 the sample of 252 real results spanned 2023 to today. Set this to 7 or 30 for a monitoring run. 0 = no date filter.",
+        "default": 0,
+        "minimum": 0
+      },
+      "excludeReplies": {
+        "title": "Exclude replies",
+        "type": "boolean",
+        "description": "Drop posts that are a reply to someone else's post and keep only standalone posts. Measured fill: about 12% of search results are replies.",
+        "default": false
+      },
+      "onlyWithLinks": {
+        "title": "Only posts containing a link",
+        "type": "boolean",
+        "description": "Keep only posts that carry an outbound URL (in the text or as a link-preview card). This is the lead-gen filter \u2014 it finds the people promoting something. It is a strict filter: measured 2.4% of search results carry a link.",
+        "default": false
+      },
+      "requestConcurrency": {
+        "title": "Parallel keywords",
+        "type": "integer",
+        "description": "How many keywords to search at the same time. 3 is a good balance; raising it past 5 makes threads.com serve its logged-out interstitial more often, which just costs retries.",
+        "default": 3,
+        "minimum": 1,
+        "maximum": 8
+      },
+      "proxyConfiguration": {
+        "title": "Proxy configuration",
+        "type": "object",
+        "description": "Apify datacenter proxy is the default and is what this Actor's reliability was measured on (12 of 12 search pages read, 9 first try, 3 on a retry). Switch to RESIDENTIAL only if a run reports blocked terms \u2014 a search page is about 1 MB, so residential traffic costs real money.",
+        "editor": "proxy",
+        "default": {
+          "useApifyProxy": true
+        }
+      }
+    },
+    "required": []
+  }
+}

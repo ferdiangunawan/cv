@@ -1,0 +1,16 @@
+Dear Escredia Hiring Team,
+
+I'm applying for the Fullstack Developer position, JOB-008. I have 5+ years of software engineering experience, with hands-on work across Next.js, React, Laravel, Node.js, and relational databases. The opportunity to take ownership of existing systems and improve their reliability closely matches my current work.
+
+At Kick Avenue, I own Laravel workflows for selling, disbursements, and offers, alongside Next.js buying and seller flows. My work includes correcting database transaction handling, preventing duplicate offers under concurrent requests, and investigating production incidents using Sentry and Grafana. I regularly work within existing codebases, trace issues across frontend and backend, and deliver fixes to live applications.
+
+I also use Codex and Claude in my development workflow and have built shared AI agent skills and MCP tooling for development and code reviews. This experience is relevant to maintaining systems built partly with AI assistance, where understanding the code and checking its behavior are essential.
+
+I have worked remotely at my last three companies. I'm comfortable working independently, communicating progress and blockers clearly in writing, and coordinating with teammates remotely. I'm based in Jakarta, Indonesia, and would welcome the opportunity to bring this experience to Escredia's remote team.
+
+Thank you for considering my application. I'd be happy to discuss how I could help maintain and improve your internal systems.
+
+Best regards,
+Ferdian Gunawan
+https://github.com/ferdiangunawan
+https://linkedin.com/in/ferdiangunawan

@@ -1,0 +1,245 @@
+[
+  {
+    "name": "verasoft_apply",
+    "url": "https://verasoft.com/careers/apply?role=senior-flutter-developer",
+    "checked_at": "2026-11-16T12:13:36.779683+07:00",
+    "status": 200,
+    "final_url": "https://verasoft.com/careers/apply?role=senior-flutter-developer",
+    "emails": [],
+    "links": [
+      "/careers#roles",
+      "/careers"
+    ],
+    "embeds": [
+      "/assets/js/lead-form.js"
+    ],
+    "signals": {
+      "Indonesia": [
+        "a Guinea-Bissau Guyana Haiti Honduras Hong Kong Hungary Iceland India Indonesia Iran Iraq Ireland Isle of Man Israel Italy Jamaica Japan Jersey Jordan Kazakhstan Kenya Kiribati Kosovo Kuwait Kyrgyzstan Laos Latvia Lebanon Lesotho Liberia L"
+      ],
+      "country": [
+        "ent Consulting & Professional Services Finance & Operations Marketing Country or region Select\u2026 Afghanistan \u00c5land Islands Albania Algeria American Samoa Andorra Angola Anguilla Antigua and Barbuda Argentina Armenia Aruba Australia Austri"
+      ],
+      "United States": [
+        ".S. Virgin Islands Uganda Ukraine United Arab Emirates United Kingdom United States Uruguay Uzbekistan Vanuatu Vatican City Venezuela Vietnam Wallis and Futuna Western Sahara Yemen Zambia Zimbabwe English proficiency Select\u2026 Native or bilingua"
+      ],
+      "Flutter": [
+        "\u2026 Senior Database Developer, Multi-Tenant MySQL and AWS Aurora Senior Flutter Developer Flutter Developer Senior AI Engineer, LLM Applications and Agents AI-Native Software Engineer Senior Software Quality Assurance Specialist AI QA Engi",
+        "Developer, Multi-Tenant MySQL and AWS Aurora Senior Flutter Developer Flutter Developer Senior AI Engineer, LLM Applications and Agents AI-Native Software Engineer Senior Software Quality Assurance Specialist AI QA Engineer, LLM Evaluati"
+      ],
+      "Taiwan": [
+        " Lanka Sudan Suriname Svalbard and Jan Mayen Sweden Switzerland Syria Taiwan Tajikistan Tanzania Thailand Timor-Leste Togo Tokelau Tonga Trinidad and Tobago Tunisia T\u00fcrkiye Turkmenistan Turks and Caicos Islands Tuvalu U.S. Virgin Island"
+      ],
+      "Sri Lanka": [
+        "ia Solomon Islands Somalia South Africa South Korea South Sudan Spain Sri Lanka Sudan Suriname Svalbard and Jan Mayen Sweden Switzerland Syria Taiwan Tajikistan Tanzania Thailand Timor-Leste Togo Tokelau Tonga Trinidad and Tobago Tunisia T"
+      ],
+      "Michigan": []
+    },
+    "ats_matches": []
+  },
+  {
+    "name": "verasoft_about",
+    "url": "https://verasoft.com/about",
+    "checked_at": "2026-11-16T12:13:36.779886+07:00",
+    "status": 200,
+    "final_url": "https://verasoft.com/about",
+    "emails": [],
+    "links": [
+      "/careers",
+      "/careers",
+      "/careers",
+      "/careers",
+      "/careers"
+    ],
+    "embeds": [],
+    "signals": {
+      "Indonesia": [],
+      "country": [],
+      "United States": [],
+      "Flutter": [],
+      "Taiwan": [],
+      "Sri Lanka": [],
+      "Michigan": []
+    },
+    "ats_matches": []
+  },
+  {
+    "name": "verasoft_contact",
+    "url": "https://verasoft.com/contact",
+    "checked_at": "2026-11-16T12:13:36.779988+07:00",
+    "status": 200,
+    "final_url": "https://verasoft.com/contact",
+    "emails": [],
+    "links": [
+      "/careers",
+      "/careers",
+      "/careers",
+      "/careers",
+      "/careers"
+    ],
+    "embeds": [],
+    "signals": {
+      "Indonesia": [],
+      "country": [],
+      "United States": [
+        "siness and legal Verasoft 30500 Van Dyke Ave Ste 500 Warren, MI 48093 United States Mailing and remittance Verasoft PO Box 1500 Novi, MI 48376-1500 United States Who can help Reach the right team Tell us what your inquiry is about and we will ",
+        "tates Mailing and remittance Verasoft PO Box 1500 Novi, MI 48376-1500 United States Who can help Reach the right team Tell us what your inquiry is about and we will route it to the people best placed to help. Sales Explore software, solutions "
+      ],
+      "Flutter": [],
+      "Taiwan": [],
+      "Sri Lanka": [],
+      "Michigan": []
+    },
+    "ats_matches": []
+  },
+  {
+    "name": "mode_open",
+    "url": "https://www.modemobile.com/open-role",
+    "checked_at": "2026-11-16T12:13:36.780052+07:00",
+    "status": 200,
+    "final_url": "https://www.modemobile.com/open-role",
+    "emails": [
+      "legal@modemobile.com",
+      "press@modemobile.com"
+    ],
+    "links": [
+      "/careers",
+      "mailto:press@modemobile.com",
+      "mailto:legal@modemobile.com"
+    ],
+    "embeds": [
+      "https://boards.greenhouse.io/embed/job_board/js?for=modemobile"
+    ],
+    "signals": {
+      "Indonesia": [],
+      "country": [],
+      "United States": [],
+      "Flutter": [],
+      "Taiwan": [],
+      "Sri Lanka": [],
+      "Michigan": []
+    },
+    "ats_matches": [
+      "https://boards.greenhouse.io/embed/job_board/js?for=modemobile"
+    ]
+  },
+  {
+    "name": "hashmicro",
+    "url": "https://www.hashmicro.com/career",
+    "checked_at": "2026-11-16T12:13:36.990552+07:00",
+    "status": 200,
+    "final_url": "https://jobs.hashmicro.com/jobs",
+    "emails": [
+      "hello@hashmicro.com"
+    ],
+    "links": [
+      "/jobs",
+      "/jobs",
+      "#row_jobs_all",
+      "/jobs/apply/102",
+      "/jobs/detail/102",
+      "/jobs/apply/81",
+      "/jobs/detail/81",
+      "/jobs/apply/55",
+      "/jobs/detail/55",
+      "/jobs/apply/148",
+      "/jobs/detail/148",
+      "/jobs/apply/8",
+      "/jobs/detail/8",
+      "/jobs/apply/89",
+      "/jobs/detail/89",
+      "/jobs/apply/58",
+      "/jobs/detail/58",
+      "/jobs/apply/101",
+      "/jobs/detail/101",
+      "/jobs/apply/57",
+      "/jobs/detail/57",
+      "/jobs/apply/120",
+      "/jobs/detail/120",
+      "/jobs/apply/134",
+      "/jobs/detail/134",
+      "/jobs/apply/165",
+      "/jobs/detail/165",
+      "/jobs/apply/161",
+      "/jobs/detail/161",
+      "/jobs/apply/87"
+    ],
+    "embeds": [],
+    "signals": {
+      "Indonesia": [
+        "rketing Product Project Project International Sales Location Jakarta, Indonesia Surabaya / Bali, Indonesia Singapore Bandung Remote jakarta pusat Yogyakarta, Indonesia Go View All Role There are 21,947 submited CV at Hashmicro every month.",
+        "ject International Sales Location Jakarta, Indonesia Surabaya / Bali, Indonesia Singapore Bandung Remote jakarta pusat Yogyakarta, Indonesia Go View All Role There are 21,947 submited CV at Hashmicro every month. At HashMicro, we constantl",
+        " / Bali, Indonesia Singapore Bandung Remote jakarta pusat Yogyakarta, Indonesia Go View All Role There are 21,947 submited CV at Hashmicro every month. At HashMicro, we constantly innovate and grow and work with some of the best talents th"
+      ],
+      "country": [],
+      "United States": [],
+      "Flutter": [
+        "ls Branding Strategist Marketing Jakarta, Indonesia Apply See Details Flutter & Kotlin Mobile Apps Developer Project Remote Apply See Details Pre-Sales Business Analyst Business Development Apply See Details Revenue Operations (RevOps) S"
+      ],
+      "Taiwan": [],
+      "Sri Lanka": [],
+      "Michigan": []
+    },
+    "ats_matches": []
+  },
+  {
+    "name": "rocketech",
+    "url": "https://rocketech.it/vacancy/middle-flutter-developer",
+    "checked_at": "2026-11-16T12:13:37.073975+07:00",
+    "status": 200,
+    "final_url": "https://rocketech.it/vacancy/middle-flutter-developer",
+    "emails": [
+      "hello@rocketech.it"
+    ],
+    "links": [
+      "mailto:hello@rocketech.it",
+      "/careers",
+      "/careers",
+      "mailto:hello@rocketech.it"
+    ],
+    "embeds": [],
+    "signals": {
+      "Indonesia": [],
+      "country": [],
+      "United States": [],
+      "Flutter": [
+        "Flutter Developer (part-time) \u2014 Vacancies \u2014 Rocketech Services Build a product Startup development For first-time, non-technical founders and industry experts building",
+        " development One app for iPhone and Android, built in React Native or Flutter. iOS app development Native iPhone apps in Swift, or one app for iPhone and Android. Web app development Portals, dashboards and SaaS products your users log i",
+        "ne +65 3159 3765 AI Project Estimate Get in touch AI Project Estimate Flutter Developer (part-time) Category: Software Development Employment type: Part-Time Level: Middle, Senior English: Intermediate About project We are Rocketech and "
+      ],
+      "Taiwan": [],
+      "Sri Lanka": [],
+      "Michigan": []
+    },
+    "ats_matches": []
+  },
+  {
+    "name": "directsearch",
+    "url": "https://directsearch.global/careers/16",
+    "checked_at": "2026-11-16T12:13:37.074621+07:00",
+    "status": 200,
+    "final_url": "https://directsearch.global/careers/16",
+    "emails": [
+      "info@directsearch.global"
+    ],
+    "links": [
+      "/job-careers",
+      "/careers",
+      "/job-careers",
+      "/careers",
+      "/job-careers",
+      "mailto:info@directsearch.global"
+    ],
+    "embeds": [],
+    "signals": {
+      "Indonesia": [],
+      "country": [],
+      "United States": [],
+      "Flutter": [],
+      "Taiwan": [],
+      "Sri Lanka": [],
+      "Michigan": []
+    },
+    "ats_matches": []
+  }
+]

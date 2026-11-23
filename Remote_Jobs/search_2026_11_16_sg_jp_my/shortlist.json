@@ -1,0 +1,324 @@
+{
+  "checked_date": "2026-11-16",
+  "checked_timezone": "Asia/Jakarta",
+  "scope": "Singapore, Malaysia and Japan employers; remote from Indonesia; Japanese not required for Japan; Flutter/mobile first and relevant fullstack/backend.",
+  "compensation_screen": {
+    "minimum_usd_gross_per_month": 1200,
+    "shortlisted_pay": "Undisclosed; minimum not verified"
+  },
+  "method": {
+    "discovery": "Fresh public web searches and employer/ATS pages",
+    "direct_http_requests": 11,
+    "direct_http_200": 10,
+    "direct_http_failures": 1,
+    "caveat": "HTTP 200 alone does not confirm a vacancy. Mediatropy returned a JavaScript shell. Teh Tarik web-reader access was blocked; KATSANA detail host did not resolve.",
+    "paid_apify_run": false,
+    "applications_submitted": false
+  },
+  "groups": {
+    "apply_now": [
+      {
+        "company": "Ailytics",
+        "employer_region": "Singapore",
+        "role": "Mobile Engineer (Flutter)",
+        "job_url": "https://www.ailytics.ai/careers/mobile-engineer-flutter",
+        "application_url": "https://www.ailytics.ai/careers/mobile-engineer-flutter#apply",
+        "email": null,
+        "availability": "Listed in current employer careers index; application form visible; posting date absent",
+        "indonesia_eligibility": "Supported by APAC scope and residence within 2.5 hours of Singapore; WIB is one hour behind",
+        "language": "English advert; no additional language requirement listed",
+        "pay": "Undisclosed",
+        "arrangement": "Fully remote; employment terms and hours unspecified",
+        "attendance": "No office attendance listed",
+        "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+        "fit": [
+          "Flutter architecture, profiling and release ownership at Kick Avenue",
+          "Industrial/IoT delivery at United Tractors"
+        ],
+        "gaps": [
+          "Figma proficiency is mandatory",
+          "Confirm pay and contracting terms"
+        ],
+        "sources": [
+          "https://www.ailytics.ai/careers/mobile-engineer-flutter",
+          "https://www.ailytics.ai/careers"
+        ]
+      },
+      {
+        "company": "MAYFEYR",
+        "employer_region": "Singapore",
+        "role": "Flutter Mobile Developer",
+        "job_url": "https://mayfeyr.com/pages/careers",
+        "application_url": "mailto:careers@mayfeyr.com",
+        "email": "careers@mayfeyr.com",
+        "availability": "Current employer page presents role; posting date absent",
+        "indonesia_eligibility": "Indonesia explicitly included in Product & Tech geography",
+        "language": "English advert; no additional language requirement listed",
+        "pay": "Undisclosed",
+        "arrangement": "Full-time remote, flexible hours",
+        "attendance": "None listed",
+        "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+        "fit": [
+          "Kick Avenue luxury commerce and checkout delivery",
+          "Flutter stability, state management and store releases"
+        ],
+        "gaps": [
+          "GraphQL and Shopify depth",
+          "Confirm hours and pay"
+        ],
+        "application_subject": "Flutter Mobile Developer Application – Ferdian Gunawan",
+        "sources": [
+          "https://mayfeyr.com/pages/careers"
+        ]
+      }
+    ],
+    "confirm_first": [
+      {
+        "company": "Teh Tarik Digital",
+        "employer_region": "Malaysia",
+        "role": "Full Stack Developer / Engineer",
+        "job_url": "https://tehtarik.digital/careers/",
+        "application_url": "https://tehtarik.digital/careers/",
+        "email": null,
+        "availability": "Indexed employer listing; live web-reader request returned 403; form destination unverified",
+        "indonesia_eligibility": "Indexed listing includes ID and ASEAN; company describes South Jakarta team",
+        "language": "English advert; confirm working language",
+        "pay": "Undisclosed",
+        "arrangement": "Remote first; flexible hours; contract type unspecified",
+        "attendance": "Confirm fully remote arrangement",
+        "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+        "fit": [
+          "Flutter, React and Node.js experience",
+          "United Tractors IoT work"
+        ],
+        "gaps": [
+          "Confirm current vacancy and application form",
+          "Agency serves banking too; confirm assignment"
+        ],
+        "sources": [
+          "https://tehtarik.digital/careers/",
+          "https://tehtarik.digital/about-us/",
+          "https://tehtarik.digital/"
+        ]
+      },
+      {
+        "company": "KATSANA",
+        "employer_region": "Malaysia",
+        "role": "Mid-Level Web Application Developer (Laravel)",
+        "job_url": "https://apps.katsana.com/careers/mid-level-web-application-developer-laravel/",
+        "application_url": "mailto:careers@katsana.com",
+        "email": "careers@katsana.com",
+        "availability": "Legacy employer page indexed four months earlier; live host DNS failed; current vacancy unconfirmed",
+        "indonesia_eligibility": "Legacy advert explicitly says remote Jakarta/Bandung",
+        "language": "English advert; working language unspecified",
+        "pay": "Undisclosed",
+        "arrangement": "Two-year contract in legacy advert; schedule unspecified",
+        "attendance": "No office duty stated in legacy advert",
+        "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+        "fit": [
+          "Kick Avenue Laravel transaction and SQL work",
+          "Industrial telemetry, IoT and Node.js background"
+        ],
+        "gaps": [
+          "Confirm role still exists and senior budget",
+          "Related computing degree requested"
+        ],
+        "sources": [
+          "https://apps.katsana.com/careers/mid-level-web-application-developer-laravel/"
+        ]
+      },
+      {
+        "company": "Belli",
+        "employer_region": "Singapore; Malaysia and Indonesia team",
+        "role": "Frontend Engineer; Backend Engineer; Mobile Engineer",
+        "job_url": "https://www.belli.ai/company/careers/engineering",
+        "application_url": "mailto:careers@belli.ai?subject=Engineering",
+        "email": "careers@belli.ai",
+        "availability": "Rolling openings on current employer page",
+        "indonesia_eligibility": "Indonesia explicitly supported",
+        "language": "Fluent English required",
+        "pay": "Undisclosed",
+        "arrangement": "Remote, often starts paid part-time at 10–20 hours/week",
+        "attendance": "About two weeks of in-person onboarding, including airport operations",
+        "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+        "fit": [
+          "Next.js production ownership",
+          "Majoo offline POS and operational workflows"
+        ],
+        "gaps": [
+          "Mobile requires React Native; Flutter is optional",
+          "Confirm travel, project scope and compensation"
+        ],
+        "sources": [
+          "https://www.belli.ai/company/careers/engineering"
+        ]
+      },
+      {
+        "company": "Mediatropy",
+        "employer_region": "Singapore",
+        "role": "Senior Full Stack Developer / Tech Lead (AI Projects)",
+        "job_url": "https://careers.mediatropy.com/job-detail/3",
+        "application_url": "mailto:HR@mediatropy.com",
+        "email": "HR@mediatropy.com",
+        "availability": "Indexed employer advert dated 2024-08-02; live HTTP 200 is JavaScript shell; current vacancy unconfirmed",
+        "indonesia_eligibility": "Indonesia explicitly supported in indexed advert",
+        "language": "Fluent English",
+        "pay": "Undisclosed",
+        "arrangement": "Permanent; remote with travel",
+        "attendance": "Mandatory Singapore HQ trips when needed",
+        "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+        "fit": [
+          "Node.js and React/Next.js delivery",
+          "Technical leadership and documented AI workflows"
+        ],
+        "gaps": [
+          "Requires five years fullstack, not five years overall",
+          "Confirm vacancy, travel and non-excluded client assignment"
+        ],
+        "sources": [
+          "https://careers.mediatropy.com/job-detail/3"
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "company": "Nekologic",
+        "employer_region": "Japan",
+        "role": "Speculative mobile/web application",
+        "job_url": "https://neko-logic.com/careers/",
+        "application_url": "mailto:liam@neko-logic.com?subject=Nekologic%3A%20speculative%20application",
+        "email": "liam@neko-logic.com",
+        "availability": "Employer explicitly not actively hiring; welcomes speculative applications",
+        "indonesia_eligibility": "Closed Flutter advert allowed outside Japan; reconfirm for future work",
+        "language": "Closed advert required English, Japanese strongly preferred rather than mandatory",
+        "pay": "Undisclosed",
+        "arrangement": "Future role only",
+        "attendance": "Unconfirmed",
+        "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+        "fit": [
+          "Flutter mobile/web and reusable tooling",
+          "Native integrations and release ownership"
+        ],
+        "gaps": [
+          "No active vacancy",
+          "Reconfirm language, location and client assignment"
+        ],
+        "sources": [
+          "https://neko-logic.com/careers/",
+          "https://jp.linkedin.com/jobs/view/software-engineer-%E2%80%93-mobile-web-applications-dart-flutter-at-nekologic-4265064477"
+        ]
+      },
+      {
+        "company": "ICAR Japan",
+        "employer_region": "Japan",
+        "role": "Full-Stack Web Developer talent pipeline",
+        "job_url": "https://icarjapan.com/careers",
+        "application_url": "mailto:info@icarjapan.com?subject=Job%20Application",
+        "email": "info@icarjapan.com",
+        "availability": "Evergreen recruiting areas; site says roles may not currently be open",
+        "indonesia_eligibility": "FAQ allows overseas software applicants",
+        "language": "Japanese requirement not specified; English-only eligibility unverified",
+        "pay": "Undisclosed",
+        "arrangement": "Remote full-time when open",
+        "attendance": "Unspecified",
+        "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+        "fit": [
+          "Laravel commerce workflows",
+          "Next.js and MySQL"
+        ],
+        "gaps": [
+          "Confirm an actual vacancy",
+          "Confirm Japanese is not required"
+        ],
+        "sources": [
+          "https://icarjapan.com/careers"
+        ]
+      },
+      {
+        "company": "Jitera",
+        "employer_region": "Japan",
+        "role": "Talent Pool (Open Position)",
+        "job_url": "https://ats.jitera.net/careers/OXAsoq4erJkk1NZT7dsv",
+        "application_url": "https://ats.jitera.net/careers/OXAsoq4erJkk1NZT7dsv",
+        "email": null,
+        "availability": "Talent pool only; current Senior AI Product Engineer is unsuitable",
+        "indonesia_eligibility": "Talent pool worldwide; company lists Indonesian team members",
+        "language": "Future role dependent; current senior product role explicitly requires Japanese",
+        "pay": "Undisclosed for talent pool",
+        "arrangement": "Future role only",
+        "attendance": "Future role dependent",
+        "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+        "fit": [
+          "Cross-stack product ownership",
+          "AI tooling and developer workflow experience"
+        ],
+        "gaps": [
+          "No matching active role verified",
+          "Do not apply to Tokyo-based Japanese-required senior role under current criteria"
+        ],
+        "sources": [
+          "https://jitera.com/ja/career/",
+          "https://ats.jitera.net/careers/OXAsoq4erJkk1NZT7dsv",
+          "https://ats.jitera.net/careers/vDLFMXeeH5iKd8kGeK9y"
+        ]
+      }
+    ]
+  },
+  "rejected": [
+    {
+      "company": "Startbahn",
+      "reason": "Official linked HERP ATS has no public jobs, despite stale Senior Frontend advert",
+      "source": "https://herp.careers/v1/startbahn"
+    },
+    {
+      "company": "BetaMind",
+      "reason": "Senior Full Stack role explicitly closed",
+      "source": "https://www.tokyodev.com/companies/betamind/jobs/senior-full-stack-engineer"
+    },
+    {
+      "company": "RevComm",
+      "reason": "TokyoDev shows no open roles; remote policy there is Japan-only, not proof of Indonesia remote",
+      "source": "https://www.tokyodev.com/companies/revcomm"
+    },
+    {
+      "company": "TableCheck",
+      "reason": "Current engineering opening is Principal Ruby; candidate does not establish Ruby expertise",
+      "source": "https://careers.tablecheck.com/jobs"
+    },
+    {
+      "company": "Rocket Web",
+      "reason": "70% remote with Cyberjaya attendance",
+      "source": "https://www.rocketweb.my/jobs-en"
+    },
+    {
+      "company": "SVNK Technologies",
+      "reason": "Closed listing and Malaysia residency required",
+      "source": "https://my.linkedin.com/jobs/view/senior-flutter-developer-at-svnk-technologies-4349508254"
+    },
+    {
+      "company": "Taskaway Malaysia",
+      "reason": "Flutter contract closed",
+      "source": "https://my.linkedin.com/jobs/view/flutter-developer-remote-2-month-contract-at-taskaway-malaysia-4242085269"
+    },
+    {
+      "company": "Aevum",
+      "reason": "Malaysia-resident internship, not senior offshore role",
+      "source": "https://www.aevum.my/careers/it-intern/"
+    },
+    {
+      "company": "Virtualspirit",
+      "reason": "Current engineering roles require Ruby on Rails",
+      "source": "https://virtualspirit.me/careers"
+    },
+    {
+      "company": "Flexiroam",
+      "reason": "Discovered Flutter/Go listing specifies hybrid Petaling Jaya; not confirmed offshore remote",
+      "source": "https://my.jobstreet.com/flutter-developer-remote-jobs/in-Petaling%2C-Selangor"
+    },
+    {
+      "company": "PeakTew",
+      "reason": "Unpaid student project",
+      "source": "https://sg.linkedin.com/jobs/view/flutter-frontend-developer-at-peaktew-apac-4320315264"
+    }
+  ]
+}

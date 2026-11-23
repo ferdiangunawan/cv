@@ -1,0 +1,140 @@
+[
+  {
+    "id": "memodio",
+    "url": "https://join.com/companies/memodio/16948142-flutter-and-node-js-fullstack-engineer-f-m-d-fully-remote",
+    "checked_at": "2026-11-15T14:42:22.842164+07:00",
+    "http_status": 200,
+    "final_url": "https://join.com/companies/memodio/16948142-flutter-and-node-js-fullstack-engineer-f-m-d-fully-remote",
+    "title": "memodio (Remote): Flutter & Node.js Fullstack Engineer (f/m/d) - Fully RemoteJOIN",
+    "job_metadata": [
+      {
+        "title": "Flutter & Node.js Fullstack Engineer (f/m/d) - Fully Remote",
+        "datePosted": "2026-08-27T15:01:02.356Z",
+        "employmentType": "FULL_TIME",
+        "jobLocationType": "TELECOMMUTE",
+        "applicantLocationRequirements": {
+          "@type": "Country",
+          "name": "Germany"
+        }
+      }
+    ],
+    "application_links": []
+  },
+  {
+    "id": "grab",
+    "url": "https://www.grab.careers/en/jobs/744000159289379/senior-software-engineer-fullstack-merchant-experience/",
+    "checked_at": "2026-11-15T14:42:22.842542+07:00",
+    "http_status": 200,
+    "final_url": "https://www.grab.careers/en/jobs/744000159289379/senior-software-engineer-fullstack-merchant-experience/",
+    "title": "Senior Software Engineer, Fullstack - Merchant Experience, Jakarta, Indonesia | Grab Careers",
+    "job_metadata": [
+      {
+        "title": "Senior Software Engineer, Fullstack - Merchant Experience",
+        "datePosted": "2026-11-03",
+        "employmentType": "FULL_TIME"
+      }
+    ],
+    "application_links": []
+  },
+  {
+    "id": "openfair",
+    "url": "https://openfair.co/job-opening/full-stack-flutter-developer",
+    "checked_at": "2026-11-15T14:42:22.842471+07:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "magentic_ai",
+    "url": "https://www.gomagentic.com/company/jobs/full-stack-developer-react-native-and-flutter",
+    "checked_at": "2026-11-15T14:42:23.046375+07:00",
+    "http_status": 200,
+    "final_url": "https://www.gomagentic.com/company/jobs/full-stack-developer-react-native-and-flutter",
+    "title": "Full Stack Developer \u2013 React Native & Flutter | Engineering Careers at Magentic AI",
+    "job_metadata": [
+      {
+        "title": "Full Stack Developer \u2013 React Native & Flutter",
+        "datePosted": "2026-10-02",
+        "employmentType": "FULL_TIME",
+        "jobLocationType": "TELECOMMUTE",
+        "applicantLocationRequirements": {
+          "@type": "Country",
+          "name": "Worldwide"
+        }
+      }
+    ],
+    "application_links": []
+  },
+  {
+    "id": "shortica",
+    "url": "https://www.shortica.com/careers/13-fullstack",
+    "checked_at": "2026-11-15T14:42:23.160479+07:00",
+    "http_status": 200,
+    "final_url": "https://www.shortica.com/careers/13-fullstack",
+    "title": "Full Stack Engineer \u2014 Careers at Shortica",
+    "job_metadata": [],
+    "application_links": []
+  },
+  {
+    "id": "belli",
+    "url": "https://www.belli.ai/company/careers/engineering",
+    "checked_at": "2026-11-15T14:42:23.597740+07:00",
+    "http_status": 200,
+    "final_url": "https://www.belli.ai/company/careers/engineering",
+    "title": "Engineering careers | Belli Cargo Management",
+    "job_metadata": [],
+    "application_links": []
+  },
+  {
+    "id": "sanberhub",
+    "url": "https://talent.sanbercode.com/career/opportunity/mobile-developer",
+    "checked_at": "2026-11-15T14:42:23.890804+07:00",
+    "http_status": 200,
+    "final_url": "https://talent.sanbercode.com/career/opportunity/mobile-developer",
+    "title": "Mobile Developer | Sanberhub",
+    "job_metadata": [
+      {
+        "title": "Mobile Developer",
+        "datePosted": "2026-04-07T13:49:12+07:00",
+        "employmentType": "FULL_TIME"
+      }
+    ],
+    "application_links": [
+      "https://talent.sanbercode.com/career/opportunity/mobile-developer/apply"
+    ]
+  },
+  {
+    "id": "koldatech",
+    "url": "https://koldatech.com/careers-vacansy/7",
+    "checked_at": "2026-11-15T14:42:23.955657+07:00",
+    "http_status": 200,
+    "final_url": "https://koldatech.com/careers-vacansy/7",
+    "title": "Senior Flutter Developer",
+    "job_metadata": [],
+    "application_links": [
+      "https://koldatech.com/careers-vacansy/apply/7"
+    ]
+  },
+  {
+    "id": "meratus",
+    "url": "https://www.careers-page.com/meratus/job/X944V94Y",
+    "checked_at": "2026-11-15T14:42:24.204019+07:00",
+    "http_status": 200,
+    "final_url": "https://www.careers-page.com/meratus/job/X944V94Y",
+    "title": "Mobile Developer (Flutter) - Meratus Group | Career Page",
+    "job_metadata": [],
+    "application_links": [
+      "https://www.careers-page.com/meratus/job/X944V94Y/apply"
+    ]
+  },
+  {
+    "id": "walturn",
+    "url": "https://www.walturn.com/careers/senior-software-engineer-flutter",
+    "checked_at": "2026-11-15T14:42:24.205282+07:00",
+    "http_status": 200,
+    "final_url": "https://www.walturn.com/careers/senior-software-engineer-flutter",
+    "title": "Senior Software Engineer - Flutter - Walturn Careers",
+    "job_metadata": [],
+    "application_links": [
+      "https://forms.gle/ciPGpntdy67ueroM6"
+    ]
+  }
+]

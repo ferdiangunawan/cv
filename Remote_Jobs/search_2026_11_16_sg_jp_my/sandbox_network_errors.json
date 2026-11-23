@@ -1,0 +1,68 @@
+[
+  {
+    "source": "ailytics",
+    "requested_url": "https://www.ailytics.ai/careers/mobile-engineer-flutter",
+    "checked_at": "2026-11-16T10:31:22.654161+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "mayfeyr",
+    "requested_url": "https://mayfeyr.com/pages/careers",
+    "checked_at": "2026-11-16T10:31:22.655017+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "belli",
+    "requested_url": "https://www.belli.ai/company/careers/engineering",
+    "checked_at": "2026-11-16T10:31:22.655724+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "katsana",
+    "requested_url": "https://apps.katsana.com/careers/mid-level-web-application-developer-laravel/",
+    "checked_at": "2026-11-16T10:31:22.656399+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "mediatropy",
+    "requested_url": "https://careers.mediatropy.com/job-detail/3",
+    "checked_at": "2026-11-16T10:31:22.686259+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "startbahn_ats",
+    "requested_url": "https://herp.careers/v1/startbahn",
+    "checked_at": "2026-11-16T10:31:22.686959+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "jitera_talent_pool",
+    "requested_url": "https://ats.jitera.net/careers/OXAsoq4erJkk1NZT7dsv",
+    "checked_at": "2026-11-16T10:31:22.687604+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "jitera_senior",
+    "requested_url": "https://ats.jitera.net/careers/vDLFMXeeH5iKd8kGeK9y",
+    "checked_at": "2026-11-16T10:31:22.688228+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "nekologic",
+    "requested_url": "https://neko-logic.com/careers/",
+    "checked_at": "2026-11-16T10:31:22.688858+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "icar_japan",
+    "requested_url": "https://icarjapan.com/careers",
+    "checked_at": "2026-11-16T10:31:22.689514+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "tablecheck",
+    "requested_url": "https://careers.tablecheck.com/jobs",
+    "checked_at": "2026-11-16T10:31:22.690120+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  }
+]

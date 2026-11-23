@@ -1,0 +1,277 @@
+{
+  "checked_on": "2026-11-14",
+  "timezone": "Asia/Jakarta",
+  "scope": "Additional Flutter roles beyond the earlier Walturn-like shortlist, covering Europe, Singapore, Thailand and Australia.",
+  "preferences": {
+    "location": "Remote from Indonesia",
+    "language": "English working environment",
+    "minimum_full_time_gross_usd_month": 1200,
+    "hours": "Any timezone",
+    "excluded_assignments": [
+      "banking",
+      "lending",
+      "insurance",
+      "gambling"
+    ]
+  },
+  "method": "Public web search, employer pages and employer-posted ATS/board listings; no paid Apify run; no applications or recruiter messages sent.",
+  "caveat": "Page accessibility and open-role labels do not prove an unfilled role. Undisclosed pay has not been screened as meeting the minimum.",
+  "jobs": [
+    {
+      "company": "MAYFEYR",
+      "region": "Singapore; technology hiring names Singapore, Indonesia and Australia",
+      "role": "Flutter Mobile Developer",
+      "group": "apply_now",
+      "availability": "Listed under Open Positions; undated; recruitment email provided.",
+      "url": "https://mayfeyr.com/pages/careers",
+      "apply_url": "https://mayfeyr.com/pages/careers",
+      "eligibility": "Indonesia explicitly included; work from anywhere.",
+      "english": "English advertisement; daily working language not explicitly stated.",
+      "arrangement": "Full-time; flexible hours; no required attendance stated.",
+      "pay": "Undisclosed; USD 1200/month floor unconfirmed.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Kick Avenue luxury-commerce Flutter experience.",
+        "Production performance fixes and mobile release ownership."
+      ],
+      "questions": [
+        "Daily working language and compensation.",
+        "GraphQL and Shopify expectations."
+      ],
+      "note": "Accepts equivalent experience instead of the listed degree."
+    },
+    {
+      "company": "20byte",
+      "region": "Indonesia-based talent serving international clients",
+      "role": "Mobile App Developer",
+      "group": "apply_now",
+      "availability": "Employer lists recruitment with a direct email route; undated.",
+      "url": "https://20byte.com/careers/mobile-app-developer",
+      "apply_url": "https://20byte.com/careers/mobile-app-developer",
+      "eligibility": "Explicitly Indonesian citizens residing in Indonesia; 100% remote.",
+      "english": "Communicative English required for technical discussion.",
+      "arrangement": "Full-time; hours and employment/contractor basis unspecified.",
+      "pay": "Undisclosed; USD 1200/month floor unconfirmed.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Offline POS and native platform-channel experience.",
+        "Sentry/Crashlytics debugging and store releases."
+      ],
+      "questions": [
+        "Senior-level budget; advert targets 2-4+ years.",
+        "Actual client, Flutter versus React Native assignment, hours and contract."
+      ]
+    },
+    {
+      "company": "Rocketech",
+      "region": "Singapore headquarters; European and Asian teams",
+      "role": "Flutter Developer, part-time",
+      "group": "confirm_first",
+      "availability": "Employer advertises recruitment and shows Send CV; undated.",
+      "url": "https://rocketech.it/vacancy/middle-flutter-developer",
+      "apply_url": "https://rocketech.it/vacancy/middle-flutter-developer",
+      "eligibility": "Explicit worldwide remote teams; remote-only work.",
+      "english": "B1 or higher English required.",
+      "arrangement": "Part-time, hourly; guaranteed hours unspecified.",
+      "pay": "Hourly rate undisclosed; not comparable with a full-time monthly floor without hours.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Clean Architecture and mobile architecture leadership.",
+        "Android/iOS builds and Codemagic delivery."
+      ],
+      "questions": [
+        "Rate, hours and current client assignment.",
+        "Clarify 'onsite planning' wording against remote-only policy."
+      ],
+      "note": "Company also serves iGaming and finance; project suitability unconfirmed."
+    },
+    {
+      "company": "Canonical",
+      "region": "UK/global",
+      "role": "Web Frontend Engineer, JS/CSS/React/Flutter",
+      "group": "confirm_first",
+      "availability": "Employer application form accessible; requisition 1089.",
+      "url": "https://canonical.com/careers/5150422/web-frontend-engineer-js-css-react-flutter-remote",
+      "apply_url": "https://canonical.com/careers/5150422/web-frontend-engineer-js-css-react-flutter-remote",
+      "eligibility": "Worldwide home-based role.",
+      "english": "Professional written and spoken English required.",
+      "arrangement": "Remote with required travel twice yearly, up to two weeks each.",
+      "pay": "Indonesia pay undisclosed. Published USD 48000-70000/year is for US entry-level candidates only.",
+      "cv": "CV_Ferdian_Gunawan_software_engineer.pdf",
+      "fit": [
+        "Flutter plus Next.js/React/TypeScript.",
+        "Open-source packages and production performance work."
+      ],
+      "questions": [
+        "Travel acceptance, team placement and Indonesia pay.",
+        "Linux experience and alternative education narrative."
+      ],
+      "note": "Broader web/UI role. Application requires candidate's own words and disallows AI-generated answers."
+    },
+    {
+      "company": "Amaka",
+      "region": "Australia; team also in Poland, USA and Philippines",
+      "role": "Flutter Mobile Frontend Developer",
+      "group": "confirm_first",
+      "availability": "Employer job and application landing page accessible; form fields not exposed in text.",
+      "url": "https://amaka.com/jobs/flutter-mobile-developer/",
+      "apply_url": "https://amaka.com/job-applications/",
+      "eligibility": "Flexible remote arrangements, but advert location is Australia; Indonesia not confirmed.",
+      "english": "English advert and international team; daily working language not explicit.",
+      "arrangement": "Full-time contract; schedule and attendance unspecified.",
+      "pay": "Undisclosed; USD 1200/month floor unconfirmed.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Flutter/Firebase and REST integration.",
+        "Push, crash reporting, local storage and CI/CD."
+      ],
+      "questions": [
+        "Whether Indonesia-based contractors qualify.",
+        "Budget, hours, graph-library requirement and project scope."
+      ],
+      "note": "Accounting integrations; no explicit banking/lending assignment stated."
+    },
+    {
+      "company": "ASPER BROTHERS",
+      "region": "Warsaw, Poland",
+      "role": "Flutter Developer",
+      "group": "confirm_first",
+      "availability": "Employer SmartRecruiters advert accessible with I'm interested control; opening date unknown.",
+      "url": "https://jobs.smartrecruiters.com/asperbrothers/743999812034746-flutter-developer",
+      "apply_url": "https://jobs.smartrecruiters.com/asperbrothers/743999812034746-flutter-developer",
+      "eligibility": "Fully remote offered; no explicit permission to contract from Indonesia.",
+      "english": "English proficiency required; business meetings in English.",
+      "arrangement": "B2B contract; hours unspecified; Warsaw office optional.",
+      "pay": "Advert states EUR 4600-5500 net/month and net + VAT B2B wording; exceeds floor numerically, but Indonesia eligibility and applicable terms unconfirmed.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Multiple production Flutter apps and state management.",
+        "Unit/widget testing and end-to-end mobile ownership."
+      ],
+      "questions": [
+        "Indonesia B2B eligibility and whether vacancy remains unfilled.",
+        "Meaning of advertised compensation for an overseas contractor."
+      ],
+      "note": "Specified project is mental-health access for Asian/Australian markets."
+    },
+    {
+      "company": "Syndicode",
+      "region": "Distributed software agency; hiring countries unspecified",
+      "role": "Flutter Developer",
+      "group": "confirm_first",
+      "availability": "Employer advert and application form accessible; undated.",
+      "url": "https://syndicode.com/careers/flutter-developer/",
+      "apply_url": "https://synodoo.syndicode.app/jobs/apply/flutter-developer-34",
+      "eligibility": "Fully remote and distributed team; Indonesia not explicitly confirmed.",
+      "english": "B2+ written/spoken English required.",
+      "arrangement": "Part-time with flexible schedule; contract terms unspecified.",
+      "pay": "Undisclosed; hours and rate needed before comparing monthly income.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Deep links, checkout/affiliate flows and analytics.",
+        "Production debugging and mobile releases."
+      ],
+      "questions": [
+        "Indonesia eligibility, hourly rate, workload and client assignment."
+      ]
+    },
+    {
+      "company": "Devizor",
+      "region": "Perth, Australia",
+      "role": "Flutter Software Engineer, REQ7791",
+      "group": "confirm_first",
+      "availability": "Employer advert offers application by email; undated.",
+      "url": "https://devizor.com/careers/jobs/7791",
+      "apply_url": "https://devizor.com/careers/jobs/7791",
+      "eligibility": "Remote or Perth; offshore/Indonesia hiring unspecified.",
+      "english": "Excellent written and verbal English required.",
+      "arrangement": "Three-month contract; possible full-time continuation.",
+      "pay": "Undisclosed; USD 1200/month floor unconfirmed.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Flutter push-notification and app-store experience.",
+        "Next.js experience matches adjacent stack."
+      ],
+      "questions": [
+        "Indonesia hiring and bachelor's-degree exception.",
+        "Budget, hours and project assignment."
+      ],
+      "note": "Explicit bachelor requirement differs from CV's mechanical-engineering diploma."
+    },
+    {
+      "company": "Llamazing Digital Engineering GmbH",
+      "region": "Berlin, Germany",
+      "role": "Senior Flutter Developer, expert pool",
+      "group": "watchlist",
+      "availability": "Future project pool, not confirmed immediate vacancy; start from Q1 2027.",
+      "url": "https://www.freelancermap.ch/projekt/senior-flutter-developer-dart-mobile-app-development-ios-android-remote",
+      "apply_url": "https://www.freelancermap.ch/projekt/senior-flutter-developer-dart-mobile-app-development-ios-android-remote",
+      "eligibility": "Explicitly welcomes worldwide applications; 100% remote.",
+      "english": "Fluent English required; German optional.",
+      "arrangement": "Freelance, EUR invoicing; typically 4-6 months, 80-100% workload; 4 hours CET overlap.",
+      "pay": "Undisclosed; asks applicant's EUR hourly rate.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Architecture, offline capability and API integration.",
+        "Codemagic/Fastlane, published apps and native extensions."
+      ],
+      "questions": [
+        "Specific funded assignment, start date, rate and client sector."
+      ]
+    },
+    {
+      "company": "Proxify",
+      "region": "Sweden",
+      "role": "Flutter Developer talent network",
+      "group": "watchlist",
+      "availability": "Network application and matching process, not a guaranteed assignment.",
+      "url": "https://career.proxify.io/flutter-developer-job",
+      "apply_url": "https://talent.proxify.io",
+      "eligibility": "Page advertises global access but role says CET +/-3 hours; Indonesia eligibility unresolved.",
+      "english": "Upper-intermediate English required.",
+      "arrangement": "Long-term matched roles; consistent eight-hour client workdays advertised.",
+      "pay": "Undisclosed.",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "fit": [
+        "Production Flutter and app-store releases.",
+        "Native development and independent feature ownership."
+      ],
+      "questions": [
+        "Whether CET +/-3 is residence restriction or permitted working-hour overlap.",
+        "Indonesia onboarding and current project availability."
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "company": "Dynamic Human Capital",
+      "url": "https://sg.jobstreet.com/job/94923436",
+      "reason": "Live page says no longer advertised. Search still reproduces remote-anywhere language and SGD 2500-3750/month; do not treat cached text as an active vacancy.",
+      "classification": "closed_watchlist"
+    },
+    {
+      "company": "Second Talent",
+      "url": "https://id.linkedin.com/jobs/view/flutter-developer-remote-%E2%80%93-service-contract-independent-contractor-at-second-talent-4384571000",
+      "reason": "Indonesia contractor listing explicitly says no longer accepting applications.",
+      "classification": "closed_watchlist"
+    },
+    {
+      "company": "TeePro",
+      "url": "https://teepro.app/ko/careers/flutter-mobile-developer",
+      "reason": "Requires Thai nationality, Bangkok-area residence and weekly in-person attendance.",
+      "classification": "ineligible_location"
+    },
+    {
+      "company": "Liven",
+      "url": "https://builtin.com/job/senior-flutter-developer/7580853",
+      "reason": "This advert was removed June 16, 2026 and identifies an in-office Chennai role. Older Indonesia mirrors do not verify a current fully remote vacancy.",
+      "classification": "unverified_current_indonesia_role"
+    },
+    {
+      "company": "Appetiser",
+      "url": "https://appetiser.com.au/careers/",
+      "reason": "Previously saved careers URL returned 404; no current Flutter vacancy verified. Existing regional file's claim is not current evidence.",
+      "classification": "unverified_current_flutter_role"
+    }
+  ]
+}

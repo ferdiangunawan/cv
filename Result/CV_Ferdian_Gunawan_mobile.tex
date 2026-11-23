@@ -19,10 +19,10 @@
 
 % PDF metadata
 \hypersetup{
-    pdftitle={Ferdian Gunawan - Senior Mobile Developer (Flutter) Resume},
+    pdftitle={Ferdian Gunawan - Senior Flutter Engineer Resume},
     pdfauthor={Ferdian Gunawan},
-    pdfsubject={Senior Mobile Developer - Flutter Marketplace Development and Release Delivery},
-    pdfkeywords={Flutter, Dart, Senior Mobile Developer, Android, iOS, Swift, Kotlin, MethodChannel, BLoC, Riverpod, Hive, Local Storage, Push Notifications, Deep Links, Checkout, Marketplace, Affiliate, CI/CD, Codemagic, Xcode Cloud, Sentry, Crashlytics, Shorebird, Laravel, Go, REST APIs, Next.js, POS, E-Commerce}
+    pdfsubject={Senior Flutter Engineer - Riverpod, E-Commerce, F\&B POS, Payments and Mobile Delivery},
+    pdfkeywords={Flutter, Dart, Senior Flutter Engineer, Android, iOS, Riverpod, AsyncValue, Provider Overrides, Dependency Injection, Clean Architecture, SOLID, Mockito, Mocktail, Unit Testing, Figma, Figma MCP, Midtrans Snap, QRIS, GoPay, ShopeePay, OVO, DANA, Deep Links, REST APIs, JSON, Pagination, Git, CI/CD, Codemagic, Fastlane, GitHub Actions, E-Commerce, F\&B, POS}
 }
 
 % Section Title Formatting
@@ -52,7 +52,7 @@
 %----------------------------------------------------------------------------------------
 \begin{center}
     {\Huge \textbf{\color{primary}FERDIAN GUNAWAN}}\\[0.20em]
-    {\large \textbf{Senior Mobile Developer \textbar{} Flutter}}\\[0.30em]
+    {\large \textbf{Senior Flutter Engineer}}\\[0.30em]
     \small
     Jakarta, Indonesia \enspace$\bullet$\enspace 
     (+62) 856-786-3202 \enspace$\bullet$\enspace 
@@ -69,21 +69,22 @@
 %   PROFESSIONAL SUMMARY
 %----------------------------------------------------------------------------------------
 \section{Professional Summary}
-\textbf{Senior Mobile Developer with 6+ years of experience} building Flutter applications for e-commerce, merchant POS, and enterprise SaaS. Owns end-to-end mobile delivery, from architecture, UI, and API integration through testing and Android/iOS releases. Builds backend services with \textbf{Laravel} and web applications with \textbf{Next.js}.
+\textbf{Senior Flutter Engineer with 5+ years of experience} building and shipping Android and iOS apps across \textbf{e-commerce, F\&B POS, and HRIS}. Leads Flutter architecture, raises code review standards, and mentors engineers, with strong expertise in \textbf{Riverpod and Clean Architecture}. Delivered a checkout revamp that increased completion by \textbf{47\%}, alongside improvements to app performance, reliability, and release delivery.
 
 %----------------------------------------------------------------------------------------
 %   CORE TECHNICAL COMPETENCIES
 %----------------------------------------------------------------------------------------
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0em,label={}]
-    \item \textbf{Mobile:} Flutter, Dart, BLoC, Riverpod, MVVM, Clean Architecture.
-    \item \textbf{Storage \& Integrations:} Hive local storage, offline sync, REST APIs, push notifications with images, deep links.
-    \item \textbf{Native:} Swift, Kotlin/Java, MethodChannel, Gradle, Android R8, Swift Package Manager.
-    \item \textbf{Quality:} Patrol, unit and widget testing, memory/GPU profiling.
+    \item \textbf{Flutter \& State:} Dart, Riverpod providers, AsyncValue, dependency injection, BLoC.
+    \item \textbf{Architecture:} Clean Architecture, SOLID, feature-first structure, entities, use cases, repositories, data sources.
+    \item \textbf{Payments:} Midtrans Snap, QRIS, GoPay, ShopeePay, OVO, DANA, app-to-app deep links.
+    \item \textbf{UI \& APIs:} Figma, Figma MCP, REST APIs, JSON serialization, error handling, pagination.
+    \item \textbf{Quality:} Unit and widget tests, Mockito, mocktail, Riverpod provider overrides, Patrol E2E.
+    \item \textbf{Delivery:} Git, code review, Codemagic, Fastlane, GitHub Actions, Xcode Cloud, Shorebird OTA.
+    \item \textbf{Native \& Storage:} Swift, Kotlin/Java, MethodChannel, Hive, offline sync, memory/GPU profiling.
     \item \textbf{Observability \& Analytics:} Sentry, Microsoft Clarity, Firebase Crashlytics, GA4, Grafana.
-    \item \textbf{Delivery:} Codemagic, Xcode Cloud, GitHub Actions, Fastlane, Shorebird OTA updates.
-    \item \textbf{Backend \& Cloud:} Laravel, Go, Node.js, NestJS, SQL, Firebase, AWS Amplify/Cognito.
-    \item \textbf{Web:} Next.js, React, TypeScript.
+    \item \textbf{Backend \& Web:} Laravel, Go, Node.js, NestJS, SQL, Firebase, AWS Amplify/Cognito, Next.js, React, TypeScript.
     \item \textbf{AI Workflows:} Codex, Claude, Gemini, Orca, MCP, agent skills, agent loops, RAG.
 \end{itemize}
 
@@ -92,26 +93,28 @@
 %----------------------------------------------------------------------------------------
 \section{Work Experience}
 
-\noindent\textbf{Kick Avenue} \hfill \textbf{Jakarta, Indonesia}\\
-\textit{Senior Mobile Engineer / Mobile Lead} \hfill \textit{Aug 2025 --- Present}
+\noindent\textbf{Kick Avenue (Sneakers E-commerce)} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Flutter Engineer} \hfill \textit{Aug 2025 --- Present}
 \begin{itemize}
-    \item Led \textbf{Flutter architecture and the app revamp} across checkout, buying, and selling flows; raised \textbf{code review standards}, mentored engineers, and managed \textbf{App Store and Google Play releases}.
+    \item Led the \textbf{Flutter sneakers e-commerce app revamp} using \textbf{Riverpod and Clean Architecture} across checkout, buying, and selling; raised code review standards, mentored engineers, and managed \textbf{App Store and Google Play releases}.
+    \item Integrated \textbf{Midtrans Snap} checkout with \textbf{GoPay and ShopeePay app-to-app deep links}, alongside \textbf{QRIS, OVO, and DANA} payment flows and payment-status handling.
     \item Revamped the \textbf{checkout UX flow} in the Flutter app using GA4 funnel insights; refactored checkout business logic, increasing checkout completion by \textbf{47\%}.
+    \item Tested \textbf{checkout business logic and Riverpod notifiers} with \textbf{mocktail}, mocked repositories and services, and \textbf{provider overrides} to isolate dependencies.
     \item Diagnosed and resolved \textbf{iOS-only OOM crashes}, \textbf{image rendering issues}, and \textbf{scroll lag}.
     \item Led the \textbf{Swift Package Manager (SPM) migration}; adopted \textbf{Android R8 shrinking} and audited assets, reducing app size from approximately \textbf{119 MB to 68 MB}.
     \item Implemented \textbf{push notifications with images} and developed a \textbf{custom push notification debugging tool} for developers and QA.
     \item Defined the \textbf{deep-link strategy}, debugged routing, and built \textbf{contextual install banners} to support \textbf{web-to-app conversion, checkout conversion, and affiliate features}.
-    \item Used \textbf{Sentry, Microsoft Clarity, Firebase Crashlytics, GA4, and Grafana} for production monitoring, debugging, and user-journey analysis.
     \item Automated builds with \textbf{Codemagic, Xcode Cloud, and Fastlane}, delivered \textbf{Shorebird OTA} updates, and authored \textbf{Patrol} end-to-end tests.
-    \item Contributed to \textbf{Laravel backend services}, API schemas, SQL query optimization, and \textbf{Next.js storefront and checkout improvements}; integrated \textbf{AWS Amplify/Cognito} authentication across mobile clients and backend sessions.
-    \item Built a \textbf{shared internal repository of AI agent skills and MCP tooling} for mobile and frontend development, code reviews, and releases.
+    \item Implemented \textbf{Flutter UI from Figma} using \textbf{Figma MCP} and shared design-system components; built shared AI agent skills and MCP tooling for development, code reviews, and releases.
 \end{itemize}
 
 \vspace{0.18em}
 \noindent\textbf{RSM Medical} \hfill \textbf{Jakarta, Indonesia}\\
-\textit{Lead Systems Consultant (Contract)} \hfill \textit{May 2025 --- Aug 2025}
+\textit{IT Manager (Contract)} \hfill \textit{May 2025 --- Aug 2025}
 \begin{itemize}
+    \item Gathered operational issues and business requirements from staff; defined and implemented \textbf{IT standard operating procedures (SOPs)}.
     \item Built \textbf{Raya}, a warehouse application for medical inventory and documents, with a Go backend, Next.js portal, and PostgreSQL database to support operations and client requests.
+    \item Developed \textbf{native Android interfaces with Jetpack Compose}.
     \item Developed a \textbf{WhatsApp product inquiry bot} using retrieval-augmented generation (RAG) and n8n to answer client questions about medical products.
 \end{itemize}
 
@@ -121,8 +124,9 @@
 \noindent\textbf{Dealls (YC W22)} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Senior Mobile Engineer} \hfill \textit{Jan 2023 --- May 2025}
 \begin{itemize}
-    \item Developed Attendance, Leave, Scheduling, and Mentorship features for Kantorku HRIS and Dealls Jobs, serving \textbf{100K+ users}.
+    \item Applied \textbf{Clean Architecture} to Attendance, Leave, Scheduling, and Mentorship features for Kantorku HRIS and Dealls Jobs, serving \textbf{100K+ users}.
     \item Completed the Flutter null-safety migration \textbf{2 months ahead of schedule}.
+    \item Restored \textbf{Google Play publishing for the legacy Sejuta Cita app} by upgrading \textbf{Flutter and Gradle} and developing \textbf{Flutter plugins}.
     \item Automated multi-environment delivery with \textbf{Codemagic}; integrated \textbf{Crashlytics and Sentry} and wrote unit and widget tests for core business flows.
 \end{itemize}
 
@@ -130,7 +134,7 @@
 \noindent\textbf{Majoo Indonesia} \hfill \textbf{Jakarta, Indonesia}\\
 \textit{Senior Mobile Engineer --- Merchant POS Solutions} \hfill \textit{Apr 2022 --- Jan 2023}
 \begin{itemize}
-    \item Built \textbf{POS cashier features} across desktop registers and tablets, using the \textbf{outbox pattern} for offline transaction queues, with multi-register synchronization and catalog updates.
+    \item Built \textbf{F\&B merchant POS cashier features} with \textbf{Clean Architecture}, using the \textbf{outbox pattern} for offline transaction queues, multi-register synchronization, and catalog updates.
     \item Migrated the Android codebase to \textbf{Flutter with iOS and Flutter Desktop support}; built reusable components for counter-top desktop registers, tablets, and phones.
     \item Resolved Bluetooth receipt-printer connection and buffer synchronization issues through native platform channels.
 \end{itemize}
@@ -145,16 +149,17 @@
 
 \vspace{0.35em}
 \noindent\textbf{Garapin} \hfill \textbf{Jakarta, Indonesia}\\
-\textit{Fullstack Engineer (Part-time / Contract)} \hfill \textit{Feb 2020 --- Jan 2023}
+\textit{Tech Lead (Part-time / Contract)} \hfill \textit{Feb 2020 --- Jan 2023}
 \begin{itemize}
     \item Built manufacturer e-commerce web and mobile applications with \textbf{Flutter and Node.js Firebase Functions}, including B2B order routing and inventory integrations.
 \end{itemize}
 
 \vspace{0.35em}
 \noindent\textbf{United Tractors} \hfill \textbf{Jakarta, Indonesia}\\
-\textit{Research Engineer} \hfill \textit{Nov 2019 --- Nov 2021}
+\textit{Research Engineer --- IoT \& Embedded Systems - Team Lead} \hfill \textit{Nov 2019 --- Nov 2021}
 \begin{itemize}
     \item Built a heavy-equipment monitoring system with \textbf{Flutter, Arduino, and Node.js}; won \textbf{1st place in the INTIM category} at the United Tractors Value Innovation Awards.
+    \item Developed a \textbf{native Android learning management system (LMS)} using \textbf{Java and XML layouts}.
 \end{itemize}
 
 %----------------------------------------------------------------------------------------

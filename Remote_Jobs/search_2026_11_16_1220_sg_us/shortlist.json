@@ -1,0 +1,295 @@
+{
+  "scope": "Fresh Singapore and US Flutter roles accepting Indonesia, APAC, SEA or worldwide remote applicants",
+  "compiled_at": "2026-11-16T12:18:29.891221+07:00",
+  "method": "Public web search and employer/ATS reads; eight direct HTTP requests; no paid Apify use",
+  "new_employers": [
+    "Hivex",
+    "Verasoft",
+    "HashMicro"
+  ],
+  "roles": [
+    {
+      "company": "Hivex",
+      "role": "Flutter Developer, healthcare messaging",
+      "region": "United States",
+      "new_employer": true,
+      "group": "apply_now",
+      "job_id": "QWYV9589",
+      "url": "https://www.careers-page.com/hivexteam/job/QWYV9589",
+      "apply_url": "https://www.careers-page.com/hivexteam/job/QWYV9589/apply",
+      "eligibility": "Explicit worldwide remote; Indonesia included by geography.",
+      "eligibility_evidence": "Employer advert allows work from anywhere in the world.",
+      "availability": "Undated advert, listed on current board page 2; application form accessible.",
+      "hours": "Flexible schedule; overlap undisclosed.",
+      "contract": "Undisclosed.",
+      "fit": [
+        "Majoo and Smartven desktop/mobile and native integration work",
+        "Kick Avenue Flutter architecture and release ownership"
+      ],
+      "gaps": [
+        "SQLite and macOS production delivery are not explicit in current CV",
+        "Confirm immediate project placement, compensation and contract"
+      ],
+      "qualifications": "3+ Flutter years, BLoC, SQLite, cross-platform desktop/mobile, English B2+. No degree requirement listed.",
+      "sources": [
+        "https://www.careers-page.com/hivexteam/job/QWYV9589",
+        "https://www.careers-page.com/hivexteam?page=2",
+        "https://hivex.tech/contact-us/?from=footer"
+      ],
+      "checked_date": "2026-11-16",
+      "salary": "Undisclosed",
+      "usd_1200_monthly_floor": "Unverified",
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "recruiter_confirmed": false,
+      "application_submitted": false
+    },
+    {
+      "company": "Ailytics",
+      "role": "Mobile Engineer (Flutter)",
+      "region": "Singapore",
+      "new_employer": false,
+      "group": "apply_now",
+      "url": "https://www.ailytics.ai/careers/mobile-engineer-flutter",
+      "apply_url": "https://www.ailytics.ai/careers/mobile-engineer-flutter#apply",
+      "eligibility": "APAC remote within 2.5 hours of Singapore; all Indonesia timezones qualify.",
+      "eligibility_evidence": "Employer specifies APAC remote and 2.5-hour Singapore timezone radius.",
+      "availability": "Advert and embedded form accessible.",
+      "hours": "Within 2.5 hours of Singapore; exact daily overlap unspecified.",
+      "contract": "Undisclosed.",
+      "fit": [
+        "Kick Avenue performance, architecture and store releases",
+        "United Tractors industrial software experience"
+      ],
+      "gaps": [
+        "Demonstrate mandatory Figma proficiency",
+        "Confirm salary and engagement terms"
+      ],
+      "qualifications": "3+ professional mobile years, Flutter, AI tools, Figma. No degree requirement listed.",
+      "checked_date": "2026-11-16",
+      "salary": "Undisclosed",
+      "usd_1200_monthly_floor": "Unverified",
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "recruiter_confirmed": false,
+      "application_submitted": false,
+      "sources": [
+        "https://www.ailytics.ai/careers/mobile-engineer-flutter"
+      ]
+    },
+    {
+      "company": "MAYFEYR",
+      "role": "Flutter Mobile Developer",
+      "region": "Singapore",
+      "new_employer": false,
+      "group": "apply_now",
+      "url": "https://mayfeyr.com/pages/careers",
+      "apply_email": "careers@mayfeyr.com",
+      "email_subject": "Flutter Mobile Developer Application - Ferdian Gunawan",
+      "eligibility": "Explicitly includes Indonesia; work from anywhere.",
+      "eligibility_evidence": "Product and Tech section lists Singapore, Indonesia and Australia.",
+      "availability": "Undated advert with recruiting email, rechecked.",
+      "hours": "Flexible; exact overlap unspecified.",
+      "contract": "Full-time; legal engagement unspecified.",
+      "fit": [
+        "Kick Avenue luxury commerce and checkout work",
+        "Flutter performance and store release ownership"
+      ],
+      "gaps": [
+        "GraphQL and Shopify depth",
+        "Confirm salary and contract"
+      ],
+      "qualifications": "3+ Flutter years; computing degree or equivalent experience.",
+      "checked_date": "2026-11-16",
+      "salary": "Undisclosed",
+      "usd_1200_monthly_floor": "Unverified",
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "recruiter_confirmed": false,
+      "application_submitted": false,
+      "sources": [
+        "https://mayfeyr.com/pages/careers"
+      ]
+    },
+    {
+      "company": "Hivex",
+      "role": "Flutter Developer, general assignment",
+      "region": "United States",
+      "new_employer": true,
+      "group": "confirm_first",
+      "job_id": "L6889875",
+      "url": "https://www.careers-page.com/hivexteam/job/L6889875",
+      "apply_url": "https://www.careers-page.com/hivexteam/job/L6889875/apply",
+      "eligibility": "Explicit worldwide remote.",
+      "eligibility_evidence": "Employer advert allows work from anywhere in the world.",
+      "availability": "Undated advert, listed on current board page 4; application form accessible.",
+      "hours": "Flexible schedule; overlap unspecified.",
+      "contract": "Undisclosed.",
+      "fit": [
+        "Production Flutter ownership",
+        "Native integrations and app releases"
+      ],
+      "gaps": [
+        "Actual client assignment and sector",
+        "Senior scope, rate, workload and contract"
+      ],
+      "qualifications": "2+ Flutter years and B2+ English. No degree requirement listed.",
+      "sources": [
+        "https://www.careers-page.com/hivexteam/job/L6889875",
+        "https://www.careers-page.com/hivexteam?page=4",
+        "https://hivex.tech/contact-us/?from=footer"
+      ],
+      "checked_date": "2026-11-16",
+      "salary": "Undisclosed",
+      "usd_1200_monthly_floor": "Unverified",
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "recruiter_confirmed": false,
+      "application_submitted": false
+    },
+    {
+      "company": "Verasoft",
+      "role": "Senior Flutter Developer",
+      "region": "United States",
+      "new_employer": true,
+      "group": "confirm_first",
+      "url": "https://verasoft.com/careers/jobs/senior-flutter-developer",
+      "apply_url": "https://verasoft.com/careers/apply?role=senior-flutter-developer",
+      "eligibility": "Unknown. Remote advert and generic country selector including Indonesia do not establish hiring permission.",
+      "eligibility_evidence": "Public role labels location Remote. Direct HTML of application contains Indonesia among a worldwide country list.",
+      "availability": "Current board lists role; application accessible.",
+      "hours": "Undisclosed.",
+      "contract": "Undisclosed.",
+      "fit": [
+        "Majoo offline POS, Bluetooth and native channels",
+        "Kick Avenue architecture, profiling and Codemagic/Fastlane releases"
+      ],
+      "gaps": [
+        "Confirm Indonesia contract and hours",
+        "Salary and assignment; company also offers financing services"
+      ],
+      "qualifications": "5+ mobile years including 3+ production Flutter, native integrations, CI/CD, English. No degree requirement listed.",
+      "sources": [
+        "https://verasoft.com/careers/jobs/senior-flutter-developer",
+        "https://verasoft.com/contact"
+      ],
+      "checked_date": "2026-11-16",
+      "salary": "Undisclosed",
+      "usd_1200_monthly_floor": "Unverified",
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "recruiter_confirmed": false,
+      "application_submitted": false
+    },
+    {
+      "company": "HashMicro",
+      "role": "Flutter & Kotlin Mobile Apps Developer",
+      "region": "Singapore / Indonesia",
+      "new_employer": true,
+      "group": "confirm_first",
+      "job_id": "20",
+      "url": "https://jobs.hashmicro.com/jobs/detail/flutter-kotlin-mobile-apps-developer-20",
+      "apply_url": "https://jobs.hashmicro.com/jobs/apply/flutter-kotlin-mobile-apps-developer-20",
+      "eligibility": "Remote role on Indonesia employer portal; confirm fully remote Indonesia contract.",
+      "eligibility_evidence": "Role is marked Remote, portal footer identifies PT Hashmicro Solusi Indonesia.",
+      "availability": "Role listed on current board; application accessible.",
+      "hours": "Undisclosed.",
+      "contract": "Undisclosed.",
+      "fit": [
+        "Flutter and native Android work",
+        "Laravel and MySQL integration at Kick Avenue"
+      ],
+      "gaps": [
+        "CS bachelor required; current CV has mechanical-engineering diploma",
+        "Senior pay, fully remote terms and assignment",
+        "Form requires ID card number and personal fields; nothing submitted"
+      ],
+      "qualifications": "Bachelor in Computer Science; Flutter, Kotlin, database integration.",
+      "checked_date": "2026-11-16",
+      "salary": "Undisclosed",
+      "usd_1200_monthly_floor": "Unverified",
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "recruiter_confirmed": false,
+      "application_submitted": false,
+      "sources": [
+        "https://jobs.hashmicro.com/jobs/detail/flutter-kotlin-mobile-apps-developer-20"
+      ]
+    },
+    {
+      "company": "Rocketech",
+      "role": "Flutter Developer (part-time)",
+      "region": "Singapore",
+      "new_employer": false,
+      "group": "confirm_first",
+      "url": "https://rocketech.it/vacancy/middle-flutter-developer",
+      "apply_url": "https://rocketech.it/vacancy/middle-flutter-developer",
+      "application_note": "Send CV button is on employer page; hello@rocketech.it is general contact, not a verified recruiting inbox.",
+      "eligibility": "Employer states worldwide remote teams and Singapore headquarters.",
+      "eligibility_evidence": "Worldwide teams in Europe, USA and Asia; remote-only working offer.",
+      "availability": "Undated role and Send CV button accessible.",
+      "hours": "Part-time, guaranteed hours unspecified.",
+      "contract": "Hourly, rate undisclosed.",
+      "fit": [
+        "Flutter architecture ownership",
+        "Android/iOS build and Codemagic experience"
+      ],
+      "gaps": [
+        "Client assignment because employer also serves excluded sectors",
+        "Clarify onsite-planning phrase, hourly rate and workload"
+      ],
+      "qualifications": "2.5+ native/mobile years, 1-2+ Flutter years, B1+ English. No degree requirement listed.",
+      "checked_date": "2026-11-16",
+      "salary": "Undisclosed",
+      "usd_1200_monthly_floor": "Unverified",
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "recruiter_confirmed": false,
+      "application_submitted": false,
+      "sources": [
+        "https://rocketech.it/vacancy/middle-flutter-developer"
+      ]
+    },
+    {
+      "company": "Walturn",
+      "role": "Senior Software Engineer - Flutter",
+      "region": "United States",
+      "new_employer": false,
+      "group": "confirm_first",
+      "url": "https://www.walturn.com/careers/senior-software-engineer-flutter",
+      "apply_email": "radya@walturn.com",
+      "apply_url": "https://forms.gle/ciPGpntdy67ueroM6",
+      "eligibility": "Explicit Indonesia and full-time remote wording.",
+      "eligibility_evidence": "Employer role names Indonesia and Full-Time Remote.",
+      "availability": "Conflicting: marked Active but deadline April 20, 2025 and expected start May 1, 2025. Separate Indonesia Flutter LinkedIn listing is closed.",
+      "hours": "Current requirement unconfirmed; closed LinkedIn advert specified US business hours.",
+      "contract": "Full-time, legal arrangement unspecified.",
+      "fit": [
+        "Architecture, mentoring and production debugging",
+        "Mobile performance and CI/CD ownership"
+      ],
+      "gaps": [
+        "Confirm current vacancy first",
+        "CS degree exception, salary and project",
+        "Web tool could not access redirected Google Form"
+      ],
+      "qualifications": "5+ software years and 3+ Flutter years; CS or related bachelor required.",
+      "sources": [
+        "https://www.walturn.com/careers/senior-software-engineer-flutter",
+        "https://id.linkedin.com/jobs/view/senior-flutter-engineer-at-walturn-4365308253"
+      ],
+      "checked_date": "2026-11-16",
+      "salary": "Undisclosed",
+      "usd_1200_monthly_floor": "Unverified",
+      "recommended_cv": "CV_Ferdian_Gunawan_mobile.pdf",
+      "recruiter_confirmed": false,
+      "application_submitted": false
+    }
+  ],
+  "watchlist": [
+    "FlutterFlow future openings",
+    "Very Good Ventures freelance network; APAC unconfirmed",
+    "Scopic; no verified active Flutter vacancy",
+    "X-Team; no verified active Flutter vacancy"
+  ],
+  "excluded_or_not_prioritized": [
+    "Mode Mobile requires native Android and iOS; Flutter only bonus",
+    "Second Talent ASEAN listing closed",
+    "Binance bilingual Mandarin required",
+    "Direct Search Global offshore eligibility unverified",
+    "Simplism.io Singapore residence required"
+  ]
+}

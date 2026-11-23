@@ -1,0 +1,378 @@
+[
+  {
+    "source": "ailytics",
+    "requested_url": "https://www.ailytics.ai/careers/mobile-engineer-flutter",
+    "checked_at": "2026-11-16T10:31:45.724201+07:00",
+    "http_status": 200,
+    "final_url": "https://www.ailytics.ai/careers/mobile-engineer-flutter",
+    "bytes_read": 91922,
+    "truncated": false,
+    "public_emails": [],
+    "application_links": [
+      "https://www.ailytics.ai/careers",
+      "https://www.ailytics.ai/careers/mobile-engineer-flutter#apply"
+    ],
+    "forms": [
+      {}
+    ],
+    "signals": {
+      "Flutter": true,
+      "Indonesia": false,
+      "2.5 hours": true,
+      "careers@": false,
+      "remote": true,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": false,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 6230
+  },
+  {
+    "source": "mayfeyr",
+    "requested_url": "https://mayfeyr.com/pages/careers",
+    "checked_at": "2026-11-16T10:31:45.724402+07:00",
+    "http_status": 200,
+    "final_url": "https://mayfeyr.com/pages/careers",
+    "bytes_read": 451531,
+    "truncated": false,
+    "public_emails": [
+      "care@mayfeyr.com",
+      "careers@mayfeyr.com"
+    ],
+    "application_links": [
+      "https://mayfeyr.com/pages/careers",
+      "mailto:care@mayfeyr.com"
+    ],
+    "forms": [
+      {
+        "action": "/cart",
+        "method": "POST"
+      },
+      {
+        "action": "/cart",
+        "method": "POST"
+      },
+      {
+        "action": "/search",
+        "method": "GET"
+      }
+    ],
+    "signals": {
+      "Flutter": true,
+      "Indonesia": true,
+      "2.5 hours": false,
+      "careers@": true,
+      "remote": true,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": false,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 28338
+  },
+  {
+    "source": "belli",
+    "requested_url": "https://www.belli.ai/company/careers/engineering",
+    "checked_at": "2026-11-16T10:31:45.724500+07:00",
+    "http_status": 200,
+    "final_url": "https://www.belli.ai/company/careers/engineering",
+    "bytes_read": 60476,
+    "truncated": false,
+    "public_emails": [
+      "careers@belli.ai",
+      "info@belli.ai"
+    ],
+    "application_links": [
+      "https://belli.sg/forms",
+      "https://www.belli.ai/company/careers",
+      "mailto:careers@belli.ai?subject=Engineering",
+      "mailto:info@belli.ai"
+    ],
+    "forms": [
+      {}
+    ],
+    "signals": {
+      "Flutter": true,
+      "Indonesia": true,
+      "2.5 hours": false,
+      "careers@": true,
+      "remote": true,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": false,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 7132
+  },
+  {
+    "source": "katsana",
+    "requested_url": "https://apps.katsana.com/careers/mid-level-web-application-developer-laravel/",
+    "checked_at": "2026-11-16T10:31:45.724564+07:00",
+    "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "source": "mediatropy",
+    "requested_url": "https://careers.mediatropy.com/job-detail/3",
+    "checked_at": "2026-11-16T10:31:45.797676+07:00",
+    "http_status": 200,
+    "final_url": "https://careers.mediatropy.com/job-detail/3",
+    "bytes_read": 2230,
+    "truncated": false,
+    "public_emails": [],
+    "application_links": [],
+    "forms": [],
+    "signals": {
+      "Flutter": false,
+      "Indonesia": false,
+      "2.5 hours": false,
+      "careers@": false,
+      "remote": false,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": false,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 17
+  },
+  {
+    "source": "startbahn_ats",
+    "requested_url": "https://herp.careers/v1/startbahn",
+    "checked_at": "2026-11-16T10:31:46.114672+07:00",
+    "http_status": 200,
+    "final_url": "https://herp.careers/v1/startbahn",
+    "bytes_read": 7050,
+    "truncated": false,
+    "public_emails": [],
+    "application_links": [
+      "https://herp.careers/careers",
+      "https://twitter.com/share?url=https%3A%2F%2Fherp.careers%2Fv1%2Fstartbahn",
+      "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fherp.careers%2Fv1%2Fstartbahn",
+      "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fherp.careers%2Fv1%2Fstartbahn&src=sdkpreparse",
+      "https://www.linkedin.com/shareArticle?mini=true&url=https://herp.careers/v1/startbahn&title=LinkedIn%20Developer%20Network&summary=My%20favorite%20developer%20program"
+    ],
+    "forms": [],
+    "signals": {
+      "Flutter": false,
+      "Indonesia": false,
+      "2.5 hours": false,
+      "careers@": false,
+      "remote": false,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": true,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 137
+  },
+  {
+    "source": "jitera_talent_pool",
+    "requested_url": "https://ats.jitera.net/careers/OXAsoq4erJkk1NZT7dsv",
+    "checked_at": "2026-11-16T10:31:46.222196+07:00",
+    "http_status": 200,
+    "final_url": "https://ats.jitera.net/careers/OXAsoq4erJkk1NZT7dsv",
+    "bytes_read": 74264,
+    "truncated": false,
+    "public_emails": [],
+    "application_links": [
+      "https://jitera.com/ja/career/"
+    ],
+    "forms": [],
+    "signals": {
+      "Flutter": false,
+      "Indonesia": false,
+      "2.5 hours": false,
+      "careers@": false,
+      "remote": true,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": false,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": true,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 3955
+  },
+  {
+    "source": "jitera_senior",
+    "requested_url": "https://ats.jitera.net/careers/vDLFMXeeH5iKd8kGeK9y",
+    "checked_at": "2026-11-16T10:31:46.257664+07:00",
+    "http_status": 200,
+    "final_url": "https://ats.jitera.net/careers/vDLFMXeeH5iKd8kGeK9y",
+    "bytes_read": 97034,
+    "truncated": false,
+    "public_emails": [],
+    "application_links": [
+      "https://jitera.com/ja/career/"
+    ],
+    "forms": [],
+    "signals": {
+      "Flutter": false,
+      "Indonesia": false,
+      "2.5 hours": false,
+      "careers@": false,
+      "remote": false,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": false,
+      "日本語必須": true,
+      "Tokyo / Hybrid": true,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 5390
+  },
+  {
+    "source": "nekologic",
+    "requested_url": "https://neko-logic.com/careers/",
+    "checked_at": "2026-11-16T10:31:46.615729+07:00",
+    "http_status": 200,
+    "final_url": "https://neko-logic.com/careers/",
+    "bytes_read": 85409,
+    "truncated": false,
+    "public_emails": [
+      "liam@neko-logic.com"
+    ],
+    "application_links": [
+      "https://neko-logic.com/careers",
+      "https://neko-logic.com/es/careers",
+      "https://neko-logic.com/fr/careers",
+      "https://neko-logic.com/ja/careers",
+      "mailto:liam@neko-logic.com",
+      "mailto:liam@neko-logic.com?subject=Nekologic%3A%20speculative%20application"
+    ],
+    "forms": [],
+    "signals": {
+      "Flutter": false,
+      "Indonesia": false,
+      "2.5 hours": false,
+      "careers@": false,
+      "remote": false,
+      "not actively hiring": true,
+      "現在公開中の求人はありません": false,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 5861
+  },
+  {
+    "source": "icar_japan",
+    "requested_url": "https://icarjapan.com/careers",
+    "checked_at": "2026-11-16T10:31:46.625918+07:00",
+    "http_status": 200,
+    "final_url": "https://icarjapan.com/careers",
+    "bytes_read": 80508,
+    "truncated": false,
+    "public_emails": [
+      "info@icarjapan.com"
+    ],
+    "application_links": [
+      "https://icarjapan.com/careers",
+      "https://icarjapan.com/careers#apply",
+      "mailto:info@icarjapan.com",
+      "mailto:info@icarjapan.com?subject=Job%20Application"
+    ],
+    "forms": [
+      {},
+      {},
+      {}
+    ],
+    "signals": {
+      "Flutter": false,
+      "Indonesia": false,
+      "2.5 hours": false,
+      "careers@": false,
+      "remote": true,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": false,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": false
+    },
+    "visible_text_chars": 5653
+  },
+  {
+    "source": "tablecheck",
+    "requested_url": "https://careers.tablecheck.com/jobs",
+    "checked_at": "2026-11-16T10:31:46.689709+07:00",
+    "http_status": 200,
+    "final_url": "https://careers.tablecheck.com/jobs",
+    "bytes_read": 122034,
+    "truncated": false,
+    "public_emails": [],
+    "application_links": [
+      "https://careers.tablecheck.com/",
+      "https://careers.tablecheck.com/connect",
+      "https://careers.tablecheck.com/connect/login",
+      "https://careers.tablecheck.com/cookie-policy",
+      "https://careers.tablecheck.com/departments",
+      "https://careers.tablecheck.com/departments/back-office",
+      "https://careers.tablecheck.com/departments/consulting-group-operational-excellence-division",
+      "https://careers.tablecheck.com/departments/global-offices-sales-consulting-division",
+      "https://careers.tablecheck.com/departments/innovation",
+      "https://careers.tablecheck.com/departments/marketing",
+      "https://careers.tablecheck.com/departments/sales-group-sales-division",
+      "https://careers.tablecheck.com/ja",
+      "https://careers.tablecheck.com/ja/jobs/2886803-",
+      "https://careers.tablecheck.com/ja/jobs/5791221-customer-support-customer-experience-team",
+      "https://careers.tablecheck.com/ja/jobs/5791350-",
+      "https://careers.tablecheck.com/ja/jobs/6656880-",
+      "https://careers.tablecheck.com/ja/jobs/6662315-",
+      "https://careers.tablecheck.com/ja/jobs/6803121-",
+      "https://careers.tablecheck.com/ja/jobs/7513700-enterprise-sales",
+      "https://careers.tablecheck.com/ja/jobs/8253025-sales-planning",
+      "https://careers.tablecheck.com/ja/jobs/8288773-creative-strategy-lead",
+      "https://careers.tablecheck.com/jobs",
+      "https://careers.tablecheck.com/jobs/6373566-business-development-manager-bali-indonesia",
+      "https://careers.tablecheck.com/jobs/8315626-business-development-manager-singapore",
+      "https://careers.tablecheck.com/jobs/8336442-business-development-manager-sales-manager-india",
+      "https://careers.tablecheck.com/jobs/8686455-principal-ruby-engineer",
+      "https://careers.tablecheck.com/jobs/8696096-global-product-strategy-lead",
+      "https://careers.tablecheck.com/locations",
+      "https://careers.tablecheck.com/locations/dubai",
+      "https://careers.tablecheck.com/locations/jakarta",
+      "https://careers.tablecheck.com/locations/korea",
+      "https://careers.tablecheck.com/locations/osaka",
+      "https://careers.tablecheck.com/locations/shanghai",
+      "https://careers.tablecheck.com/locations/singapore",
+      "https://careers.tablecheck.com/people"
+    ],
+    "forms": [
+      {
+        "action": "/jobs",
+        "method": "get",
+        "id": "blocks-jobs-filters-form"
+      },
+      {
+        "action": "/en-GB/auto_join",
+        "method": "post"
+      }
+    ],
+    "signals": {
+      "Flutter": false,
+      "Indonesia": true,
+      "2.5 hours": false,
+      "careers@": false,
+      "remote": true,
+      "not actively hiring": false,
+      "現在公開中の求人はありません": false,
+      "日本語必須": false,
+      "Tokyo / Hybrid": false,
+      "Talent Pool": false,
+      "Principal Ruby Engineer": true
+    },
+    "visible_text_chars": 5200
+  }
+]

@@ -1,0 +1,4668 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "actorId": "GdWCkxBtKWOsKjdch",
+  "title": "TikTok Scraper",
+  "pricingInfos": [
+    {
+      "pricingModel": "FLAT_PRICE_PER_MONTH",
+      "pricePerUnitUsd": 45,
+      "trialMinutes": 1440,
+      "createdAt": "2022-02-01T12:17:23.234Z",
+      "startedAt": "2022-02-01T12:17:23.234Z",
+      "apifyMarginPercentage": 0
+    },
+    {
+      "pricingModel": "FLAT_PRICE_PER_MONTH",
+      "pricePerUnitUsd": 45,
+      "apifyMarginPercentage": 0,
+      "createdAt": "2022-03-22T15:25:37.411Z",
+      "startedAt": "2022-03-22T15:25:37.411Z",
+      "trialMinutes": 5760
+    },
+    {
+      "pricingModel": "PAY_PER_EVENT",
+      "reasonForChange": "To make our pricing transparent and predictable based on your actual usage",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat charge for starting an Actor run.",
+            "eventPriceUsd": 0.005
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Each result (e.g.video or profile) written to the dataset.",
+            "eventPriceUsd": 0.003,
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter applied",
+            "eventDescription": "Extra cost per item scraped with a date filter.",
+            "eventPriceUsd": 0.001
+          },
+          "video-download": {
+            "eventTitle": "Add-on: Video download",
+            "eventDescription": "Each video downloaded to the Key Value Store.",
+            "eventPriceUsd": 0.001
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in [country]",
+            "eventDescription": "Each video scraped available only for chosen country with residential proxy.",
+            "eventPriceUsd": 0.001
+          }
+        }
+      },
+      "startedAt": "2025-03-26T00:00:00.000Z",
+      "minimalMaxTotalChargeUsd": null,
+      "createdAt": "2025-03-12T13:24:14.002Z",
+      "apifyMarginPercentage": 0.2,
+      "notifiedAboutFutureChangeAt": "2025-03-12T13:25:06.987Z",
+      "notifiedAboutChangeAt": "2025-03-26T00:05:20.470Z"
+    },
+    {
+      "pricingModel": "PAY_PER_EVENT",
+      "reasonForChange": "To make our pricing transparent and predictable based on your actual usage",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat charge for starting an Actor run.",
+            "eventPriceUsd": 0.005
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Each result (e.g.video or profile) written to the dataset.",
+            "eventPriceUsd": 0.003,
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter applied",
+            "eventDescription": "Extra cost per item scraped with a date filter.",
+            "eventPriceUsd": 0.001
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter applied",
+            "eventDescription": "Extra cost per item scraped with a popularity filter.",
+            "eventPriceUsd": 0.001
+          },
+          "video-download": {
+            "eventTitle": "Add-on: Video download",
+            "eventDescription": "Each video downloaded to the Key Value Store.",
+            "eventPriceUsd": 0.001
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in [country]",
+            "eventDescription": "Each video scraped available only for chosen country with residential proxy.",
+            "eventPriceUsd": 0.001
+          }
+        }
+      },
+      "startedAt": "2025-05-26T13:00:00.000Z",
+      "minimalMaxTotalChargeUsd": null,
+      "createdAt": "2025-05-26T13:00:00.000Z",
+      "apifyMarginPercentage": 0.2,
+      "notifiedAboutFutureChangeAt": "2025-05-26T13:00:00.000Z",
+      "notifiedAboutChangeAt": "2025-05-26T13:00:00.000Z"
+    },
+    {
+      "pricingModel": "PAY_PER_EVENT",
+      "reasonForChange": "We are introducing Store pricing discounts for this Actor; more info in the follow-up email.",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result item returned.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter applied",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter applied",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: Video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in [country]",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          }
+        }
+      },
+      "minimalMaxTotalChargeUsd": 0.5,
+      "createdAt": "2025-06-05T12:05:00.000Z",
+      "startedAt": "2025-06-05T12:05:00.000Z",
+      "apifyMarginPercentage": 0.2,
+      "notifiedAboutChangeAt": "2025-06-05T12:05:00.000Z"
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            },
+            "isOneTimeEvent": true
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result item returned.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2025-09-10T11:54:21.856Z",
+      "startedAt": "2025-09-10T11:54:21.856Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result item returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Follower / Following",
+            "eventDescription": "Extra cost per Follower / Following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2025-12-10T15:23:05.005Z",
+      "startedAt": "2025-12-10T15:23:05.005Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result item returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2025-12-11T13:45:57.486Z",
+      "startedAt": "2025-12-11T13:45:57.486Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result item returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2025-12-16T09:31:52.374Z",
+      "startedAt": "2025-12-16T09:31:52.374Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result item returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2025-12-17T14:31:47.704Z",
+      "startedAt": "2025-12-17T14:31:47.704Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result item returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2025-12-17T14:33:34.372Z",
+      "startedAt": "2025-12-17T14:33:34.372Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-01-15T09:58:23.533Z",
+      "startedAt": "2026-01-15T09:58:23.533Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-02-18T12:18:12.299Z",
+      "startedAt": "2026-02-18T12:18:12.299Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "transcript": {
+            "eventTitle": "Add-on: Transcript",
+            "eventDescription": "Extra cost charged per started minute per video.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.048
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.041
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.034
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.027
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.015
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-02-19T14:23:32.288Z",
+      "startedAt": "2026-02-19T14:23:32.288Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "transcript": {
+            "eventTitle": "Add-on: Transcript",
+            "eventDescription": "Extra cost charged per started minute per video.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.048
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.041
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.034
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.027
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.015
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-02-20T12:01:46.731Z",
+      "startedAt": "2026-02-20T12:01:46.731Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0042
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "transcription-minute": {
+            "eventTitle": "Add-on: Transcript",
+            "eventDescription": "Extra cost charged per started minute per video.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.048
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.041
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.034
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.027
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.015
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-02-22T09:13:43.394Z",
+      "startedAt": "2026-02-22T09:13:43.394Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.001
+              }
+            }
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "transcription-minute": {
+            "eventTitle": "Add-on: Transcript",
+            "eventDescription": "Extra cost charged per started minute per video.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.048
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.041
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.034
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.027
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.015
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-03-04T09:59:21.470Z",
+      "startedAt": "2026-03-04T09:59:21.470Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": false,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "transcription-minute": {
+            "eventTitle": "Add-on: Transcript",
+            "eventDescription": "Extra cost charged per started minute per video.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.048
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.041
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.034
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.027
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.015
+              }
+            }
+          },
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.001
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-03-24T17:44:39.598Z",
+      "startedAt": "2026-03-24T17:44:39.598Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": true,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "transcription-minute": {
+            "eventTitle": "Add-on: Transcript",
+            "eventDescription": "Extra cost charged per started minute per video.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.048
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.041
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.034
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.027
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.015
+              }
+            }
+          },
+          "ai-video-description": {
+            "eventTitle": "Add-on: AI Description",
+            "eventDescription": "Extra cost for timestamped AI description of a video per second.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0002
+              }
+            }
+          },
+          "ai-video-summary": {
+            "eventTitle": "Add-on: AI Summary",
+            "eventDescription": "Extra cost for AI summary of a video per second.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0002
+              }
+            }
+          },
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.001
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-08-12T15:38:54.365Z",
+      "startedAt": "2026-08-12T15:38:54.365Z",
+      "apifyMarginPercentage": 0.2
+    },
+    {
+      "minimalMaxTotalChargeUsd": 0.5,
+      "pricingModel": "PAY_PER_EVENT",
+      "isPriceChangeNotificationSuppressed": false,
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result": {
+            "eventTitle": "Result",
+            "eventDescription": "Cost per result returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0037
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0023
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0017
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "filter-applied": {
+            "eventTitle": "Add-on: Date filter",
+            "eventDescription": "Extra cost when date filtering is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "popularity-filter-applied": {
+            "eventTitle": "Add-on: Popularity filter",
+            "eventDescription": "Extra cost when filtering by popularity is used.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "follower-dataset-item": {
+            "eventTitle": "Add-on: Follower / Following",
+            "eventDescription": "Extra cost per follower / following profile returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0005
+              }
+            }
+          },
+          "mobile-filter-sorting-applied": {
+            "eventTitle": "Add-on: Search video sorting",
+            "eventDescription": "Extra cost for scraping the sorted videos.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "video-download": {
+            "eventTitle": "Add-on: video download",
+            "eventDescription": "Extra cost when downloading video is enabled.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "comment-dataset-item": {
+            "eventTitle": "Add-on: Comment",
+            "eventDescription": "Extra cost per comment returned.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00125
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00015
+              }
+            }
+          },
+          "scrape-as-in-country": {
+            "eventTitle": "Add-on: Scrape as in country",
+            "eventDescription": "Extra cost for scraping as if in a specific country.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00017
+              }
+            }
+          },
+          "transcription-minute": {
+            "eventTitle": "Add-on: Transcript",
+            "eventDescription": "Extra cost charged per started minute per video.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.048
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.041
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.034
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.027
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.015
+              }
+            }
+          },
+          "ai-video-description": {
+            "eventTitle": "Add-on: AI Description",
+            "eventDescription": "Extra cost for timestamped AI description of a video per second.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0002
+              }
+            }
+          },
+          "ai-video-summary": {
+            "eventTitle": "Add-on: AI Summary",
+            "eventDescription": "Extra cost for AI summary of a video per second.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0002
+              }
+            }
+          },
+          "actor-start": {
+            "eventTitle": "Actor start",
+            "eventDescription": "Flat fee for starting an Actor run.",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.001
+              }
+            }
+          }
+        }
+      },
+      "createdAt": "2026-08-18T07:19:07.761Z",
+      "startedAt": "2026-08-18T07:19:07.761Z",
+      "apifyMarginPercentage": 0.2,
+      "notifiedAboutChangeAt": "2026-08-19T08:06:30.611Z"
+    }
+  ],
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 0,
+    "memoryMbytes": 4096
+  },
+  "buildId": "s9DpoRiLLJifbT6xq",
+  "inputSchema": {
+    "title": "Input schema for TikTok scraper",
+    "description": "Choose your starting point: hashtags #\ufe0f\u20e3, profiles \ud83d\ude0e, search results \ud83d\udd0d or specific tiktoks \ud83d\udd17. To try the scraper, just add a hashtag, then indicate how many tiktoks you want extracted in the <strong>\ud83d\udcaf Number of videos</strong> and hit the <strong>\u25b7 Start</strong> button. Here\u2019s a <a href='https://blog.apify.com/how-to-scrape-tiktok-tutorial/' target='_blank' rel='noopener'>tutorial to help</a>.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+      "hashtags": {
+        "title": "#\ufe0f\u20e3 Videos with this hashtag",
+        "type": "array",
+        "editor": "stringList",
+        "description": "Just add one or more TikTok hashtags and the scraper will collect data about videos containing this hashtag: likes, users, followers and more. <br> You can enter the hashtags one by one, or use the <strong>Bulk edit</strong> section to add a prepared list.",
+        "prefill": [
+          "fyp"
+        ]
+      },
+      "resultsPerPage": {
+        "title": "\ud83d\udcaf Number of videos per hashtag, profile or search",
+        "type": "integer",
+        "unit": "videos",
+        "description": "Add the number of tiktoks you want to scrape per hashtag, profile, or search query. This field is applicable to <strong>#\ufe0f\u20e3 Hashtags</strong>, <strong>\ud83d\ude0e Profiles</strong>, and <strong>\ud83d\udd0d Search</strong>.",
+        "minimum": 1,
+        "default": 1,
+        "prefill": 100,
+        "maximum": 1000000
+      },
+      "profiles": {
+        "title": "Usernames",
+        "type": "array",
+        "editor": "stringList",
+        "description": "Add one or multiple TikTok usernames or user IDs you want to scrape. You can enter the usernames one by one, or use the <strong>Bulk edit</strong> section to add a prepared list.",
+        "sectionCaption": "\ud83d\ude0e TikTok profiles data",
+        "sectionDescription": "Alternatively, add one or multiple TikTok usernames whose videos and profile data you want to scrape. Don't forget to fill out the <strong> \ud83d\udcaf Number of videos </strong> you want to scrape in the section above."
+      },
+      "profileScrapeSections": {
+        "title": "Profile sections to scrape",
+        "description": "If a profile has reposted videos, you can scrape them by selecting 'Reposts'. If a profile currently has an active story, you can scrape it by selecting 'Stories'",
+        "type": "array",
+        "editor": "select",
+        "minItems": 1,
+        "uniqueItems": true,
+        "default": [
+          "videos"
+        ],
+        "items": {
+          "type": "string",
+          "enum": [
+            "videos",
+            "reposts",
+            "stories"
+          ],
+          "enumTitles": [
+            "Videos",
+            "Reposts",
+            "Stories"
+          ]
+        }
+      },
+      "profileSorting": {
+        "title": "Profile video sorting",
+        "description": "Select Latest to scrape the most recent videos first, Oldest - the oldest videos first, Popular - the most popular videos first. Date filters only work with Latest and Oldest. Only supported for Videos section. Note: Popular sorting is limited by TikTok to approximately 400\u2013500 videos per profile and may return significantly fewer results than Latest or Oldest.",
+        "type": "string",
+        "editor": "select",
+        "default": "latest",
+        "enum": [
+          "latest",
+          "popular",
+          "oldest"
+        ],
+        "enumTitles": [
+          "Latest",
+          "Popular",
+          "Oldest"
+        ]
+      },
+      "excludePinnedPosts": {
+        "title": "Exclude pinned posts",
+        "type": "boolean",
+        "default": false,
+        "description": "Tick to exclude pinned posts from profiles. Pinned posts are usually the first videos on a profile's page.",
+        "editor": "checkbox"
+      },
+      "oldestPostDateUnified": {
+        "title": "\ud83d\udcc5 Date filter - scrape profile videos published after [date] ($)",
+        "type": "string",
+        "editor": "datepicker",
+        "dateType": "absoluteOrRelative",
+        "pattern": "^(\\d{4})-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])(T[0-2]\\d:[0-5]\\d(:[0-5]\\d)?(\\.\\d+)?Z?)?$|^(\\d+)\\s*(minute|hour|day|week|month|year)s?$",
+        "description": "Optional charged filter. Only videos uploaded after or on this date will be scraped. Alternatively, specify how old the scraped videos should be in days. Putting <code>1</code> will get you only today's posts, <code>2</code> - yesterday's and today's, and so on."
+      },
+      "newestPostDate": {
+        "title": "\ud83d\udcc5 Date filter - scrape profile videos published before [date] ($)",
+        "type": "string",
+        "editor": "datepicker",
+        "description": "Optional charged filter. Only videos uploaded before or on this date will be scraped."
+      },
+      "mostDiggs": {
+        "title": "\u2b50 Popularity filter - scrape videos with number of hearts < [number] ($)",
+        "type": "integer",
+        "unit": "hearts",
+        "description": "Optional charged filter. Scrapes only videos with less hearts than the number you add. Doesn't work with date filters",
+        "minimum": 1
+      },
+      "leastDiggs": {
+        "title": "\u2b50 Popularity filter - scrape videos with number of hearts \u2265 [number] ($)",
+        "type": "integer",
+        "unit": "hearts",
+        "description": "Optional charged filter. Scrapes only videos with no less hearts than the number you add. Doesn't work with date filters",
+        "minimum": 1
+      },
+      "maxFollowersPerProfile": {
+        "title": "\ud83d\uddc2\ufe0f Maximum number of followers profiles ($)",
+        "type": "integer",
+        "unit": "followers",
+        "description": "Scrapes number of 'Followers' profiles requested from the inputted profiles. You can find the link to the dataset under the followDatasetUrl field in the output. If you want to scrape only Followers/Following profiles, go to our TikTok Followers Scraper.",
+        "minimum": 0,
+        "prefill": 0
+      },
+      "maxFollowingPerProfile": {
+        "title": "\ud83d\uddc2\ufe0f Maximum number of following profiles ($)",
+        "type": "integer",
+        "unit": "following profiles",
+        "description": "Scrapes number of 'Following' profiles requested from the inputted profiles. You can find the link to the dataset under the followDatasetUrl field in the output. If you want to scrape only Followers/Following profiles, go to our TikTok Followers Scraper.",
+        "minimum": 0,
+        "prefill": 0
+      },
+      "searchQueries": {
+        "sectionCaption": "\ud83d\udd0d Search",
+        "title": "Search queries",
+        "type": "array",
+        "editor": "stringList",
+        "description": "Your keyword will apply to both videos <strong>and</strong> profiles. Use the <strong>Search sorting</strong> field below to specify whether you want your search to apply to top content, videos or users. <br> As for your query's format, you can use any query that works on TikTok.",
+        "sectionDescription": "Alternatively, add a keyword and the scraper will extract all tiktoks and profiles that contain it. Don't forget to fill out the <strong> \ud83d\udcaf Number of videos </strong> you want to scrape in the section above."
+      },
+      "searchSection": {
+        "title": "Top/Video/Profile section",
+        "type": "string",
+        "enum": [
+          "",
+          "/video",
+          "/user"
+        ],
+        "enumTitles": [
+          "Top",
+          "Video",
+          "Profile"
+        ],
+        "default": "",
+        "description": "By default, this scraper will sort the search results by whatever shows up in the <strong>Top</strong> section of TikTok search. <br> But you can narrow it down: if you want to apply your search query to just videos, use <strong>Video</strong>, just profiles - <strong>Profile</strong>."
+      },
+      "maxProfilesPerQuery": {
+        "title": "Number of profiles per query",
+        "type": "integer",
+        "unit": "profiles",
+        "description": "Only applies to profile searches. In this case ignore the <strong> \ud83d\udcaf Number of videos </strong> section and choose the number of profiles you want to scrape here.",
+        "minimum": 1,
+        "default": 10
+      },
+      "videoSearchSorting": {
+        "title": "\ud83c\udfaf Video search sorting ($)",
+        "type": "string",
+        "enum": [
+          "MOST_RELEVANT",
+          "MOST_LIKED",
+          "LATEST"
+        ],
+        "enumTitles": [
+          "Most relevant",
+          "Most liked",
+          "Latest"
+        ],
+        "default": "MOST_RELEVANT",
+        "description": "Optional charged filter. Select how you want the search results to be sorted when searching for videos. Only valid with `/video` search section."
+      },
+      "videoSearchDateFilter": {
+        "title": "\ud83d\udcc5 Video search date filter ($)",
+        "type": "string",
+        "enum": [
+          "ALL_TIME",
+          "PAST_24_HOURS",
+          "PAST_WEEK",
+          "PAST_MONTH",
+          "LAST_3_MONTHS",
+          "LAST_6_MONTHS"
+        ],
+        "enumTitles": [
+          "All time",
+          "Past 24 hours",
+          "Past week",
+          "Past month",
+          "Last 3 months",
+          "Last 6 months"
+        ],
+        "default": "ALL_TIME",
+        "description": "Optional charged filter. Select a date range in which to search for videos. Only valid with `/video` search section."
+      },
+      "scrapeRelatedSearchWords": {
+        "title": "Scrape related search words",
+        "type": "boolean",
+        "default": false,
+        "description": "Tick to include the keywords TikTok shows in the 'Others also searched for' section on the search results page. The words will be added to every video result.",
+        "editor": "checkbox"
+      },
+      "postURLs": {
+        "sectionCaption": "\ud83d\udd17 Video URLs",
+        "title": "Direct URLs for scraping specific tiktoks",
+        "type": "array",
+        "editor": "stringList",
+        "description": "Add the URLs of tiktok videos you want to scrape. You can paste video URLs one by one, or use the <strong>Bulk edit</strong> section to add a prepared list."
+      },
+      "scrapeRelatedVideos": {
+        "title": "Scrape related videos",
+        "type": "boolean",
+        "default": false,
+        "description": "Tick to scrape related videos for the post URLs you provide.\n- The maximum number of scraped related videos is set by the `resultsPerPage` count.\n- Note that this only works for direct video URLs from the `postURLs` field.",
+        "editor": "checkbox"
+      },
+      "scrapeAdditionalAuthorMeta": {
+        "title": "Scrape additional author profile metadata",
+        "type": "boolean",
+        "default": false,
+        "description": "Tick to fetch full author profile data (createTime, roomId) for each scraped video. Note: when scraping by profile URL, this data is already included by default \u2014 this option only makes a difference for other search types (e.g. hashtags, keywords).",
+        "editor": "checkbox"
+      },
+      "shouldDownloadVideos": {
+        "sectionCaption": "\ud83d\udcf9 Download TikTok videos",
+        "sectionDescription": "You can download scraped TikTok videos to your storage. Links to the downloaded videos will be stored in the dataset (field <code>mediaUrls</code>). Unlike TikTok CDN URLs, they won't expire after scraping has finished. <br> You can also find all downloaded files in the <strong>\ud83d\udce6 Storage sidebar \u2192 Key-value stores tab</strong>.",
+        "title": "\u2b07\ufe0f Add-on: video download ($)",
+        "type": "boolean",
+        "default": false,
+        "description": "This is a charged add-on. Tick to download TikTok videos.",
+        "editor": "checkbox"
+      },
+      "shouldDownloadCovers": {
+        "title": "Include thumbnails",
+        "type": "boolean",
+        "default": false,
+        "description": "Tick to download TikTok video cover images (thumbnails).",
+        "editor": "checkbox"
+      },
+      "shouldDownloadSlideshowImages": {
+        "title": "Download slideshow images",
+        "type": "boolean",
+        "default": false,
+        "description": "Tick to download TikTok slideshow images.",
+        "editor": "checkbox"
+      },
+      "shouldDownloadAvatars": {
+        "title": "Include profile avatars",
+        "type": "boolean",
+        "default": false,
+        "description": "Tick to download authors' profile pictures.",
+        "editor": "checkbox"
+      },
+      "shouldDownloadMusicCovers": {
+        "title": "Include sound covers",
+        "type": "boolean",
+        "default": false,
+        "description": "Tick to download cover images of sounds used in posts.",
+        "editor": "checkbox"
+      },
+      "videoKvStoreIdOrName": {
+        "title": "\u270d\ufe0f Name your storage for videos. Unnamed key-value stores will be deleted after 7 days (or longer on paid plans)",
+        "type": "string",
+        "resourceType": "keyValueStore",
+        "resourcePermissions": [
+          "READ",
+          "WRITE"
+        ],
+        "description": "Name (or ID) of the Key Value Store where the videos and other media like thumbnails will be stored. Omit to store in the default one. Using this option will provide a named Key-Value store can help bypass data retention and store the content forever until the store is manually deleted.<br><br>The Key-Value store's name can consist of a versatile combination of uppercase letters, lowercase letters, digits, or hyphens, all without any spaces.",
+        "editor": "textfield",
+        "pattern": "^[a-zA-Z0-9-]+$"
+      },
+      "downloadSubtitlesOptions": {
+        "title": "Subtitles & Transcription",
+        "type": "string",
+        "default": "NEVER_DOWNLOAD_SUBTITLES",
+        "description": "Choose how to handle subtitles and audio transcription for input videos. Subtitles are provided by TikTok for some videos, and transcription means that this Actor will use speech-to-text AI to generate video transcript. Transcripts are charged as an extra event according to your plan.",
+        "sectionCaption": "\ud83d\udcdd Download TikTok subtitles or transcription ($)",
+        "sectionDescription": "Choose how to handle subtitles and audio transcription for the input videos.",
+        "editor": "select",
+        "enum": [
+          "NEVER_DOWNLOAD_SUBTITLES",
+          "DOWNLOAD_SUBTITLES",
+          "DOWNLOAD_AND_TRANSCRIBE_VIDEOS_WITHOUT_SUBTITLES",
+          "TRANSCRIBE_ALL_VIDEOS"
+        ],
+        "enumTitles": [
+          "Don't download subtitles",
+          "Download subtitles (only when present on the video)",
+          "Download subtitles + transcribe videos without subtitles (using speech-to-text models) ($)",
+          "Transcribe all videos (using speech-to-text models) ($)"
+        ]
+      },
+      "aiVideoDescription": {
+        "title": "AI video description",
+        "type": "boolean",
+        "default": false,
+        "description": "Use AI to generate a time-segmented description of each video (what is seen and heard, per scene). Provided inline under `videoMeta.aiVideoDescription`. Charged per video-second, only when the description is produced successfully.",
+        "sectionCaption": "\ud83e\udd16 AI video analysis ($)",
+        "sectionDescription": "Enrich videos with an AI-generated description and/or summary. Charged per video-second, per feature, only on success.",
+        "editor": "checkbox"
+      },
+      "aiVideoSummary": {
+        "title": "AI video summary",
+        "type": "boolean",
+        "default": false,
+        "description": "Use AI to generate a high-level summary of each video as a piece of content. Provided inline under `videoMeta.aiVideoSummary`. Charged per video-second, only when the summary is produced successfully.",
+        "editor": "checkbox"
+      },
+      "commentsPerPost": {
+        "sectionCaption": "\ud83d\udcac TikTok comments ($)",
+        "sectionDescription": "Scrape comments from the videos requested. The link to the dataset will be under a field commentsDatasetURL in the output.",
+        "title": "Maximum comments per post",
+        "type": "integer",
+        "unit": "comments",
+        "description": "The number of comments extracted from every result. Due to TikTok API limitations, the actual number of scraped comments may differ, especially for posts with thousands of comments. The link to the dataset will be under a field commentsDatasetURL in the output.",
+        "minimum": 0,
+        "prefill": 0
+      },
+      "topLevelCommentsPerPost": {
+        "title": "Maximum top-level comments per post",
+        "type": "integer",
+        "unit": "comments",
+        "description": "The maximum number of top-level (non-reply) comments you want from a single post.",
+        "minimum": 0,
+        "prefill": 0
+      },
+      "maxRepliesPerComment": {
+        "title": "Maximum replies per comment",
+        "description": "The maximum number of replies you want from a single comment. \n\nNote: Successful extraction of all desired replies is currently not guaranteed.",
+        "type": "integer",
+        "prefill": 0,
+        "minimum": 0,
+        "unit": "replies"
+      },
+      "proxyCountryCode": {
+        "sectionCaption": "\ud83c\udf10 Scrape as in a country filter ($)",
+        "sectionDescription": "This is an additional charged filter. By selecting a proxy country, the Actor will use residential proxy group to get country-specific data. Note that using proxies might slow down your runs.",
+        "title": "Proxy country",
+        "type": "string",
+        "description": "Country to use with proxy. Use it in case you want to scrape posts only available for some country.",
+        "editor": "select",
+        "default": "None",
+        "prefill": "None",
+        "enum": [
+          "None",
+          "AF",
+          "AL",
+          "DZ",
+          "AS",
+          "AD",
+          "AO",
+          "AI",
+          "AG",
+          "AR",
+          "AM",
+          "AU",
+          "AT",
+          "AZ",
+          "BS",
+          "BH",
+          "BB",
+          "BY",
+          "BE",
+          "BZ",
+          "BJ",
+          "BM",
+          "BT",
+          "BO",
+          "BA",
+          "BW",
+          "BR",
+          "VG",
+          "BN",
+          "BG",
+          "BF",
+          "BI",
+          "KH",
+          "CM",
+          "CA",
+          "CV",
+          "KY",
+          "TD",
+          "CL",
+          "CO",
+          "CK",
+          "CR",
+          "HR",
+          "CY",
+          "CZ",
+          "CD",
+          "DK",
+          "DJ",
+          "DO",
+          "EC",
+          "EG",
+          "SV",
+          "EE",
+          "ET",
+          "FK",
+          "FJ",
+          "FI",
+          "FR",
+          "PF",
+          "GA",
+          "GE",
+          "DE",
+          "GH",
+          "GI",
+          "GR",
+          "GL",
+          "GD",
+          "GP",
+          "GT",
+          "GN",
+          "GW",
+          "GY",
+          "HN",
+          "HU",
+          "IS",
+          "ID",
+          "IQ",
+          "IE",
+          "IM",
+          "IL",
+          "IT",
+          "CI",
+          "JM",
+          "JP",
+          "JE",
+          "KZ",
+          "KE",
+          "XK",
+          "KW",
+          "LA",
+          "LV",
+          "LB",
+          "LS",
+          "LR",
+          "LY",
+          "LT",
+          "LU",
+          "MO",
+          "MG",
+          "MW",
+          "MY",
+          "MV",
+          "ML",
+          "MT",
+          "MH",
+          "MQ",
+          "MR",
+          "MU",
+          "MX",
+          "MD",
+          "MC",
+          "MN",
+          "ME",
+          "MA",
+          "MZ",
+          "MM",
+          "NA",
+          "NR",
+          "NP",
+          "NL",
+          "NZ",
+          "NI",
+          "NG",
+          "MK",
+          "NO",
+          "OM",
+          "PS",
+          "PA",
+          "PG",
+          "PY",
+          "PE",
+          "PH",
+          "PL",
+          "PT",
+          "PR",
+          "QA",
+          "CG",
+          "RO",
+          "RU",
+          "RW",
+          "RE",
+          "KN",
+          "LC",
+          "MF",
+          "PM",
+          "VC",
+          "SM",
+          "SA",
+          "SN",
+          "RS",
+          "SL",
+          "SG",
+          "SX",
+          "SK",
+          "SB",
+          "SO",
+          "ZA",
+          "KR",
+          "ES",
+          "LK",
+          "SR",
+          "SZ",
+          "SE",
+          "CH",
+          "TW",
+          "TJ",
+          "TZ",
+          "TH",
+          "TG",
+          "TO",
+          "TT",
+          "TN",
+          "TR",
+          "TC",
+          "TV",
+          "VI",
+          "UG",
+          "UA",
+          "AE",
+          "GB",
+          "US",
+          "UY",
+          "VE",
+          "VN",
+          "WF",
+          "YE",
+          "ZM",
+          "ZW",
+          "AX"
+        ],
+        "enumTitles": [
+          "None",
+          "Afghanistan",
+          "Albania",
+          "Algeria",
+          "American Samoa",
+          "Andorra",
+          "Angola",
+          "Anguilla",
+          "Antigua and Barbuda",
+          "Argentina",
+          "Armenia",
+          "Australia",
+          "Austria",
+          "Azerbaijan",
+          "Bahamas",
+          "Bahrain",
+          "Barbados",
+          "Belarus",
+          "Belgium",
+          "Belize",
+          "Benin",
+          "Bermuda",
+          "Bhutan",
+          "Bolivia",
+          "Bosnia and Herzegovina",
+          "Botswana",
+          "Brazil",
+          "British Virgin Islands",
+          "Brunei",
+          "Bulgaria",
+          "Burkina Faso",
+          "Burundi",
+          "Cambodia",
+          "Cameroon",
+          "Canada",
+          "Cape Verde",
+          "Cayman Islands",
+          "Chad",
+          "Chile",
+          "Colombia",
+          "Cook Islands",
+          "Costa Rica",
+          "Croatia",
+          "Cyprus",
+          "Czech Republic",
+          "Democratic Republic of the Congo",
+          "Denmark",
+          "Djibouti",
+          "Dominican Republic",
+          "Ecuador",
+          "Egypt",
+          "El Salvador",
+          "Estonia",
+          "Ethiopia",
+          "Falkland Islands",
+          "Fiji",
+          "Finland",
+          "France",
+          "French Polynesia",
+          "Gabon",
+          "Georgia",
+          "Germany",
+          "Ghana",
+          "Gibraltar",
+          "Greece",
+          "Greenland",
+          "Grenada",
+          "Guadeloupe",
+          "Guatemala",
+          "Guinea",
+          "Guinea-Bissau",
+          "Guyana",
+          "Honduras",
+          "Hungary",
+          "Iceland",
+          "Indonesia",
+          "Iraq",
+          "Ireland",
+          "Isle of Man",
+          "Israel",
+          "Italy",
+          "Ivory Coast",
+          "Jamaica",
+          "Japan",
+          "Jersey",
+          "Kazakhstan",
+          "Kenya",
+          "Kosovo",
+          "Kuwait",
+          "Laos",
+          "Latvia",
+          "Lebanon",
+          "Lesotho",
+          "Liberia",
+          "Libya",
+          "Lithuania",
+          "Luxembourg",
+          "Macao",
+          "Madagascar",
+          "Malawi",
+          "Malaysia",
+          "Maldives",
+          "Mali",
+          "Malta",
+          "Marshall Islands",
+          "Martinique",
+          "Mauritania",
+          "Mauritius",
+          "Mexico",
+          "Moldova",
+          "Monaco",
+          "Mongolia",
+          "Montenegro",
+          "Morocco",
+          "Mozambique",
+          "Myanmar [Burma]",
+          "Namibia",
+          "Nauru",
+          "Nepal",
+          "Netherlands",
+          "New Zealand",
+          "Nicaragua",
+          "Nigeria",
+          "North Macedonia",
+          "Norway",
+          "Oman",
+          "Palestine",
+          "Panama",
+          "Papua New Guinea",
+          "Paraguay",
+          "Peru",
+          "Philippines",
+          "Poland",
+          "Portugal",
+          "Puerto Rico",
+          "Qatar",
+          "Republic of the Congo",
+          "Romania",
+          "Russia",
+          "Rwanda",
+          "R\u00e9union",
+          "Saint Kitts and Nevis",
+          "Saint Lucia",
+          "Saint Martin",
+          "Saint Pierre and Miquelon",
+          "Saint Vincent and the Grenadines",
+          "San Marino",
+          "Saudi Arabia",
+          "Senegal",
+          "Serbia",
+          "Sierra Leone",
+          "Singapore",
+          "Sint Maarten",
+          "Slovakia",
+          "Solomon Islands",
+          "Somalia",
+          "South Africa",
+          "South Korea",
+          "Spain",
+          "Sri Lanka",
+          "Suriname",
+          "Swaziland",
+          "Sweden",
+          "Switzerland",
+          "Taiwan",
+          "Tajikistan",
+          "Tanzania",
+          "Thailand",
+          "Togo",
+          "Tonga",
+          "Trinidad and Tobago",
+          "Tunisia",
+          "Turkey",
+          "Turks and Caicos Islands",
+          "Tuvalu",
+          "U.S. Virgin Islands",
+          "Uganda",
+          "Ukraine",
+          "United Arab Emirates",
+          "United Kingdom",
+          "United States",
+          "Uruguay",
+          "Venezuela",
+          "Vietnam",
+          "Wallis and Futuna",
+          "Yemen",
+          "Zambia",
+          "Zimbabwe",
+          "\u00c5land"
+        ]
+      }
+    },
+    "required": []
+  }
+}

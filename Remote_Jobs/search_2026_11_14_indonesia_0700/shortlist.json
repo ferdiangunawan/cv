@@ -1,0 +1,246 @@
+{
+  "checked_at": "2026-11-14",
+  "scope": {
+    "onsite_locations": [
+      "Jakarta",
+      "Tangerang",
+      "BSD",
+      "Batam"
+    ],
+    "remote_location": "Indonesia",
+    "onsite_salary_floor": null,
+    "remote_salary_floor": {
+      "currency": "USD",
+      "amount": 1200,
+      "period": "month",
+      "basis": "gross",
+      "applies_to": "full-time"
+    },
+    "sector_exclusions": [
+      "banking",
+      "lending",
+      "insurance",
+      "gambling"
+    ]
+  },
+  "method": "Public web research; no paid Apify run",
+  "application_actions": "None",
+  "jobs": [
+    {
+      "company": "Grab",
+      "role": "Senior Software Engineer, Flutter - Merchant Experience",
+      "job_id": "744000161430409",
+      "group": "apply_now",
+      "location": "Jakarta",
+      "work_model": "onsite",
+      "arrangement": "full-time",
+      "salary": null,
+      "url": "https://www.grab.careers/en/jobs/744000161430409/senior-software-engineer-flutter-merchant-experience/",
+      "application_url": "https://jobs.smartrecruiters.com/Grab/744000161430409-senior-software-engineer-flutter-merchant-experience?oga=true",
+      "evidence": "Official job page fetched with HTTP 200; explicit onsite Jakarta, 5+ years Flutter/mobile; application destination returned HTTP 403.",
+      "fit": [
+        "Merchant POS and commerce",
+        "Performance, mentoring and releases"
+      ],
+      "questions": [
+        "On-call schedule",
+        "Salary"
+      ],
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "Electrum",
+      "role": "Android Engineer (Flutter)",
+      "group": "apply_now",
+      "location": "South Jakarta",
+      "work_model": "not stated by employer",
+      "arrangement": "full-time",
+      "salary": null,
+      "url": "https://electrummerkmotor.applytojob.com/apply/ITh0vVeey2/Android-Engineer-Flutter",
+      "evidence": "Employer ATS lists role among openings; job and application form accessible. 5+ years production apps, 3+ years Flutter.",
+      "fit": [
+        "Flutter performance and Firebase",
+        "Kotlin, Next.js and AI tooling"
+      ],
+      "questions": [
+        "Onsite/hybrid/remote arrangement",
+        "Senior title and pay",
+        "Exact product scope"
+      ],
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "GTech Group",
+      "role": "Mobile Developer Flutter",
+      "job_id": "275246",
+      "group": "confirm_first",
+      "location": "Tangerang with inconsistent header address",
+      "work_model": "not stated",
+      "arrangement": "full-time",
+      "salary": null,
+      "url": "https://www.kalibrr.id/id-ID/c/pt-gtech-digital-asia/jobs/275246/mobile-developer-flutter",
+      "evidence": "Employer posting presents senior scope and Apply Now; deadline 2027-01-02; S1 in summary; GDC Tangerang office address.",
+      "fit": [
+        "BLoC/Riverpod and native bridges",
+        "Release pipelines and mentoring"
+      ],
+      "questions": [
+        "Diploma accepted instead of S1",
+        "Exact office and attendance",
+        "Client assignment sector",
+        "Salary"
+      ],
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "Meratus Group",
+      "role": "Mobile Developer (Flutter)",
+      "job_id": "X944V94Y",
+      "group": "confirm_first",
+      "location": "Jakarta per employer LinkedIn listing",
+      "work_model": "not stated in job detail",
+      "arrangement": "full-time per employer LinkedIn",
+      "salary": null,
+      "url": "https://www.careers-page.com/meratus/job/X944V94Y",
+      "application_url": "https://www.careers-page.com/meratus/job/X944V94Y/apply",
+      "additional_source": "https://id.linkedin.com/jobs/view/mobile-developer-flutter-at-meratus-group-4433818737",
+      "evidence": "Employer detail and application page accessible; 2-3 years Flutter minimum, ERP and backend knowledge.",
+      "fit": [
+        "Enterprise Flutter and APIs",
+        "Performance and backend knowledge"
+      ],
+      "questions": [
+        "Senior-level scope and title",
+        "Salary",
+        "Office attendance"
+      ],
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "Hellodigi",
+      "role": "Flutter Developer",
+      "group": "confirm_first",
+      "location": "Remote / Jakarta per indexed employer page",
+      "work_model": "remote advertised, not live-verified",
+      "arrangement": "full-time advertised",
+      "salary": {
+        "currency": "IDR",
+        "min": 22000000,
+        "max": 40000000,
+        "period": "month",
+        "basis": "gross/net unspecified",
+        "evidence_status": "search-indexed employer claim"
+      },
+      "url": "https://hellodigi.id/careers/flutter-developer",
+      "additional_source": "https://www.hellodigi.id/careers",
+      "evidence": "Indexed employer listing says Mid, open and posted 2026-02-24. Direct public reads timed out; no application route verified.",
+      "fit": [
+        "Flutter state management",
+        "Performance and complex mobile UI"
+      ],
+      "questions": [
+        "Current vacancy and application route",
+        "Senior-level budget and scope",
+        "Gross/net pay",
+        "Client assignment",
+        "Mandatory attendance"
+      ],
+      "remote_floor": "unconfirmed; no FX conversion performed",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "20byte",
+      "role": "Mobile App Developer",
+      "group": "apply_now",
+      "carried_over": true,
+      "location": "Indonesia",
+      "work_model": "100% remote",
+      "arrangement": "full-time; legal engagement terms unknown",
+      "salary": null,
+      "url": "https://20byte.com/careers/mobile-app-developer",
+      "evidence": "Explicit Indonesian citizen residing in Indonesia, English, Flutter or React Native; public email application route.",
+      "fit": [
+        "Offline state and native integrations",
+        "Sentry/Crashlytics and releases"
+      ],
+      "questions": [
+        "Senior scope",
+        "Flutter assignment",
+        "Salary and USD floor",
+        "Hours and contract",
+        "Client industry"
+      ],
+      "remote_floor": "unconfirmed",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "MAYFEYR",
+      "role": "Flutter Mobile Developer",
+      "group": "apply_now",
+      "carried_over": true,
+      "location": "Indonesia included",
+      "work_model": "remote, work from anywhere",
+      "arrangement": "full-time",
+      "salary": null,
+      "url": "https://mayfeyr.com/pages/careers",
+      "evidence": "Employer lists Indonesia under Product & Tech; 3+ years Flutter, equivalent experience accepted, email application route.",
+      "fit": [
+        "Luxury commerce aligns with Kick Avenue",
+        "Performance and store releases"
+      ],
+      "questions": [
+        "Salary and USD floor",
+        "Daily working language",
+        "GraphQL/Shopify",
+        "Senior ownership"
+      ],
+      "remote_floor": "unconfirmed",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "WeesWares / CaritaHub",
+      "role": "Flutter Developer, mid-senior",
+      "group": "watchlist",
+      "location": "Batam",
+      "work_model": "hybrid, mostly remote",
+      "arrangement": "not verified",
+      "salary": null,
+      "url": "https://www.linkedin.com/posts/fianurfitriana_weeswares-pte-ltd-caritahub-peduli-lansia-activity-7419564558454968320-zQ1a",
+      "application_url": "https://bit.ly/RecruitmentCaritaHub",
+      "evidence": "Several-month-old recruiting post. English required. Post says mid-senior but also accepts 1-3 years and strong fresh graduates. Final application link returned 401.",
+      "fit": [
+        "Flutter architecture and APIs",
+        "iOS/Android releases"
+      ],
+      "questions": [
+        "Still hiring",
+        "Senior scope and pay",
+        "Batam attendance",
+        "Weekly hours"
+      ],
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "Grab",
+      "role": "Lead Software Engineer, Mobile (Flutter) - Merchant Experience",
+      "job_id": "744000130664919",
+      "group": "confirm_first",
+      "location": "Jakarta",
+      "work_model": "onsite",
+      "arrangement": "full-time",
+      "salary": null,
+      "url": "https://www.grab.careers/en/jobs/744000130664919/lead-software-engineer-mobile-flutter-merchant-experience/",
+      "evidence": "Official detail and application landing page accessible; 7+ years mobile and platform/infrastructure/quality team experience.",
+      "fit": [
+        "Mobile leadership and performance",
+        "Merchant-app experience"
+      ],
+      "questions": [
+        "Exact tenure requirement",
+        "Platform-team experience",
+        "On-call and salary"
+      ],
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    }
+  ]
+}
