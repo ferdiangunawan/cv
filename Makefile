@@ -1,6 +1,6 @@
 TECTONIC := tectonic --only-cached --untrusted --outdir Result
 
-.PHONY: sync build build-mobile build-se build-mobile-backend
+.PHONY: sync build build-mobile build-se build-engineer
 
 sync:
 	@./scripts/sync_cvs.sh
@@ -15,9 +15,9 @@ build-se:
 	@cp Result/CV_Ferdian_Gunawan_software_engineer.pdf CV_Ferdian_Gunawan_software_engineer.pdf
 	@$(MAKE) sync
 
-build-mobile-backend:
-	@$(TECTONIC) Result/CV_Ferdian_Gunawan_Mobile_Backend.tex
-	@cp Result/CV_Ferdian_Gunawan_Mobile_Backend.pdf CV_Ferdian_Gunawan_Mobile_Backend.pdf
+build-engineer:
+	@$(TECTONIC) Result/CV_Ferdian_Gunawan_Engineer.tex
+	@cp Result/CV_Ferdian_Gunawan_Engineer.pdf CV_Ferdian_Gunawan_Engineer.pdf
 	@$(MAKE) sync
 
-build: build-mobile build-se build-mobile-backend
+build: build-mobile build-se build-engineer

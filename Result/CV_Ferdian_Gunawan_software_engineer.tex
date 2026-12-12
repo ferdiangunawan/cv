@@ -5,7 +5,6 @@
 \usepackage[a4paper,left=0.55in,right=0.55in,top=0.38in,bottom=0.38in]{geometry}
 \usepackage{enumitem}
 \usepackage{xcolor}
-\usepackage{tabularx}
 \usepackage{titlesec}
 \usepackage[hidelinks,pdfencoding=auto,psdextra]{hyperref}
 
@@ -23,7 +22,7 @@
     pdftitle={Ferdian Gunawan - Software Engineer Resume},
     pdfauthor={Ferdian Gunawan},
     pdfsubject={Software Engineer - Mobile, Web, Desktop, Backend, and Embedded Systems},
-    pdfkeywords={Software Engineer, Fullstack Engineer, Senior Software Engineer, Application Development, Mobile, Web, Desktop, Backend, Embedded Systems, IoT, Arduino, LoRa, RS-232, Serial Communication, MQTT, Electron, FFI, Foreign Function Interface, Next.js, React, Vue.js, Nuxt.js, TypeScript, Flutter, Dart, iOS, Swift, Android, Kotlin, MethodChannel, Hive, Local Storage, Push Notifications, Deep Links, Checkout, Marketplace, Affiliate, Laravel, PHP, Node.js, Go, Golang, RESTful APIs, WebSockets, PostgreSQL, MySQL, Redis, Supabase, Firebase, AWS Amplify, Cognito, S3, Cloud, Offline Sync, Database Transactions, Pessimistic Locking, Containers, Docker, Kubernetes, CI/CD, GitHub Actions, Codemagic, Sentry, Grafana, Crashlytics, MCP, RAG, n8n, Point of Sale, E-Commerce, Kick Avenue, Raya, RSM Medical, Smartven, Garapin, United Tractors}
+    pdfkeywords={Software Engineer, Fullstack Engineer, Senior Software Engineer, Application Development, Mobile, Web, Desktop, Backend, Embedded Systems, IoT, Arduino, LoRa, RS-232, Serial Communication, MQTT, Electron, FFI, Foreign Function Interface, Next.js, React, Vue.js, Nuxt.js, Three.js, TypeScript, Flutter, Dart, iOS, Swift, Android, Kotlin, MethodChannel, Hive, Local Storage, Push Notifications, Deep Links, Checkout, Marketplace, Affiliate, Laravel, PHP, Node.js, NestJS, Express, Go, Golang, RESTful APIs, WebSockets, PostgreSQL, MySQL, Redis, Supabase, Firebase, AWS Amplify, Cognito, S3, Cloud, Offline Sync, Database Transactions, Pessimistic Locking, Containers, Docker, Kubernetes, CI/CD, GitHub Actions, Codemagic, Sentry, Grafana, Crashlytics, Playwright, MCP, RAG, n8n, Point of Sale, E-Commerce, Kick Avenue, Raya, RSM Medical, Smartven, Garapin, United Tractors}
 }
 
 % Section Title Formatting
@@ -32,18 +31,19 @@
   {}{0em}
   {}[\vspace{-0.35em}\rule{\textwidth}{0.85pt}\vspace{-0.35em}]
 
-\titlespacing*{\section}{0pt}{6.0pt}{2.5pt}
+\titlespacing*{\section}{0pt}{4pt}{1.8pt}
 
 % Bullet List Formatting
 \setlist[itemize]{
   leftmargin=1.15em,
   labelsep=0.45em,
-  itemsep=1.5pt,
+  itemsep=0.8pt,
   parsep=0pt,
   topsep=0.4pt,
   partopsep=0pt
 }
 \renewcommand{\labelitemi}{\small\textbullet}
+\renewcommand{\baselinestretch}{0.96}
 
 \begin{document}
 \pagestyle{empty}
@@ -69,7 +69,7 @@
 %----------------------------------------------------------------------------------------
 \section{Professional Summary}
 \normalsize
-\textbf{Software Engineer with 5+ years of experience} combining \textbf{Flutter mobile and desktop development} with backend and fullstack delivery using \textbf{Go (Golang), Laravel, Node.js, and Next.js}. Industry experience spans e-commerce, HR technology, retail, healthcare, smart vending, and industrial IoT. Led application architecture and production releases, developed backend workflows, and improved application performance and reliability.
+\textbf{Software Engineer with 5+ years of experience} combining \textbf{Flutter mobile and desktop development} with backend and fullstack delivery using \textbf{Laravel, Next.js, Nuxt.js (Vue), Three.js, Go (Golang), and Node.js (NestJS/Express)}. Industry experience spans e-commerce, HR technology, retail, healthcare, smart vending, and industrial IoT. Led application architecture and production releases, developed backend workflows, and improved application performance and reliability.
 
 %----------------------------------------------------------------------------------------
 %   CORE TECHNICAL COMPETENCIES
@@ -78,7 +78,7 @@
 \normalsize
 \begin{itemize}[leftmargin=0em,label={}]
     \item \textbf{Backend \& APIs:} Laravel (PHP), Node.js (NestJS, Express, Fastify), Go, REST APIs, WebSockets.
-    \item \textbf{Web Applications:} Next.js, React, Vue.js, Nuxt.js, TypeScript, Tailwind CSS, PWAs.
+    \item \textbf{Web Applications:} Next.js, Nuxt.js, Vue.js, React, Three.js, TypeScript, Tailwind CSS, PWAs.
     \item \textbf{Mobile \& Desktop Applications:} Flutter, Electron, Dart, FFI, BLoC, Riverpod, Swift (iOS), Kotlin, MethodChannel, push notifications, deep links.
     \item \textbf{Databases \& Local Storage:} PostgreSQL, MySQL, Redis, Firestore, Supabase, Hive, SQL query tuning.
     \item \textbf{Embedded \& IoT Systems:} Arduino, LoRa, RS-232 serial, MQTT, HTTP, sensor telemetry.
@@ -96,7 +96,7 @@
 \normalsize
 
 \noindent\textbf{Kick Avenue} \hfill \textbf{Jakarta, Indonesia}\\
-\textit{Senior Software Engineer} \hfill \textit{Mar 2026 --- Present}
+\textit{Senior Software Engineer} \hfill \textit{Mar 2026 --- Dec 2026}
 \begin{itemize}
     \item Owned \textbf{Laravel selling, disbursement, and offer workflows}; corrected \textbf{database transaction handling} and applied \textbf{pessimistic locking} to prevent duplicate offers under concurrent requests.
     \item Led \textbf{Flutter architecture, feature development, and the app revamp across the entire application}; raised \textbf{code review standards}, mentored engineers, and owned \textbf{App Store and Google Play releases}.
@@ -112,6 +112,15 @@
     \item Resolved \textbf{iOS-only OOM crashes, image rendering issues, and scroll lag}; led the \textbf{Swift Package Manager migration} and adopted Android R8 shrinking and asset audits, reducing app size from approximately \textbf{119 MB to 68 MB}.
     \item Implemented \textbf{push notifications with images} and a \textbf{custom debugging tool for developers and QA}; defined the \textbf{deep-link strategy} and built \textbf{contextual install banners} for web-to-app conversion, checkout, and affiliate features.
     \item Automated mobile release workflows with \textbf{Fastlane} and delivered over-the-air updates using \textbf{Shorebird}.
+\end{itemize}
+
+\vspace{0.15em}
+\noindent\textbf{Smartven} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Fullstack Engineer (Part-time)} \hfill \textit{Jan 2026 --- Present}
+\begin{itemize}
+    \item Revamping the \textbf{legacy Nuxt 3 CMS} into a \textbf{Vue 3 + Vite CMS (v2)} with \textbf{TypeScript and Tailwind CSS}, mirroring legacy routes, permissions, and API contracts.
+    \item Building the \textbf{Three.js vending-machine 3D simulator} (design upload, 4-side sticker mapping, live UI preview, snapshot export) across 11 machine models.
+    \item Contributing to \textbf{Node.js (NestJS/Express) TypeScript APIs} for CMS workflows; authoring \textbf{Playwright end-to-end tests} for auth, pages, and campaigns.
 \end{itemize}
 
 \vspace{0.15em}
@@ -152,7 +161,7 @@
 
 \vspace{0.25em}
 \noindent\textbf{Smartven} \hfill \textbf{Jakarta, Indonesia}\\
-\textit{Desktop \& Fullstack Engineer} \hfill \textit{Jan 2022 --- Apr 2022}
+\textit{Fullstack \& IoT Engineer} \hfill \textit{Jan 2022 --- Apr 2022}
 \begin{itemize}
     \item Contributed to \textbf{Node.js/NestJS and Laravel backend services} supporting vending-machine inventory, dispense status, and telemetry through \textbf{REST and WebSocket APIs}.
     \item Developed \textbf{desktop applications, Android kiosks, and web portals} for smart vending machines using Electron, Flutter, Vue.js, and Nuxt.js.

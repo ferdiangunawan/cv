@@ -2,7 +2,7 @@
 
 - [Software Engineer](CV_Ferdian_Gunawan_software_engineer.pdf)
 - [Mobile](CV_Ferdian_Gunawan_mobile.pdf)
-- [Mobile and Backend](CV_Ferdian_Gunawan_Mobile_Backend.pdf)
+- [Engineer](CV_Ferdian_Gunawan_Engineer.pdf)
 
 LaTeX sources and generated PDFs are in `Result/`. Keep the root PDF copies and iCloud Drive copies (`/Users/ferdiangunawan/Library/Mobile Documents/com~apple~CloudDocs/CVs`) synchronized with the generated files.
 

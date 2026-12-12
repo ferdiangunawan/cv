@@ -1,0 +1,93 @@
+{
+  "check_date": "2026-12-10",
+  "scope": "Europe + UK, Flutter, visa sponsorship; relocation on-site/hybrid or remote-with-sponsorship; local market pay",
+  "jobs": [
+    {
+      "company": "MediaMarktSaturn",
+      "role": "Experienced / Senior Flutter Developer (m/f/d) ConsumerApp",
+      "group": "apply_now",
+      "location": "Barcelona, Spain",
+      "sponsorship": "explicit - advert offers visa process assistance",
+      "pay": "undisclosed",
+      "apply_url": "https://www.buscojobs.com.es/experienced-flutter-developer-m-f-d-consumerapp-en-barcelona-ID-272733289",
+      "source": "https://en.wizbii.com/company/mediamarkt/job/senior-flutter-engineer-m-f-d",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "AJ Bell",
+      "role": "Senior Flutter Engineer",
+      "group": "confirm_first",
+      "location": "London, UK (hybrid)",
+      "sponsorship": "licence-inferred - A-rated Skilled Worker sponsor, advert silent; confirm for this role",
+      "pay": "undisclosed; going-rate estimate GBP 54,700/year",
+      "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000163268269-senior-flutter-engineer",
+      "source": "https://sponsorjobs.co/jobs/senior-flutter-engineer-aj-bell-london-united-kingdom-1002321",
+      "sector_flag": "investing/financial services - check banking/finance exclusion",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "Capital on Tap (New Wave Capital Ltd)",
+      "role": "Flutter Engineer",
+      "group": "confirm_first",
+      "location": "London, UK (hybrid, 2 days/week)",
+      "sponsorship": "licence-inferred - licensed sponsor, advert silent; confirm for this role",
+      "pay": "undisclosed; going-rate estimate GBP 54,700/year",
+      "apply_url": "https://job-boards.greenhouse.io/capitalontap/jobs/8611607002",
+      "source": "https://sponsorjobs.co/jobs/flutter-engineer-new-wave-capital-ltd-t-a-capital-on-tap-london-993258",
+      "sector_flag": "banking/lending - conflicts with saved exclusion",
+      "cv": "CV_Ferdian_Gunawan_Mobile_Backend.pdf"
+    },
+    {
+      "company": "Wolt",
+      "role": "Senior Flutter Engineer, In-Store and Merchant Operations",
+      "group": "confirm_first",
+      "location": "Helsinki / Stockholm / Tallinn / Berlin",
+      "sponsorship": "unconfirmed for this listing; sister listing offers relocation to Finland/Germany, another limits relocation to EU",
+      "pay": "undisclosed",
+      "apply_url": "https://jobs.smartrecruiters.com/Wolt/744000020788681-senior-flutter-engineer-in-store-and-merchant-operations",
+      "source": "https://jobs.smartrecruiters.com/Wolt/743999911370476-senior-flutter-engineer-merchant-group",
+      "cv": "CV_Ferdian_Gunawan_Mobile_Backend.pdf"
+    },
+    {
+      "company": "Funda",
+      "role": "Flutter Engineer",
+      "group": "confirm_first",
+      "location": "Amsterdam, Netherlands (hybrid)",
+      "sponsorship": "IND recognised sponsor per aggregator; advert silent; availability uncertain/closed per aggregators",
+      "pay": "EUR 5,322.48-6,357.56/month (about EUR 63,900-76,300/year); NL HSM age-30+ threshold EUR 5,942/month clears only at top of band",
+      "apply_url": "https://jobs.funda.nl/o/flutter-engineer",
+      "source": "https://konijnjobs.com/job/2338732-flutter-engineer-at-funda-real-estate-b-v",
+      "cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "Labrys",
+      "role": "Senior Flutter Engineer - Defence Applications",
+      "group": "watchlist",
+      "location": "United Kingdom",
+      "sponsorship": "may be considered, but UK security clearance required",
+      "pay": "undisclosed",
+      "apply_url": "https://sponsorjobs.co/jobs/senior-flutter-engineer-defence-applications-labrys-united-kingdom-1010922",
+      "source": "https://sponsorjobs.co/jobs/senior-flutter-engineer-defence-applications-labrys-united-kingdom-1010922"
+    },
+    {
+      "company": "ABOUT YOU / SCAYLE",
+      "role": "Senior Flutter Engineer - App & Web",
+      "group": "watchlist",
+      "location": "Hamburg or Berlin, Germany",
+      "sponsorship": "explicit relocation and VISA help, but posting expired on SmartRecruiters",
+      "pay": "undisclosed",
+      "apply_url": "https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000068344825-senior-flutter-engineer-m-f-d-app-web-onsite-in-hamburg-or-berlin",
+      "source": "https://jobs.smartrecruiters.com/ABOUTYOUGmbH/744000068344825-senior-flutter-engineer-m-f-d-app-web-onsite-in-hamburg-or-berlin"
+    },
+    {
+      "company": "Stream",
+      "role": "Lead Flutter SDK Developer",
+      "group": "watchlist",
+      "location": "Amsterdam, Netherlands",
+      "sponsorship": "visa sponsorship and relocation possible per Relocate.me; no current Flutter opening found on Ashby board 2026-12-10",
+      "pay": "undisclosed",
+      "apply_url": "https://relocate.me/netherlands/amsterdam/stream/lead-flutter-sdk-developer-9947",
+      "source": "https://jobs.ashbyhq.com/stream"
+    }
+  ]
+}

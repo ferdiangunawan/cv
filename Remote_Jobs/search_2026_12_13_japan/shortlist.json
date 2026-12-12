@@ -1,0 +1,42 @@
+{
+  "date_checked": "2026-12-13",
+  "candidate_base": "Indonesia, English-only assumed, USD 1200/mo floor",
+  "jobs": [
+    {
+      "company": "GrowthPit (Japan marketplace client)",
+      "role": "Flutter Engineer, Full Remote within Japan, English only",
+      "urls": ["https://careers.sh/en/company/growthpit/jobs/548816", "https://jp.linkedin.com/jobs/view/flutter-engineer-full-remote-japan-english-only-at-growthpit-4494992334"],
+      "availability": "open_page_with_apply_button",
+      "indonesia_eligibility": "relocation_required_with_visa_sponsorship",
+      "evidence": "Overseas welcome + visa sponsorship available; full remote within Japan; Japan-based strongly preferred",
+      "language": "Business English required; Japanese N2 preferred",
+      "pay": "undisclosed",
+      "fit_cv": "CV_Ferdian_Gunawan_mobile.pdf"
+    },
+    {
+      "company": "Fluxweave",
+      "role": "Senior React / Flutter Engineer, 100% remote",
+      "urls": ["https://himalayas.app/companies/fluxweave/jobs/senior-react-flutter-engineer-100-remote"],
+      "availability": "unverified_403_on_fetch_apply_before_2026-12-15",
+      "indonesia_eligibility": "unconfirmed",
+      "pay": "undisclosed"
+    },
+    {
+      "company": "Mantra (Langaku)",
+      "role": "Flutter Engineer, Tokyo hybrid",
+      "urls": ["https://www.tokyo-job.com/tokyo-job-mantra-flutter-engineer-langaku"],
+      "availability": "open",
+      "indonesia_eligibility": "relocation_with_visa",
+      "language": "Business Japanese + Business English required",
+      "pay": "JPY 6M-9M/yr"
+    },
+    {
+      "company": "Japan Trading Card Center",
+      "role": "Senior Mobile Engineer (Flutter)",
+      "urls": ["https://japan-dev.com/jobs/japan-trading-card-center/japan-trading-card-center-senior-mobile-engineer-flutter-p0bnlp"],
+      "availability": "open_but_excluded",
+      "indonesia_eligibility": "Japan Only, no visa, Japanese fluent required",
+      "pay": "JPY 13M-21M/yr"
+    }
+  ]
+}

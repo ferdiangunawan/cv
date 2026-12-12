@@ -16,9 +16,9 @@ Defaults confirmed during the 14 November 2026 remote-job search. The current re
 
 Use the files in this repository, resolving paths from the repository root:
 
-- `Result/CV_Ferdian_Gunawan_mobile.tex` and `CV_Ferdian_Gunawan_mobile.pdf`: senior Flutter applications. This CV also covers backend, Next.js, and AI workflows.
-- `Result/CV_Ferdian_Gunawan_Mobile_Backend.tex` and `CV_Ferdian_Gunawan_Mobile_Backend.pdf`: Flutter roles with substantial backend/API ownership.
-- `Result/CV_Ferdian_Gunawan_software_engineer.tex` and `CV_Ferdian_Gunawan_software_engineer.pdf`: broader software/fullstack roles.
+- `Result/CV_Ferdian_Gunawan_mobile.tex` and `CV_Ferdian_Gunawan_mobile.pdf`: senior Flutter applications. This CV also covers backend, Next.js, Nuxt.js, Three.js, and AI workflows.
+- `Result/CV_Ferdian_Gunawan_software_engineer.tex` and `CV_Ferdian_Gunawan_software_engineer.pdf`: broader software/fullstack roles (Flutter, Laravel, Next.js, Nuxt.js, Three.js).
+- `Result/CV_Ferdian_Gunawan_Engineer.tex` and `CV_Ferdian_Gunawan_Engineer.pdf`: software plus IoT, embedded, and research roles (ESP8266, LoRa, RS-232, MQTT).
 
 Filenames and claims can change. Locate the latest versions instead of relying on obsolete Fullstack filenames. Check that a selected root PDF matches its generated copy under `Result/` before sharing.
 
