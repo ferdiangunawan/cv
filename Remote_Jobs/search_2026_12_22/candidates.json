@@ -1,0 +1,2713 @@
+{
+  "fetched_at": "2026-12-22T02:37:41.948484+00:00",
+  "source_stats": {
+    "himalayas": {
+      "raw": 146,
+      "matched": 87,
+      "errors": []
+    },
+    "remotive": {
+      "raw": 13,
+      "matched": 4,
+      "errors": []
+    },
+    "remoteok": {
+      "raw": 99,
+      "matched": 5,
+      "errors": []
+    },
+    "jobicy": {
+      "raw": 110,
+      "matched": 26,
+      "errors": []
+    },
+    "workingnomads": {
+      "raw": 39,
+      "matched": 3,
+      "errors": []
+    },
+    "arbeitnow": {
+      "raw": 1200,
+      "matched": 4,
+      "errors": []
+    },
+    "wwr_fullstack": {
+      "raw": 0,
+      "matched": 0,
+      "errors": [
+        "HTTP Error 301: Moved Permanently"
+      ]
+    },
+    "wwr_all": {
+      "raw": 100,
+      "matched": 3,
+      "errors": []
+    },
+    "larajobs": {
+      "raw": 0,
+      "matched": 0,
+      "errors": [
+        "HTTP Error 404: Not Found"
+      ]
+    },
+    "hn_whoishiring": {
+      "raw": 47,
+      "matched": 47,
+      "errors": []
+    }
+  },
+  "total_matched": 179,
+  "total_deduped": 97,
+  "candidates": [
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "XKTalent Inc. - Rimutee",
+      "title": "DESARROLLADOR FLUTTER",
+      "url": "https://himalayas.app/companies/rekluti/jobs/desarrollador-flutter",
+      "apply_url": "https://himalayas.app/companies/rekluti/jobs/desarrollador-flutter?utm_source=api",
+      "location_restrictions": [
+        "Argentina",
+        "Bolivia",
+        "Colombia",
+        "Costa Rica",
+        "Dominican Republic",
+        "Ecuador",
+        "Guatemala",
+        "Mexico",
+        "Nicaragua",
+        "Panama",
+        "Peru"
+      ],
+      "timezone_restrictions": [
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-22",
+      "expiry_date": "2027-01-21",
+      "snippet": "En Rekluti, consultora especializada en talento tecnológico en LATAM, buscamos Desarrollador Mobile - Flutter para impulsar los proyectos de software a gran escala de nuestros principales clientes internacionales. Asumirás la responsabilidad de diseñar, mantener y hacer evolucionar aplicaciones móviles de alta complejidad en un entorno 100% remoto, colaborando directamente con equipos multidisciplinarios de alto rendimiento orientados a la calidad y la escalabilidad. Tus principales desafíos: Diseñar y desarrollar aplicaciones móviles robustas y escalables utilizando el ecosistema Flutter y Dart. Analizar requerimientos técnicos y funcionales complejos para convertirlos en soluciones de soft"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "intent",
+      "title": "Senior Flutter Developer (freelance)",
+      "url": "https://himalayas.app/companies/intent/jobs/senior-flutter-developer-freelance",
+      "apply_url": "https://himalayas.app/companies/intent/jobs/senior-flutter-developer-freelance?utm_source=api",
+      "location_restrictions": [
+        "Poland"
+      ],
+      "timezone_restrictions": [
+        1
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": "PLN 90-180",
+      "date_posted": "2026-11-29",
+      "expiry_date": "2027-01-28",
+      "snippet": "In short If you're a Senior Flutter Developer who knows what flutter_blue_plus does in production, and you've shipped apps that talk to physical devices over BLE, we want to talk. You'd join us on a freelance, time & material basis : you're paid for the hours you actually work on real client projects. The first three months are about figuring out if we're a good match. When things work out, and that depends on the work itself, the project pipeline, and business timing, there's a real path to our core team with a permanent contract and full benefits. Why intent ? We've been designing and co-creating connected devices since 2008. Wearables, smart audio, health-tech hardware for clients like Ou"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Questronix Corporation",
+      "title": "Flutter Developer",
+      "url": "https://himalayas.app/companies/questronix-corporation/jobs/flutter-developer-8383914792",
+      "apply_url": "https://himalayas.app/companies/questronix-corporation/jobs/flutter-developer-8383914792?utm_source=api",
+      "location_restrictions": [
+        "Philippines"
+      ],
+      "timezone_restrictions": [
+        8
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2027-01-16",
+      "snippet": "Design and develop high-volume, low-latency applications for mission-critical systems and delivering high-availability and performance Create well designed, testable, efficient code Participate in all phases of the development life-cycle Assist in the preparation and production of releases of software components Ensure designs are in compliance with specifications Investigate alternatives and technologies and present them for architectural review, in order to support continuous improvement SKILLS: Flutter Requirements We are looking for someone that is keen about performance, reliability, design and use experience with credentials that can back up that passion. Someone who take ownership and"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Valtech",
+      "title": "Senior Flutter Engineer",
+      "url": "https://himalayas.app/companies/valtech/jobs/senior-flutter-engineer",
+      "apply_url": "https://himalayas.app/companies/valtech/jobs/senior-flutter-engineer?utm_source=api",
+      "location_restrictions": [
+        "Portugal"
+      ],
+      "timezone_restrictions": [
+        -1,
+        0
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2027-01-04",
+      "snippet": "Why Valtech ? We’retheexperience innovation company - a trusted partner to the world’s most recognized brands. To our people we offer growth opportunities, a values-driven culture, international careers and the chance to shape the future of experience. The opportunity At Valtech , you’ll find an environment designed for continuous learning, meaningful impact, and professional growth. Whether you're pioneering new digital solutions, challenging conventional thinking or building the next generation of customer experiences, your work will help transform industries. We are proud of: The work we do and the innovation we drive Our values of share, care and dare A workplace culture that fosters cre"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "zollsoft GmbH",
+      "title": "Senior Dart / Flutter Entwickler – Desktop (m/w/d) – full remote möglich",
+      "url": "https://himalayas.app/companies/zollsoft-gmbh/jobs/senior-dart-flutter-entwickler-desktop-m-w-d-full-remote-moglich",
+      "apply_url": "https://himalayas.app/companies/zollsoft-gmbh/jobs/senior-dart-flutter-entwickler-desktop-m-w-d-full-remote-moglich?utm_source=api",
+      "location_restrictions": [
+        "Germany"
+      ],
+      "timezone_restrictions": [
+        1
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-31",
+      "snippet": "wo du mit anpacken kannst Du entwickelst unsere Desktop-Anwendung für macOS und Windows weiter – keine kleine Neben-App, sondern die Software, mit der medizinisches Personal seinen kompletten Arbeitstag verbringt. Du arbeitest auf technisch spannendem Terrain: Flutter Desktop, komplexe Oberflächen, Hardware-Anbindung, Druckprozesse und echte Praxisabläufe. Du gestaltest Architektur, State-Management, Modulgrenzen sowie unser Package- und Monorepo-Setup aktiv mit. Du bindest Kartenlesegeräte, eGK, TI-Konnektoren, Messgeräte und Scanner über native Schnittstellen, Platform Channels und FFI an. Du baust Lösungen für Formulardruck, KBV-Formulare, PDF-Erzeugung und Etiketten – also genau die Stel"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Questronix Corporation",
+      "title": "Mid Flutter Developer",
+      "url": "https://himalayas.app/companies/questronix-corporation/jobs/mid-flutter-developer",
+      "apply_url": "https://himalayas.app/companies/questronix-corporation/jobs/mid-flutter-developer?utm_source=api",
+      "location_restrictions": [
+        "Philippines"
+      ],
+      "timezone_restrictions": [
+        8
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2027-01-17",
+      "snippet": "Design and develop high-volume, low-latency applications for mission-critical systems and delivering high-availability and performance Create well designed, testable, efficient code Participate in all phases of the development life-cycle Assist in the preparation and production of releases of software components Ensure designs are in compliance with specifications Investigate alternatives and technologies and present them for architectural review, in order to support continuous improvement SKILLS: Flutter Requirements We are looking for someone that is keen about performance, reliability, design and use experience with credentials that can back up that passion. Someone who take ownership and"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "SmartCookie.App",
+      "title": "Flutter/Android Developer",
+      "url": "https://himalayas.app/companies/smartcookie-app/jobs/flutter-android-developer",
+      "apply_url": "https://himalayas.app/companies/smartcookie-app/jobs/flutter-android-developer?utm_source=api",
+      "location_restrictions": [
+        "Canada"
+      ],
+      "timezone_restrictions": [
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-16",
+      "expiry_date": "2027-02-14",
+      "snippet": "Responsibilities: Participating in architectural discussions for new applications Contributing to the Flutter development team to deliver high-quality applications Writing code using best practices, considering security and performance Participating in sprint planning and task estimation, taking part in crafting stories/requirements Collaborating closely with the UX/UI designers, PMs, QAs, and other developers Communicating with main stakeholders and customers Requirements: At least one year of experience with Flutter Familiar with widget state management Firebase integration (authentication and real-time) Understanding of how to debug Flutter application Set up CI/CD for Flutter project usi"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter+fullstack",
+      "company": "Koottu Inc.",
+      "title": "Flutter Developer",
+      "url": "https://himalayas.app/companies/koottu-inc/jobs/flutter-developer",
+      "apply_url": "https://himalayas.app/companies/koottu-inc/jobs/flutter-developer?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": "INR 360000-900000",
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-23",
+      "snippet": "Company Description: Koottu is a leading-edge matchmaking platform that harnesses AI and advanced technology to forge meaningful connections. With a focus on the global Malayali diaspora, we are on a mission to redefine the matchmaking landscape through innovative features and exceptional user experiences. We are expanding our team of dedicated professionals and require a talented Flutter Developer to join us on this transformative journey. Role Description: We are actively seeking a highly skilled and motivated Flutter Developer to build, enhance, and maintain the Koottu app. You must possess expertise in BLoC/Cubit architecture, demonstrate a strong ability in custom UI implementations (e."
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "XKTalent Inc. - Rimutee",
+      "title": "DESARROLLADOR MOBILE FLUTTER - LATAM",
+      "url": "https://himalayas.app/companies/rekluti/jobs/desarrollador-mobile-flutter-latam",
+      "apply_url": "https://himalayas.app/companies/rekluti/jobs/desarrollador-mobile-flutter-latam?utm_source=api",
+      "location_restrictions": [
+        "Anguilla",
+        "Antigua and Barbuda",
+        "Argentina",
+        "Aruba",
+        "Bahamas",
+        "Barbados",
+        "Belize",
+        "Bermuda",
+        "Bolivia",
+        "Bonaire, Sint Eustatius and Saba",
+        "Brazil",
+        "Cayman Islands",
+        "Chile",
+        "Colombia",
+        "Costa Rica",
+        "Cuba",
+        "Dominica",
+        "Dominican Republic",
+        "Ecuador",
+        "El Salvador",
+        "Falkland Islands (Malvinas)",
+        "Grenada",
+        "Guatemala",
+        "Guyana",
+        "Haiti",
+        "Honduras",
+        "Jamaica",
+        "Mexico",
+        "Montserrat",
+        "Nicaragua",
+        "Panama",
+        "Paraguay",
+        "Peru",
+        "Puerto Rico",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "South Georgia and the South Sandwich Islands",
+        "Suriname",
+        "Trinidad and Tobago",
+        "Turks and Caicos Islands",
+        "Uruguay",
+        "Venezuela",
+        "Virgin Islands, British",
+        "Virgin Islands, U.S."
+      ],
+      "timezone_restrictions": [
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-23",
+      "snippet": "En Rekluti, consultora especializada en talento tecnológico en LATAM, buscamos Desarrollador Frontend Móvil para impulsar los proyectos de software a gran escala de nuestros principales clientes internacionales. Como Desarrollador Frontend Móvil, serás el creador estratégico de experiencias de usuario fluidas y excepcionales, construyendo aplicaciones nativas robustas desde una única base de código. En una modalidad 100% remota ( LATAM ), trabajarás en un entorno dinámico para garantizar la calidad, el rendimiento y el despliegue exitoso de productos digitales de vanguardia. Tus principales desafíos: Construir y escalar aplicaciones móviles de alto rendimiento para iOS (14+) y Android (11+) "
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Triads Entertainment",
+      "title": "Flutter Developer",
+      "url": "https://himalayas.app/companies/triads-entertainment/jobs/flutter-developer",
+      "apply_url": "https://himalayas.app/companies/triads-entertainment/jobs/flutter-developer?utm_source=api",
+      "location_restrictions": [
+        "Nigeria"
+      ],
+      "timezone_restrictions": [
+        1
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-02",
+      "expiry_date": "2027-01-31",
+      "snippet": "This is a remote position. Flutter Developer (2 positions) Job Title: Flutter Developer Location: Remote (Nigeria) Employment Type: Full-time Experience Level:Mid About Us: We are building a cutting-edge social media and professional app for gamers, with a strong focus on Africa and Call of Duty: Mobile (CODM). Our mission is to connect gamers through innovation and community. Responsibilities: Develop and maintain cross-platform mobile applications using Flutter. Collaborate with designers and backend developers to implement and optimize features. Ensure responsiveness, performance, and scalability of the app. Debug and troubleshoot application issues. Integrate APIs and third-party service"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter+fullstack",
+      "company": "App and Website LLC",
+      "title": "Flutter & Laravel Developer (Full-Time, Remote)",
+      "url": "https://himalayas.app/companies/app-and-website-llc/jobs/flutter-laravel-developer-full-time-remote",
+      "apply_url": "https://himalayas.app/companies/app-and-website-llc/jobs/flutter-laravel-developer-full-time-remote?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-15",
+      "expiry_date": "2027-02-13",
+      "snippet": "This is a remote position. App And Website LLC is a USA-based software and digital marketing company specializing in creating successful online marketing campaigns at an affordable price. We are dedicated to providing scalable, secure, cutting-edge, and cost-effective web and app solutions. Our services include SEO strategies, social media marketing, PPC management, e-commerce advertising, email marketing, and more. Our team of experts has the knowledge and experience to help websites rank high on search engines. Join us in optimizing the pizza shop's online presence and internal systems! Sites Overview: Landing Page:Management of the Order Site (Flutter) to display the menu and initiate the"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Nayax",
+      "title": ".Net+Flutter Weezmo",
+      "url": "https://himalayas.app/companies/nayax/jobs/net-flutter-weezmo",
+      "apply_url": "https://himalayas.app/companies/nayax/jobs/net-flutter-weezmo?utm_source=api",
+      "location_restrictions": [
+        "Ukraine"
+      ],
+      "timezone_restrictions": [
+        2,
+        3
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2027-01-06",
+      "snippet": "Description This position is strictly open to candidates located in Ukraine. Nayax is looking for a Senior Fullstack Developer (.NET + Flutter) to implement changes in the existing backend and continue the rebuild of the mobile app in Flutter. You will work across the server and mobile sides, from REST APIs to releases in the App Store and Google Play. This role is a good fit if you can drive tasks independently across the whole stack, care about code quality, and are confident working with payment flows. About the project Monyx Wallet (product page) is Nayax 's mobile wallet for automated businesses: vending machines, laundromats, car washes and other self-service devices. Users pick a devi"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "RedTeam - Construction Technology",
+      "title": "DESARROLLADOR DE APLICACIONES MOVILES CON FLUTTER",
+      "url": "https://himalayas.app/companies/redteam-construction-technology/jobs/desarrollador-de-aplicaciones-moviles-con-flutter-7027490102",
+      "apply_url": "https://himalayas.app/companies/redteam-construction-technology/jobs/desarrollador-de-aplicaciones-moviles-con-flutter-7027490102?utm_source=api",
+      "location_restrictions": [
+        "Peru"
+      ],
+      "timezone_restrictions": [
+        -5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Entry-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-22",
+      "expiry_date": "2027-01-21",
+      "snippet": "Indispensable: Experiencia mínima de 1 año (comprobada) en el diseño y desarrollo de app móviles (multiplataforma) con Flutter. Consumo de API Rest. Experiencia en el uso e integración de librerías para servicios como localización, mapas, cámara, etc. (comunes para Android / iOS) así como APIS de terceros. Git. Docker. Deseable: Conocimientos de Java/Kotlin para el desarrollo de aplicaciones REST. Conocimientos de lenguajes y/o frameworks para desarrollo web. Conocimiento de manejo e interacción con base de datos MySQL / SQL Server. Bachiller en Ingeniería de Computación y Sistemas y/o carreras afines. Bilingue (Ingles/ Español) Somos una empresa con 15 años de experiencia en la industria de"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Boardroom Appointments",
+      "title": "Mobile Developer (Flutter or React)",
+      "url": "https://himalayas.app/companies/boardroom-appointments/jobs/mobile-developer-flutter-or-react",
+      "apply_url": "https://himalayas.app/companies/boardroom-appointments/jobs/mobile-developer-flutter-or-react?utm_source=api",
+      "location_restrictions": [
+        "South Africa"
+      ],
+      "timezone_restrictions": [
+        2
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-20",
+      "expiry_date": "2027-01-19",
+      "snippet": "The Mobile Developer will collaborate closely, including occasional pair programming sessions, with our Head of Development and UX designer. The role requires dedication during approximately 2-hour intervals in the South African Standard Time (SAST) zone and is fully remote. ﻿ Minimum Requirements: Proficiency in either Flutter (preferred) or React Native. Familiarity with AWS services and deployment processes. Experience with Django and building RESTful APIs is preferred. Ability to work autonomously and within a team, with excellent communication skills. Prior experience in developing internal applications, especially for sales agents, is advantageous. Responsibilities: Collaborate closely"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "databaum",
+      "title": "Freelance Flutter Developer: Build Mobile App from Figma, API Integration and St",
+      "url": "https://himalayas.app/companies/databaum/jobs/freelance-flutter-developer-build-mobile-app-from-figma-api-integration-and-st",
+      "apply_url": "https://himalayas.app/companies/databaum/jobs/freelance-flutter-developer-build-mobile-app-from-figma-api-integration-and-st?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-07",
+      "expiry_date": "2027-02-05",
+      "snippet": "Freelance Flutter Developer: Build Mobile App from Figma, API Integration and Store Launch Engagement: Fixed-price freelance contract, paid in two instalments, each tied to a live production deployment Budget: ₹50,000 (fixed) Location: India. Noida preferred; remote within India possible Start: Tentatively 20 December 2026 Timeline: Both deployments live on both stores by 10 January 2027. Propose your timeline per milestone, in days. About the project databaum is a Swiss agritech company. Our platform helps farms manage fields, sensors, weather, irrigation, a treatment planner and team chat. We need an experienced Flutter developer to build our redesigned mobile app from ready-made Figma des"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Grupo CH",
+      "title": "Desenvolvedor Mobile Flutter - PJ",
+      "url": "https://himalayas.app/companies/grupo-ch/jobs/desenvolvedor-mobile-flutter-pj",
+      "apply_url": "https://himalayas.app/companies/grupo-ch/jobs/desenvolvedor-mobile-flutter-pj?utm_source=api",
+      "location_restrictions": [
+        "Brazil"
+      ],
+      "timezone_restrictions": [
+        -5,
+        -4,
+        -3,
+        -2
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-08",
+      "expiry_date": "2027-02-06",
+      "snippet": "Descrição da Vaga: Como Desenvolvedor Mobile Flutter, você fará parte de uma equipe ágil e colaborativa, contribuindo para o desenvolvimento de aplicativos móveis de alta qualidade. Suas responsabilidades incluirão: Desenvolver aplicativos móveis com Flutter, garantindo alta qualidade e desempenho. Colaborar com designers e equipe de desenvolvimento para transformar requisitos em produtos finais excepcionais. Manter-se atualizado com as melhores práticas e tendências em desenvolvimento mobile. Participar de reuniões de equipe, revisões de código e testes de aplicativos. Requisitos: Experiência comprovada em desenvolvimento de aplicativos móveis utilizando Flutter. Conhecimento sólido em Dart"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "JWay Group, Inc.",
+      "title": "Flutter Developer",
+      "url": "https://himalayas.app/companies/jway-group-inc/jobs/flutter-developer-4526312112",
+      "apply_url": "https://himalayas.app/companies/jway-group-inc/jobs/flutter-developer-4526312112?utm_source=api",
+      "location_restrictions": [
+        "Philippines"
+      ],
+      "timezone_restrictions": [
+        8
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-08",
+      "expiry_date": "2027-01-07",
+      "snippet": "We are looking for an experienced Flutter Developer, highly motivated, extremely sharp, and highly innovative professional to help our client optimize their e-commerce platform. The Flutter Developer is responsible for developing, implementing, maintaining, and enhancing our client’s e-commerce platform. Minimum Qualifications: A minimum of more than two (2) years to five (5) years of experience in mobile application development/ programming. Bachelor’s degree holder of Information Technology, Computer Science, or equivalent. Experience in developing two or more iOS/Android applications using Flutter. Either deployed on the AppStore/Google Play or available on Github. Experience and knowledg"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Vikasietum Tecknology Pvt Ltd",
+      "title": "Flutter Developer",
+      "url": "https://himalayas.app/companies/vikasietum-tecknology-pvt-ltd/jobs/flutter-developer",
+      "apply_url": "https://himalayas.app/companies/vikasietum-tecknology-pvt-ltd/jobs/flutter-developer?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2027-01-07",
+      "snippet": "We are looking for a Senior Flutter Developer with 5+ years of experience to join our team. The ideal candidate should have expertise in Flutter & Dart , cross-platform mobile development, and API integration. Key Responsibilities: Develop and maintain high-performance Flutter applications for iOS & Android. Implement state management (Provider, Riverpod, Bloc, etc.) and ensure smooth UI/UX. Integrate RESTful APIs, GraphQL, and Firebase services . Optimize app performance and ensure scalability & security . Collaborate with designers, backend developers, and stakeholders. Manage CI/CD pipelines and app deployment (Play Store & App Store). Requirements: Strong knowledge of Dart, Flutter widge"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Hivex",
+      "title": "Flutter Developer",
+      "url": "https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849",
+      "apply_url": "https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849?utm_source=api",
+      "location_restrictions": [],
+      "timezone_restrictions": [
+        -11,
+        -10,
+        -9.5,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        5.75,
+        6,
+        6.5,
+        7,
+        8,
+        8.75,
+        9,
+        9.5,
+        10,
+        10.5,
+        11,
+        12,
+        12.75,
+        13,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-15",
+      "expiry_date": "2027-02-13",
+      "snippet": "We are looking for a talented and experienced Flutter Developer to join our innovative team and contribute to the development and enhancement of our cutting-edge healthcare messaging app. Requirements: 3+ years of experience with Flutter. Proficiency in BLoC. Experience with SQLite. Familiarity with Kotlin and/or Swift is an advantage. Experience developing applications for multiple platforms: iOS, Android, Windows, and MacOS. Strong understanding of mobile application architecture and design. Ability to write clean, maintainable, and efficient code. Excellent problem-solving skills and attention to detail. Strong communication skills and the ability to work collaboratively in a team environ"
+    },
+    {
+      "source": "himalayas",
+      "category": "flutter",
+      "company": "Fluxweave",
+      "title": "Senior React / Flutter Engineer (100% remote)",
+      "url": "https://himalayas.app/companies/fluxweave/jobs/senior-react-flutter-engineer-100-remote",
+      "apply_url": "https://himalayas.app/companies/fluxweave/jobs/senior-react-flutter-engineer-100-remote?utm_source=api",
+      "location_restrictions": [
+        "Japan"
+      ],
+      "timezone_restrictions": [
+        9
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-15",
+      "expiry_date": "2027-01-14",
+      "snippet": "Senior React / Flutter Developer Join our 100% remote distributedteam as a skilled full stack engineer. We are building a platform that we andothers use as a foundation for robust mobile and web applications. Qualifiedapplicants will love to write high quality, well-structured code and craftforward thinking architecture. Our platform is written in TypeScript / React, Flutter and Scala. Why our team? We are a fully remote, truly globalteam – passionate about what we do. Responsibilities Turning requirements andspecifications into high quality code and superior user experience. Helping to build a platform thatis used to build applications. Required skills Degree in computer science or arelated"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "title": "Junior Full-Stack AI Engineer",
+      "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/junior-full-stack-ai-engineer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/junior-full-stack-ai-engineer?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Entry-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-29",
+      "expiry_date": "2027-01-28",
+      "snippet": "About PradeepIT Accelerate your career with PradeepIT PradeepIT is one of the largest, globally recognized IT Consulting firm to connect India's deeply vetted talent team to global customer. Were headquartered in Bengaluru, Silicon Valley of India. PradeepITs customers include SAP Lab, Bosch, Rolls-Royce, Daikin, Daimler and J&J and hundreds of other Fortune 500 companies and fast-growing startups. With continuous hard work and working remotely by choice, PradeepIT is certified as a Great Place to Work! Trusted by leading brands and fortune 500 companies from around the world, we have achieved: 6+ Years of Experience 580+ Open source technology Consultant 120+ SAP Consultant 40+ Salesforce C"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "NeoWork",
+      "title": "Full-Stack AI Architect",
+      "url": "https://himalayas.app/companies/neowork/jobs/full-stack-ai-architect",
+      "apply_url": "https://himalayas.app/companies/neowork/jobs/full-stack-ai-architect?utm_source=api",
+      "location_restrictions": [
+        "Colombia",
+        "Philippines"
+      ],
+      "timezone_restrictions": [
+        -5,
+        8
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": "PHP 125000-125000",
+      "date_posted": "2026-11-27",
+      "expiry_date": "2026-12-31",
+      "snippet": "NeoWork is an AI-first business process outsourcing company with 300+ teammates across the Philippines and Colombia. We build embedded teams for fast-growing companies in tech, healthcare, gaming, and ecommerce. We are hiring a Full-Stack AI Architect to own our partner's AI-native client systems end-to-end. That means architecture, production code, deployment, and iteration. You take ambiguous problems directly from the founder and architect the solution. You don't wait for fully scoped tickets. You question scope, challenge assumptions, and propose better approaches. Systems run on agentic operating platforms and internal MCP-based knowledge tools. Requirements shift often, so you design f"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "FPT Asia Pacific Pte Ltd",
+      "title": "G45 - Full Stack Engineer",
+      "url": "https://himalayas.app/companies/fpt-asia-pacific-pte-ltd/jobs/g45-full-stack-engineer",
+      "apply_url": "https://himalayas.app/companies/fpt-asia-pacific-pte-ltd/jobs/g45-full-stack-engineer?utm_source=api",
+      "location_restrictions": [
+        "Singapore"
+      ],
+      "timezone_restrictions": [
+        8
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-14",
+      "expiry_date": "2027-02-12",
+      "snippet": "We are seeking a talented and experienced full stack Software Engineer to join our dynamic team. The ideal candidate will have a strong foundation in frontend and backend engineering practices and a passion for building complex distributed systems. What you will be working on: Work closely with the cross-functional agile team consisting of Engineers, Product Managers, and Designers to solicit business requirements & deliver technical solutions Collaborate with agencies to deliver high-quality software systems Contribute to adoption of relevant, up-to-date technologies, practices, and tools in modern software development lifecycle Contribute to code reviews by offering feedback that enhances "
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "title": "Senior Full-Stack AI Engineer",
+      "url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-full-stack-ai-engineer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/senior-full-stack-ai-engineer?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-01",
+      "expiry_date": "2027-01-30",
+      "snippet": "About PradeepIT Accelerate your career with PradeepIT PradeepIT is one of the largest, globally recognized IT Consulting firm to connect India's deeply vetted talent team to global customer. Were headquartered in Bengaluru, Silicon Valley of India. PradeepITs customers include SAP Lab, Bosch, Rolls-Royce, Daikin, Daimler and J&J and hundreds of other Fortune 500 companies and fast-growing startups. With continuous hard work and working remotely by choice, PradeepIT is certified as a Great Place to Work! Trusted by leading brands and fortune 500 companies from around the world, we have achieved: 6+ Years of Experience 580+ Open source technology Consultant 120+ SAP Consultant 40+ Salesforce C"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Sequoia Connect",
+      "title": "Full-stack AI Developer Jr.",
+      "url": "https://himalayas.app/companies/sequoia-connect/jobs/full-stack-ai-developer-jr",
+      "apply_url": "https://himalayas.app/companies/sequoia-connect/jobs/full-stack-ai-developer-jr?utm_source=api",
+      "location_restrictions": [
+        "Mexico"
+      ],
+      "timezone_restrictions": [
+        -8,
+        -7,
+        -6,
+        -5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Entry-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-16",
+      "expiry_date": "2027-01-15",
+      "snippet": "Description Nuestra Visión: México como Referente Tecnológico Global En Sequoia Connect no solo somos una empresa de TI; somos un movimiento impulsado por una comunidad. Como arquitectos de Arbor Nexus , nuestra misión es convertir a México en el referente máximo de tecnología a nivel mundial, creando y conectando los lazos estratégicos más importantes de América. Operamos con la mentalidad de una Startup : ágiles, audaces y con la ambición de transformar la industria. Buscamos pioneros que quieran liderar este cambio con nosotros. Proyecto ATLAS: La Promesa del Talento en IA Estamos convencidos de que en México reside la mayor promesa de talento en Inteligencia Artificial para el mundo. A t"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Ginas Tech Jobs",
+      "title": "Full Stack Engineer, AI Systems, Artificial Intelligence (AI) Required, Work Fro",
+      "url": "https://himalayas.app/companies/ginas-tech-jobs/jobs/full-stack-engineer-ai-systems-artificial-intelligence-ai-required-work-fro",
+      "apply_url": "https://himalayas.app/companies/ginas-tech-jobs/jobs/full-stack-engineer-ai-systems-artificial-intelligence-ai-required-work-fro?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": "USD 140000-190000",
+      "date_posted": "2026-11-30",
+      "expiry_date": "2027-01-29",
+      "snippet": "Full Stack Engineer, AI Systems, Artificial Intelligence (AI) Required, Work From Home We are looking for a Full Stack Engineer - AI Systems to build the product layer that turns these capabilities into usable, production-grade workflows. This includes designing how agents operate, fail, recover, and deliver consistent value to users. This position is 100% Remote. Full Stack Engineer Responsibilities: Build end-to-end product features across frontend, backend, and AI integrations. Design agent workflows that handle planning, tool use, failure, and recovery across multiple steps. Integrate LLMs, memory, and external tools into systems that behave reliably under real-world conditions. Design r"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Pavago",
+      "title": "Full-Stack AI Engineer",
+      "url": "https://himalayas.app/companies/pavago/jobs/full-stack-ai-engineer",
+      "apply_url": "https://himalayas.app/companies/pavago/jobs/full-stack-ai-engineer?utm_source=api",
+      "location_restrictions": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Andorra",
+        "Angola",
+        "Anguilla",
+        "Antarctica",
+        "Antigua and Barbuda",
+        "Argentina",
+        "Armenia",
+        "Aruba",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Bolivia",
+        "Bonaire, Sint Eustatius and Saba",
+        "Bosnia and Herzegovina",
+        "Botswana",
+        "Bouvet Island",
+        "Brazil",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cameroon",
+        "Cayman Islands",
+        "Central African Republic",
+        "Chad",
+        "Chile",
+        "Colombia",
+        "Comoros",
+        "Congo",
+        "Congo, The Democratic Republic of the",
+        "Cook Islands",
+        "Costa Rica",
+        "Croatia",
+        "Cuba",
+        "Curaçao",
+        "Cyprus",
+        "Czechia",
+        "Côte d'Ivoire",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Republic",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Equatorial Guinea",
+        "Eritrea",
+        "Estonia",
+        "Eswatini",
+        "Ethiopia",
+        "Falkland Islands (Malvinas)",
+        "Faroe Islands",
+        "Finland",
+        "France",
+        "French Guiana",
+        "French Southern Territories",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Gibraltar",
+        "Greece",
+        "Greenland",
+        "Grenada",
+        "Guadeloupe",
+        "Guatemala",
+        "Guernsey",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Heard Island and McDonald Islands",
+        "Holy See (Vatican City State)",
+        "Honduras",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Isle of Man",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Jersey",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Madagascar",
+        "Malawi",
+        "Mali",
+        "Malta",
+        "Martinique",
+        "Mauritania",
+        "Mauritius",
+        "Mayotte",
+        "Mexico",
+        "Moldova",
+        "Monaco",
+        "Montenegro",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Namibia",
+        "Netherlands",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "North Macedonia",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palestine, State of",
+        "Panama",
+        "Paraguay",
+        "Peru",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Qatar",
+        "Romania",
+        "Rwanda",
+        "Réunion",
+        "Saint Barthélemy",
+        "Saint Helena, Ascension and Tristan da Cunha",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Martin (French part)",
+        "Saint Pierre and Miquelon",
+        "Saint Vincent and the Grenadines",
+        "San Marino",
+        "Sao Tome and Principe",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Sierra Leone",
+        "Sint Maarten (Dutch part)",
+        "Slovakia",
+        "Slovenia",
+        "Somalia",
+        "South Africa",
+        "South Georgia and the South Sandwich Islands",
+        "South Sudan",
+        "Spain",
+        "Sudan",
+        "Suriname",
+        "Svalbard and Jan Mayen",
+        "Sweden",
+        "Switzerland",
+        "Syrian Arab Republic",
+        "Tajikistan",
+        "Tanzania",
+        "Togo",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkey",
+        "Turkmenistan",
+        "Turks and Caicos Islands",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "Uruguay",
+        "Uzbekistan",
+        "Venezuela",
+        "Virgin Islands, British",
+        "Virgin Islands, U.S.",
+        "Western Sahara",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe",
+        "Åland Islands"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2027-01-15",
+      "snippet": "Full-Stack AI Engineer Position Type: Full-Time, Remote Working Hours: U.S. Business Hours Location: Remote (LATAM, Eastern Europe, Pakistan, India, South Africa Preferred) About the Role We are hiring a highly skilled Full-Stack AI Engineer to build, deploy, and scale AI-powered applications that solve real business problems. This role combines full-stack software engineering with applied AI/ML expertise. You will work across backend systems, AI pipelines, APIs, cloud infrastructure, and frontend applications to bring AI features from prototype to production. The ideal candidate is both technically strong and product-minded — someone who can move quickly, build scalable systems, and turn mo"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "EarthOptics",
+      "title": "Senior Full Stack Software Engineer",
+      "url": "https://himalayas.app/companies/earthoptics/jobs/senior-full-stack-software-engineer",
+      "apply_url": "https://himalayas.app/companies/earthoptics/jobs/senior-full-stack-software-engineer?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": "USD 125000-165000",
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "snippet": "Join EarthOptics as a Senior Software Engineer (Full Stack)! At EarthOptics , we are combining cutting-edge genomic analysis, data science, microbiology, and remote sensing to revolutionize agriculture. We are creating a future where traditional sampling methods are obsolete. Our mission is to be the leading soil information company, delivering maps that growers, farmers, ranchers, and other stakeholders use to cost-effectively increase yields, improve soil health and the climate and feed the growing world through all things soil. We are a growing company with a passion for soil health, innovative technologies, and supporting all within the food value chain. We currently have ~100 individual"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Bjak",
+      "title": "Full Stack Software Engineer - AI Finance Agent",
+      "url": "https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-9870020540",
+      "apply_url": "https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-9870020540?utm_source=api",
+      "location_restrictions": [
+        "Spain"
+      ],
+      "timezone_restrictions": [
+        0,
+        1
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level",
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-20",
+      "expiry_date": "2027-01-19",
+      "snippet": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for th"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Sarj.ai",
+      "title": "Fullstack Software Engineer",
+      "url": "https://himalayas.app/companies/sarj-ai/jobs/fullstack-software-engineer",
+      "apply_url": "https://himalayas.app/companies/sarj-ai/jobs/fullstack-software-engineer?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "snippet": "🎯 Our Mission Sarj.ai builds products for Saudi Arabia / GCC. We are building a suite of products across verticals such as education, finance and media. We are early and a small team but are growing rapidly. Even if you are not ready to jump into a new role we are always happy to chat. Tech in KSA is growing rapidly and we feel like we are on the cusp of hypergrowth in an extremely exciting market. 💻 The Role Sarj is looking for a Fullstack Engineer to work on our core products as well as partners to collaborate with on larger consulting projects. Location: Remote / Time zone within +-2 hours of GMT+3 Our stack: Cloud GCP Languages Typescript / Python Frameworks FastAPI / Next.js / Numerous "
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "JWay Group, Inc.",
+      "title": "Sr. Fullstack Java Developer",
+      "url": "https://himalayas.app/companies/jway-group-inc/jobs/sr-fullstack-java-developer",
+      "apply_url": "https://himalayas.app/companies/jway-group-inc/jobs/sr-fullstack-java-developer?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-09",
+      "expiry_date": "2027-02-07",
+      "snippet": "Managing the complete software development process from conception to deployment Maintaining and upgrading the software following deployment ﻿﻿Managing the end-to-end life cycle for the production of software and applications Overseeing and guiding the analyzing, writing, building, and deployment of software Overseeing the automated testing and providing feedback to management during the development process Modifying and testing changes to previously developed programs Requirements: ﻿﻿Bachelors Degree holder of IT/Engineering or any related field Has at least 4-6 years of experience in fullstack development Strong experience in both Java and Angular environment Experienced with JIRA Comforta"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Jusbrasil",
+      "title": "Senior Software Engineer - Fullstack Growth",
+      "url": "https://himalayas.app/companies/jusbrasil/jobs/senior-software-engineer-fullstack-growth",
+      "apply_url": "https://himalayas.app/companies/jusbrasil/jobs/senior-software-engineer-fullstack-growth?utm_source=api",
+      "location_restrictions": [
+        "Brazil"
+      ],
+      "timezone_restrictions": [
+        -5,
+        -4,
+        -3,
+        -2
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "snippet": "Você deveria fazer parte do Jusbrasil Transformar o sistema de Justiça com tecnologia não é trivial. Estamos construindo uma inteligência artificial dentro de casa: o Jus IA tem 43% menos alucinações que IAs generalistas. Essa é a prova concreta de que aqui tecnologia não é discurso, e sustenta a nossa missão: elevar a justiça. Lidamos com mais de 7 bilhões de documentos jurídicos e mais de 1.400 fontes de dados oficiais. É desafio de escala e precisão que poucas empresas no país enfrentam. Somos 670 pessoas jusbrasileiras, quase metade em engenharia e produto, espalhadas por mais de 125 cidades no Brasil e fora. O modelo é remoto: você escolhe onde viver, a vaga não muda. Aqui, quem chama p"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Bliinx",
+      "title": "Fullstack Nodejs developer",
+      "url": "https://himalayas.app/companies/bliinx/jobs/fullstack-nodejs-developer",
+      "apply_url": "https://himalayas.app/companies/bliinx/jobs/fullstack-nodejs-developer?utm_source=api",
+      "location_restrictions": [
+        "Canada"
+      ],
+      "timezone_restrictions": [
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-01",
+      "expiry_date": "2027-01-30",
+      "snippet": "We’re looking for a Fullstack Developer in our product team. You’ll be working hand-in-hand with our CTO on our relationship assistant solution. That means you can actually have a say in what we build, how we build it and then collaborate with our team to make it happen. As a backup VC startup in its Seed stage, your input on design, analysis, prototyping, development, testing, and support of our products will be encouraged and more than welcomed. You will work closely and collaborate with the business team, our clients, and our partners to deliver the required functionality that will enable our clients to maximize their efficiency. If all of this sounds like you, and you want to be in the d"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Initium Software",
+      "title": "Senior Fullstack Developer (React + Node)",
+      "url": "https://himalayas.app/companies/initium-software/jobs/senior-fullstack-developer-react-node",
+      "apply_url": "https://himalayas.app/companies/initium-software/jobs/senior-fullstack-developer-react-node?utm_source=api",
+      "location_restrictions": [
+        "Spain"
+      ],
+      "timezone_restrictions": [
+        0,
+        1
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-23",
+      "snippet": "Este es un puesto de trabajo remoto. Lidera la Arquitectura Fullstack: Senior Developer React y Node En Initium Software conectamos al mejor talento técnico con los proyectos más desafiantes e innovadores del mercado. No somos una consultora tradicional; somos socios estratégicos que creemos en el impacto real a través de la tecnología. Buscamos un perfil Senior / Staff Fullstack Developer que combine criterio técnico sólido, capacidad para liderar decisiones de arquitectura y pasión por construir soluciones robustas en entornos enterprise. Tus desafíos y responsabilidades Definir la arquitectura de sistemas, evaluando modelos monolith vs microservicios, diseño de APIs y esquemas de datos es"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "InnoCraft",
+      "title": "Full Stack Product Engineer (100% Remote India)",
+      "url": "https://himalayas.app/companies/innocraft/jobs/full-stack-product-engineer-100-remote-india",
+      "apply_url": "https://himalayas.app/companies/innocraft/jobs/full-stack-product-engineer-100-remote-india?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-28",
+      "snippet": "Help build the open future of digital intelligence At InnoCraft (trading as Matomo), we believe everyone has the right to data sovereignty, privacy and trusted analytics insights. Born from open source and backed by a global community, Matomo helps organisations understand their users and digital performance without surrendering ownership, privacy or control of their data. Today, Matomo is used on more than one million websites across 190 countries, supporting leading brands, national governments, universities and organisations in regulated industries. We are looking for a Product Engineer to help organisations make sense of their digital performance as AI changes how people discover and int"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Bluelight Consulting",
+      "title": "Laravel Developer + React - Remote, Latin America",
+      "url": "https://himalayas.app/companies/bluelight-consulting/jobs/laravel-developer-react-remote-latin-america-5828663661",
+      "apply_url": "https://himalayas.app/companies/bluelight-consulting/jobs/laravel-developer-react-remote-latin-america-5828663661?utm_source=api",
+      "location_restrictions": [
+        "Anguilla",
+        "Antigua and Barbuda",
+        "Argentina",
+        "Aruba",
+        "Bahamas",
+        "Barbados",
+        "Belize",
+        "Bermuda",
+        "Bolivia",
+        "Bonaire, Sint Eustatius and Saba",
+        "Brazil",
+        "Canada",
+        "Cayman Islands",
+        "Chile",
+        "Colombia",
+        "Costa Rica",
+        "Cuba",
+        "Curaçao",
+        "Dominica",
+        "Dominican Republic",
+        "Ecuador",
+        "El Salvador",
+        "Falkland Islands (Malvinas)",
+        "French Guiana",
+        "Greenland",
+        "Grenada",
+        "Guadeloupe",
+        "Guatemala",
+        "Guyana",
+        "Haiti",
+        "Honduras",
+        "Jamaica",
+        "Martinique",
+        "Mexico",
+        "Montserrat",
+        "Nicaragua",
+        "Panama",
+        "Paraguay",
+        "Peru",
+        "Puerto Rico",
+        "Saint Barthélemy",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Martin (French part)",
+        "Saint Pierre and Miquelon",
+        "Saint Vincent and the Grenadines",
+        "Sint Maarten (Dutch part)",
+        "Suriname",
+        "Trinidad and Tobago",
+        "Turks and Caicos Islands",
+        "United States",
+        "United States Minor Outlying Islands",
+        "Uruguay",
+        "Venezuela",
+        "Virgin Islands, British",
+        "Virgin Islands, U.S."
+      ],
+      "timezone_restrictions": [
+        -11,
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5,
+        -3,
+        -2,
+        0,
+        12,
+        13,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-26",
+      "expiry_date": "2027-01-25",
+      "snippet": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satisfaction. Our mission is not only to create cutting-edge applications but also to foster a collaborative and enriching work environment where each team member can grow and thrive. With a presence across the United States and Central/South America, Bluelight is in an exciting phase of expansion, continually seeking exceptional talent to join its dynamic and diverse community. We are looking for a skilled individual to "
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Bluelight Consulting",
+      "title": "Full Stack Laravel + React Developer - Remote, Latin America",
+      "url": "https://himalayas.app/companies/bluelight-consulting/jobs/full-stack-laravel-react-developer-remote-latin-america-1286014511",
+      "apply_url": "https://himalayas.app/companies/bluelight-consulting/jobs/full-stack-laravel-react-developer-remote-latin-america-1286014511?utm_source=api",
+      "location_restrictions": [
+        "Argentina",
+        "Belize",
+        "Bolivia",
+        "Brazil",
+        "Chile",
+        "Colombia",
+        "Costa Rica",
+        "Ecuador",
+        "El Salvador",
+        "Falkland Islands (Malvinas)",
+        "French Guiana",
+        "Guatemala",
+        "Guyana",
+        "Honduras",
+        "Nicaragua",
+        "Panama",
+        "Paraguay",
+        "Peru",
+        "Suriname",
+        "Uruguay",
+        "Venezuela"
+      ],
+      "timezone_restrictions": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-28",
+      "snippet": "Bluelight Consulting is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satisfaction. Our mission is not only to create cutting-edge applications but also to foster a collaborative and enriching work environment where each team member can grow and thrive. With a presence across the United States and Central/South America, Bluelight is in an exciting phase of expansion, continually seeking exceptional talent to join its dynamic and diverse community. We are looking for a skilled individual to "
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Photon Interactive UK Limited",
+      "title": "Next.js Developer | Offshore",
+      "url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/next-js-developer-offshore",
+      "apply_url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/next-js-developer-offshore?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "snippet": "Key Responsibilities Develop and maintain web applications using Next.js and React.js Build responsive, user-friendly, and high-performance UI components Implement server-side rendering (SSR), static site generation (SSG), and API integrations Collaborate with UI/UX designers, backend developers, and product teams Optimize applications for speed, SEO, and scalability Write clean, reusable, and maintainable code Troubleshoot, debug, and improve application performance Participate in code reviews and technical discussions Required Skills Strong experience with Next.js and React.js Proficiency in JavaScript (ES6+) and TypeScript Good understanding of HTML5, CSS3, Tailwind CSS, or Bootstrap Expe"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Photon",
+      "title": "Next.js Developer | Offshore",
+      "url": "https://himalayas.app/companies/photon/jobs/next-js-developer-offshore",
+      "apply_url": "https://himalayas.app/companies/photon/jobs/next-js-developer-offshore?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-02",
+      "expiry_date": "2027-01-31",
+      "snippet": "Key Responsibilities Develop and maintain web applications using Next.js and React.js Build responsive, user-friendly, and high-performance UI components Implement server-side rendering (SSR), static site generation (SSG), and API integrations Collaborate with UI/UX designers, backend developers, and product teams Optimize applications for speed, SEO, and scalability Write clean, reusable, and maintainable code Troubleshoot, debug, and improve application performance Participate in code reviews and technical discussions Required Skills Strong experience with Next.js and React.js Proficiency in JavaScript (ES6+) and TypeScript Good understanding of HTML5, CSS3, Tailwind CSS, or Bootstrap Expe"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Kinsei Talent",
+      "title": "Frontend Developer ReactJS/NextJS",
+      "url": "https://himalayas.app/companies/kinsei-talent/jobs/frontend-developer-reactjs-nextjs",
+      "apply_url": "https://himalayas.app/companies/kinsei-talent/jobs/frontend-developer-reactjs-nextjs?utm_source=api",
+      "location_restrictions": [
+        "France",
+        "Portugal",
+        "Switzerland",
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -1,
+        0,
+        1,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-16",
+      "expiry_date": "2027-01-14",
+      "snippet": "Frontend Developer ReactJS/NextJS ﻿ ﻿ Excited to introduce our client- A NFT platform for Luxury brands. They are convinced that the progressive migration of our social life to the Metaverse will only accelerate. In an era of conscious consumerism, and overall saturation, the Metaverse opens vast opportunities for Luxury Brands to develop a new business segment around digital assets and connect with an entire new generation of users. Our client is on a mission to help Brands enter this new market, while providing fans with a reference marketplace to purchase, trade, and showcase NFTs issued by Luxury brands. In essence, it sits at the intersection of Luxury, and 3 generation-defining trends:"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Photon Interactive UK Limited",
+      "title": "React (Next JS) Developer_Offshore",
+      "url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/react-next-js-developer_offshore",
+      "apply_url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/react-next-js-developer_offshore?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-23",
+      "snippet": "The React (Next.js) Developer is responsible for designing, developing, and maintaining scalable, high-performance web applications using React.js and Next.js. This role involves building production-ready features, integrating with backend/BFF APIs, ensuring high code quality, and implementing best practices in performance, accessibility, and security. The developer will work closely with the React Lead, UX/UI designers, QA, DevOps, and backend teams to deliver modern web applications aligned with enterprise architecture and business requirements. Key Responsibilities 1. Frontend Development Develop responsive, interactive, and accessible web pages using React.js and Next.js. Implement serve"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Elvoro",
+      "title": "Full-Stack Web Developer (Next.js) – Elvoro Ltd",
+      "url": "https://himalayas.app/companies/elvoro/jobs/full-stack-web-developer-next-js-elvoro-ltd",
+      "apply_url": "https://himalayas.app/companies/elvoro/jobs/full-stack-web-developer-next-js-elvoro-ltd?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-30",
+      "snippet": "Full-Stack Web Developer (Next.js) – Elvoro Ltd Engagement: Freelance (ongoing possible) Location: Remote Compensation: $1,000-3,000 (fixed) Overview Build Elvoro 's entire website from our provided Figma design, fully coded and launch-ready. Fixed price paid on completion, with potential for ongoing work. About the Company Elvoro is an innovative AI marketing technology company powering multiple solutions such as agentic marketing systems for industry analysis, B2B social media management, and AI content generation at scale. A cutting-edge, founder-led company driven by speed, clarity, and practical execution. Responsibilities & Deliverables Develop Elvoro ’s website independently from the "
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Photon",
+      "title": "React (Next JS) Developer_Offshore",
+      "url": "https://himalayas.app/companies/photon/jobs/react-next-js-developer_offshore",
+      "apply_url": "https://himalayas.app/companies/photon/jobs/react-next-js-developer_offshore?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-02",
+      "expiry_date": "2027-01-31",
+      "snippet": "The React (Next.js) Developer is responsible for designing, developing, and maintaining scalable, high-performance web applications using React.js and Next.js. This role involves building production-ready features, integrating with backend/BFF APIs, ensuring high code quality, and implementing best practices in performance, accessibility, and security. The developer will work closely with the React Lead, UX/UI designers, QA, DevOps, and backend teams to deliver modern web applications aligned with enterprise architecture and business requirements. Key Responsibilities 1. Frontend Development Develop responsive, interactive, and accessible web pages using React.js and Next.js. Implement serve"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Wansom AI",
+      "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
+      "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
+      "apply_url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
+      "location_restrictions": [],
+      "timezone_restrictions": [
+        -11,
+        -10,
+        -9.5,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3.5,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        5.75,
+        6,
+        6.5,
+        7,
+        8,
+        8.75,
+        9,
+        9.5,
+        10,
+        10.5,
+        11,
+        12,
+        12.75,
+        13,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-18",
+      "expiry_date": "2027-01-17",
+      "snippet": "Build the product lawyers use every day: Wansom AI’s research, drafting, and document workspace, from the Next.js front end to the APIs and data layer behind it. Wansom AI is an AI workspace for lawyers and legal teams. You will ship features end to end in a TypeScript, Next.js, and Postgres stack, working closely with product, design, and the AI team to turn legal workflows into fast, reliable software. Originally posted on Himalayas"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Ultahost",
+      "title": "Front-End Developer (Next.js & React.js)",
+      "url": "https://himalayas.app/companies/ultahost/jobs/front-end-developer-next-js-react-js",
+      "apply_url": "https://himalayas.app/companies/ultahost/jobs/front-end-developer-next-js-react-js?utm_source=api",
+      "location_restrictions": [
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": "USD 1100-1500",
+      "date_posted": "2026-11-21",
+      "expiry_date": "2027-01-20",
+      "snippet": "Company: Ultahost Position: Front-End Developer Experience Level: 3+ Years Location: Remote Salary: Competitive (USD) About Ultahost : Ultahost is a leading provider of premium web hosting services, recognized for delivering cutting-edge solutions that empower businesses worldwide. Join our dynamic team and be part of a company dedicated to innovation and excellence. Role Overview We’re seeking a talented Front-End Developer with expertise in Next.js and React.js to create stunning, user-friendly web interfaces. If you’re passionate about delivering exceptional user experiences and thrive in a remote work environment, we want to hear from you! Key Responsibilities Develop, test, and optimize"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "DevFixr",
+      "title": "Fullstack Engineer (Next.js + TypeScript)",
+      "url": "https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript",
+      "apply_url": "https://himalayas.app/companies/devfixr/jobs/fullstack-engineer-next-js-typescript?utm_source=api",
+      "location_restrictions": [
+        "India"
+      ],
+      "timezone_restrictions": [
+        5.5
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-23",
+      "snippet": "This is a remote position. Fullstack Engineer (Next.js + TypeScript) 3–6 Years Experience · Remote (India-Based) · Contract ​ ? About the Role We are building a candidate pool of strong Fullstack Engineers for upcoming client projects across our network. If you have solid hands-on experience with modern web stacks, care about clean code, and are comfortable working with US and UK-based teams — we want to hear from you. Roles are remote, fast-moving, and product-focused. AI tooling experience is increasingly expected across all our client engagements. ? Key Details ? Location: Remote — India-based candidates only ? Hours: US or UK business hours depending on client (flexibility required) ? En"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "uvation",
+      "title": "Frontend Developer (React Js / Next Js)",
+      "url": "https://himalayas.app/companies/uvation/jobs/frontend-developer-react-js-next-js-750756125",
+      "apply_url": "https://himalayas.app/companies/uvation/jobs/frontend-developer-react-js-next-js-750756125?utm_source=api",
+      "location_restrictions": [
+        "Latvia"
+      ],
+      "timezone_restrictions": [
+        2
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": "USD 20-25",
+      "date_posted": "2026-12-16",
+      "expiry_date": "2027-02-14",
+      "snippet": "Job Overview React and Next.js | 4 to 6 years This role is responsible for building reliable, responsive user interfaces from approved designs and API contracts. The developer should be able to deliver features independently, diagnose browser issues and contribute maintainable, well-tested code. Must Have Skills Strong experience with React, Next.js, TypeScript and hooks-based component development. Good understanding of component lifecycle, effects, memoisation and techniques for preventing unnecessary re-renders. Experience with Next.js, Vite or a comparable modern front-end build framework. Experience with Zustand, Redux Toolkit or a similar state-management library, including correct and"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "AWISEE",
+      "title": "Frontend Developer (Next.js / React)",
+      "url": "https://himalayas.app/companies/awisee/jobs/frontend-developer-next-js-react",
+      "apply_url": "https://himalayas.app/companies/awisee/jobs/frontend-developer-next-js-react?utm_source=api",
+      "location_restrictions": [
+        "Armenia"
+      ],
+      "timezone_restrictions": [
+        4
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": "USD 850-1250",
+      "date_posted": "2026-11-28",
+      "expiry_date": "2027-01-13",
+      "snippet": "About AWISEE AWISEE is a fully remote international marketing agency working across Search, Social and AI Visibility for brands in technology, AI, fintech, gaming and consumer. Our team builds the internal products behind the agency: a creator data platform that scans more than 100,000 creator profiles a day, and the tools our influencer marketing team uses to match creators with brands and run campaigns. We are a small team that ships weekly and uses AI tools in everything we build. Team: AI Labs · Experience: 3–5 years · Type: Full-time · Work mode: Remote · Location: Armenia About the role You will build the web applications our influencer marketing team works in every day. The first prod"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "People Profilers Vietnam",
+      "title": "Senior Full Stack Engineer (Next.js/Node.js /Fully Remote)",
+      "url": "https://himalayas.app/companies/people-profilers-vietnam/jobs/senior-full-stack-engineer-next-js-node-js-fully-remote",
+      "apply_url": "https://himalayas.app/companies/people-profilers-vietnam/jobs/senior-full-stack-engineer-next-js-node-js-fully-remote?utm_source=api",
+      "location_restrictions": [
+        "Japan"
+      ],
+      "timezone_restrictions": [
+        9
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-06",
+      "expiry_date": "2027-01-05",
+      "snippet": "About This Job We have released beta version of products on Feb 2022. We are going to expand our engineering team globally and looking for talents who can lead our product team as full stack developers. Work condition Full remote and you can work from all over the world HQ is in Tokyo but professionals can have great collaboration with all remote conditions. Tech Stack Programming Languages Used: TypeScript Frontend: Next.js Backend: Firebase, AWS Required skills and experiences Required skills and experiences More than 4 years experience in React/Next.js using TypeScript More than 4 years experience in server-side development using Node.js Experience of using Firebase/AWS in projects About "
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "SME Careers",
+      "title": "React and Next.js Engineer",
+      "url": "https://himalayas.app/companies/sme-careers/jobs/react-and-next-js-engineer",
+      "apply_url": "https://himalayas.app/companies/sme-careers/jobs/react-and-next-js-engineer?utm_source=api",
+      "location_restrictions": [
+        "Germany",
+        "India",
+        "United States"
+      ],
+      "timezone_restrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        1,
+        5.5,
+        14
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Mid-level"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-03",
+      "expiry_date": "2027-02-01",
+      "snippet": "As a React / Next.js Engineer, you will work remotely on an hourly paid basis to review AI-generated React/Next.js code, frontend architectures, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning for complex engineering problems. You will assess solutions for correctness, clarity, accessibility, security, performance, and adherence to the prompt; identify issues in React rendering behavior, state management, SSR/SSG/ISR, routing/data fetching, hydration, caching, and bundle performance; fact-check technical information; write high-quality explanations and model solutions that demonstrate best practices; and rate and compare multip"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Huzzle",
+      "title": "Senior Fullstack Engineer - TypeScript / Next.js / Supabase",
+      "url": "https://himalayas.app/companies/huzzle/jobs/senior-fullstack-engineer-typescript-next-js-supabase",
+      "apply_url": "https://himalayas.app/companies/huzzle/jobs/senior-fullstack-engineer-typescript-next-js-supabase?utm_source=api",
+      "location_restrictions": [
+        "Bosnia and Herzegovina"
+      ],
+      "timezone_restrictions": [
+        1
+      ],
+      "employment_type": "Contractor",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-11-19",
+      "expiry_date": "2026-12-24",
+      "snippet": "About Huzzle At Huzzle , we connect exceptional talent with top opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients include startups, digital agencies, and tech platforms in industries such as SaaS, MarTech, FinTech, and HealthTech. Unlike an outsourcing agency, we place you directly with a client where you’re hired in-house as a valued member of their team. About the Company Our client is a fast-growing technology company building multiple SaaS platforms across AI, healthcare, and data intelligence. Their core product is a multi-tenant AI-powered platform designed to enhance sales intelligence and call analysis, alongside a HIPAA-aware healthcare"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Mindera",
+      "title": "Senior Frontend Software Engineer - React.Js and Next.Js",
+      "url": "https://himalayas.app/companies/mindera/jobs/senior-frontend-software-engineer-react-js-and-next-js",
+      "apply_url": "https://himalayas.app/companies/mindera/jobs/senior-frontend-software-engineer-react-js-and-next-js?utm_source=api",
+      "location_restrictions": [
+        "Morocco"
+      ],
+      "timezone_restrictions": [
+        0
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-14",
+      "expiry_date": "2027-02-12",
+      "snippet": "Here at Mindera Morocco , we are continuously developing a fantastic team, and would love it for you to join us. We are looking for a Senior Frontend Software Engineer who not only brings strong technical skills but also excels in team fit, communication, and collaboration. You will be responsible for designing and building high-performance, secure, and scalable front-end solutions — with a strong focus on React and Next.js , along with server-side rendering concepts (e.g., Node.js) to create seamless, isomorphic applications. If you are approachable, communicate clearly, and enjoy working in a collaborative and positive team environment, we’d love to hear from you. National and internationa"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "CommIT",
+      "title": "Senior React Engineer (Next.js)",
+      "url": "https://himalayas.app/companies/commit/jobs/senior-react-engineer-next-js-659788835",
+      "apply_url": "https://himalayas.app/companies/commit/jobs/senior-react-engineer-next-js-659788835?utm_source=api",
+      "location_restrictions": [
+        "Armenia"
+      ],
+      "timezone_restrictions": [
+        4
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-13",
+      "expiry_date": "2027-02-11",
+      "snippet": "Description We’re a high-growth fintech startup building products for the financial markets, and we’re looking for a senior Senior React Engineer (Next.js) to own our most critical frontend experiences. You’ll partner closely with product and design to ship intuitive, high-performance interfaces, and help us scale to millions of users. What you’ll do: Design, build, and ship high-performance, responsive web UIs Partner with product managers, designers, and analysts to translate user needs into elegant product experiences Plan and execute short- and long-term roadmaps balancing user impact, technical quality, and delivery speed Raise the bar through code reviews, mentoring, and improvements t"
+    },
+    {
+      "source": "himalayas",
+      "category": "fullstack",
+      "company": "Madiff",
+      "title": "Golang Developer - Remote",
+      "url": "https://himalayas.app/companies/madiff/jobs/golang-developer-remote",
+      "apply_url": "https://himalayas.app/companies/madiff/jobs/golang-developer-remote?utm_source=api",
+      "location_restrictions": [
+        "Portugal"
+      ],
+      "timezone_restrictions": [
+        -1,
+        0
+      ],
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-07",
+      "expiry_date": "2027-02-05",
+      "snippet": "This is a remote position; Development of the Code of highest quality; Knowledge sharing and team working; Taking active part in design of new functionalities; Requirements 5+ years professional experience; Professional experience in Golang development; Fullstack development experience; Experience working with agile methodologies; Fluency in written and spoken English. Benefits Attractive and transparent remuneration system; Stable employment; Professional development in an international environment; Additional benefits package; The ability to implement your own ideas; Good work atmosphere. Originally posted on Himalayas"
+    },
+    {
+      "source": "remotive",
+      "category": "fullstack",
+      "company": "Lemon.io",
+      "title": "Senior React Full-stack Developer",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "location_restrictions": [
+        "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "full_time",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-18",
+      "expiry_date": "",
+      "tags": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++",
+        "fullstack",
+        "golang",
+        "ios",
+        "java",
+        "magento",
+        "node.js",
+        "php",
+        "python",
+        "react",
+        "react js",
+        "ruby/rails"
+      ],
+      "snippet": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers fr"
+    },
+    {
+      "source": "remotive",
+      "category": "fullstack",
+      "company": "Mitre Media",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "location_restrictions": [
+        "USA, Canada, USA timezones"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "full_time",
+      "seniority": [],
+      "salary": "$170k - $200k",
+      "date_posted": "2026-12-14",
+      "expiry_date": "",
+      "tags": [
+        "api",
+        "CSS",
+        "docker",
+        "elasticsearch",
+        "fullstack",
+        "html",
+        "javascript",
+        "kubernetes",
+        "postgresql",
+        "react",
+        "ror",
+        "ruby/rails",
+        "AI/ML",
+        "CAD",
+        "advertising"
+      ],
+      "snippet": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time. Our users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of d"
+    },
+    {
+      "source": "remotive",
+      "category": "fullstack",
+      "company": "Fluence International, Inc.",
+      "title": "Full-Stack Developer",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "location_restrictions": [
+        "Worldwide"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "contract",
+      "seniority": [],
+      "salary": "$3.5k–$5k/month",
+      "date_posted": "2026-11-29",
+      "expiry_date": "",
+      "tags": [
+        "admin",
+        "api",
+        "AWS",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "fullstack",
+        "javascript",
+        "react",
+        "security",
+        "UI/UX",
+        "AI/ML",
+        "automation",
+        "documentation"
+      ],
+      "snippet": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do Build and maintain full-stack web applications using React and Next.js . Architect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experience is"
+    },
+    {
+      "source": "remotive",
+      "category": "fullstack",
+      "company": "Steward Web Development",
+      "title": "WordPress Theme & Plugin Developer",
+      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+      "location_restrictions": [
+        "Americas, LATAM, Canada, USA timezones"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "contract",
+      "seniority": [],
+      "salary": "$57K - $67K",
+      "date_posted": "2026-11-24",
+      "expiry_date": "",
+      "tags": [
+        "fullstack",
+        "wordpress",
+        "OOP",
+        "themes"
+      ],
+      "snippet": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity). This is a contract role for full-time work over a 5 month contract. However, you'll work as if you were a full-time employee, participating in team meetings, communicating via Slack, and coordinating with other people on our team. Key Responsibilities Build custom WordPress themes that closely match designs with meticulous attention to detail Develop custom WordPress plugins with clean, well-st"
+    },
+    {
+      "source": "remoteok",
+      "category": "fullstack",
+      "company": "CrowdStrike",
+      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+      "location_restrictions": [
+        "US Only"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-21",
+      "expiry_date": "",
+      "tags": [
+        "programming"
+      ],
+      "snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers"
+    },
+    {
+      "source": "remoteok",
+      "category": "fullstack",
+      "company": "NVIDIA",
+      "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+      "location_restrictions": [
+        "US Only"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-20",
+      "expiry_date": "",
+      "tags": [
+        "programming"
+      ],
+      "snippet": "We are looking for a Senior Software Engineer to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently. What You Will Be Doing: Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin. Develop a web-based solution that manages, operates and monitors our distributed storage. Work closel"
+    },
+    {
+      "source": "remoteok",
+      "category": "fullstack",
+      "company": "CrowdStrike",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "location_restrictions": [
+        "US Only"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-18",
+      "expiry_date": "",
+      "tags": [
+        "programming"
+      ],
+      "snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers"
+    },
+    {
+      "source": "remoteok",
+      "category": "fullstack",
+      "company": "Motorola Solutions",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "location_restrictions": [
+        "Latin America"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-18",
+      "expiry_date": "",
+      "tags": [
+        "programming"
+      ],
+      "snippet": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration thatâs critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, Sou"
+    },
+    {
+      "source": "remoteok",
+      "category": "fullstack",
+      "company": "NVIDIA",
+      "title": "Staff Software Engineer, Full Stack",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+      "location_restrictions": [
+        "US Only"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-17",
+      "expiry_date": "",
+      "tags": [
+        "programming"
+      ],
+      "snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact o"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "hims &#038; hers",
+      "title": "Staff Software Engineer (Full-stack/Backend)",
+      "url": "https://jobicy.com/jobs/155988-staff-software-engineer-full-stack-backend",
+      "apply_url": "https://jobicy.com/jobs/155988-staff-software-engineer-full-stack-backend",
+      "location_restrictions": [
+        "USA"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-21",
+      "expiry_date": "",
+      "snippet": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are the same, so we provide access to personalized care designed for results. By normalizing health & wellness challenges and innovating on their solutions, we’re making better health outcomes easier to achieve. Hims & Hers is a public company, traded on the NYSE under the ticker symbol “HIMS.” To learn more about the brand and offerings, you can visit hims.com/about and h"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Flipturn",
+      "title": "Senior Software Engineer, Full-Stack",
+      "url": "https://jobicy.com/jobs/170174-senior-software-engineer-full-stack-4",
+      "apply_url": "https://jobicy.com/jobs/170174-senior-software-engineer-full-stack-4",
+      "location_restrictions": [
+        "USA"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-20",
+      "expiry_date": "",
+      "snippet": "About us The rapid transition to electric vehicles (EVs) is the biggest change in transportation since the Model T. Flipturn is building the EV charging and energy platform for the next generation of sustainable transportation. We're already working with the largest forward-thinking Fortune 500 EV fleets across trucking, transit, and autonomous. Flipturn is now a part of Einride , a global company revolutionizing transportation by showing the world a new way to move, based on the latest digital, electric and autonomous technologies. Through a suite of EV charging and fleet solutions and freight capacity as a service operations, Einride enables businesses around the world to accelerate toward"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer - Creative Agents",
+      "url": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
+      "apply_url": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
+      "location_restrictions": [
+        "Europe"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-20",
+      "expiry_date": "",
+      "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testi"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "url": "https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2",
+      "apply_url": "https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2",
+      "location_restrictions": [
+        "Europe,  USA"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-20",
+      "expiry_date": "",
+      "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testi"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
+      "apply_url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
+      "location_restrictions": [
+        "Europe,  USA"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-20",
+      "expiry_date": "",
+      "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testi"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer - ElevenMusic",
+      "url": "https://jobicy.com/jobs/163113-full-stack-engineer-elevenmusic",
+      "apply_url": "https://jobicy.com/jobs/163113-full-stack-engineer-elevenmusic",
+      "location_restrictions": [
+        "Denmark,  France,  Netherlands,  Poland,  UK,  USA"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-19",
+      "expiry_date": "",
+      "snippet": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testi"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Limbic",
+      "title": "Senior Full-stack Engineer",
+      "url": "https://jobicy.com/jobs/153380-senior-full-stack-engineer-2",
+      "apply_url": "https://jobicy.com/jobs/153380-senior-full-stack-engineer-2",
+      "location_restrictions": [
+        "Canada"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-19",
+      "expiry_date": "",
+      "snippet": "Description Limbic's vision is to ensure the highest quality therapy is accessible to everyone, everywhere. The way we do that is by deploying AI responsibly, using it to augment clinical care and reduce barriers to accessing therapy at scale. Limbic is already used extensively in Talking Therapies in the UK, and now expanding operations in the US market. Every day, thousands of patients already interact with Limbic, making therapy more accessible. Limbic goes beyond replacing existing processes with AI and helps people recover from their mental health challenges who otherwise would not have. We're seeking a Senior Full-stack Engineer who's motivated by seeing their work change outcomes for "
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Inato",
+      "title": "Product Engineer",
+      "url": "https://jobicy.com/jobs/162983-product-engineer-2",
+      "apply_url": "https://jobicy.com/jobs/162983-product-engineer-2",
+      "location_restrictions": [
+        "France"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-18",
+      "expiry_date": "",
+      "snippet": "Who We Are Inato is a Tech for Good company striving to bring clinical research to each and every patient, regardless of who they are or where they live. To do this, we’ve built an AI-powered platform that changes how pharmaceutical companies and doctors around the world collaborate to bring medical breakthroughs to patients. Leading companies and over 5,500 research sites rely on Inato to increase patient access, improve representation in trials, and deliver life-changing treatments to patients faster. Drug development is a challenging, intellectually complex, and rewarding endeavor. We are a growing team of passionate pharmaceutical experts, software and AI engineers, professional services"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "A Place For Mom",
+      "title": "Senior Software Engineer - Lead Platform",
+      "url": "https://jobicy.com/jobs/162947-senior-software-engineer-lead-platform",
+      "apply_url": "https://jobicy.com/jobs/162947-senior-software-engineer-lead-platform",
+      "location_restrictions": [
+        "USA"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Director"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-18",
+      "expiry_date": "",
+      "snippet": "The Position: We are seeking a proactive and highly skilled Senior Software Engineer to join our high-impact Lead Platform engineering team. This team designs and scales the mission-critical systems responsible for lead capture, intelligent routing, and real-time tracking. These solutions directly empower our senior living advisors with the seamless tools and actionable data insights required to connect families with tailored, compassionate care options. This position is fully remote, however the candidate must live and be authorized to work in the United States. The Lead Platform team is actively engineering modern, Advisor-facing experiences using NestJS, Node.js, and React. Reporting to t"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Logz.io",
+      "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
+      "url": "https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team",
+      "apply_url": "https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team",
+      "location_restrictions": [
+        "Poland"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Contract",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-17",
+      "expiry_date": "",
+      "snippet": "About Logz.io At Logz.io, we’re redefining observability for the age of AI. Trusted by 1,000+ customers worldwide, our platform helps engineering teams monitor, troubleshoot, and secure complex cloud environments. Now, with OrionIQ, we’re taking the next step toward AI-powered observability that doesn’t just detect problems, but helps teams understand and resolve them. About the Role Our team owns the full user-facing experience of the Logz.io platform. You will build features from the API to the UI with React, TypeScript and Node.js. You will work closely with product managers and senior engineers, and you will own your features from design to production. What You Will Do Use AI tools every"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Felix Health",
+      "title": "Sr. Software Engineer",
+      "url": "https://jobicy.com/jobs/169620-sr-software-engineer-7",
+      "apply_url": "https://jobicy.com/jobs/169620-sr-software-engineer-7",
+      "location_restrictions": [
+        "Canada"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-17",
+      "expiry_date": "",
+      "snippet": "About Felix Founded in 2019, Felix is a digital healthcare company that puts the patient in control of their own health and well-being. We’re passionate about building technology and beautiful customer experiences to make healthcare more accessible (and more enjoyable) for all Canadians. Felix is Canada's first end-to-end healthcare experience, providing online treatment, prescription delivery and ongoing care. We deliver care across a growing range of daily health categories such as weight loss, birth control, menopause, erectile dysfunction, acne and more. ‍ Description We are looking for Intermediate and Senior Engineers to join the Felix Engineering team! You will write the code and buil"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "AE Studio",
+      "title": "Product Engineer (AI Driven)",
+      "url": "https://jobicy.com/jobs/162678-product-engineer-ai-driven",
+      "apply_url": "https://jobicy.com/jobs/162678-product-engineer-ai-driven",
+      "location_restrictions": [
+        "Brazil"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-17",
+      "expiry_date": "",
+      "snippet": "AE Studio is a development, data science, and design studio that works closely with founders and executives to create custom software and machine learning solutions. We build products, platforms, and internal ventures that increase agency for all conscious beings. We combine world-class software engineering, AI expertise, and product design to ship ambitious projects that matter. We’re looking for a Full-Stack Developer who bridges modern web engineering with practical AI; someone who can design, build, and ship production-ready, AI-powered applications while maintaining the standards of a top-tier software developer. What You’ll Do Design and ship end-to-end applications from prototype to p"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer - Poland",
+      "url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland",
+      "apply_url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland",
+      "location_restrictions": [
+        "Poland"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-16",
+      "expiry_date": "",
+      "snippet": "ElevenLabs was founded by two Poles, and we're now building our strongest engineering teams in Poland. Teams here own products used by millions and some of the hardest problems in AI, with the autonomy to set direction and ship fast. We back our people in becoming recognised technical pioneers whose work is seen worldwide. If you've built something genuinely hard and can show it, this could be the most ambitious work of your career, done from Poland. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the w"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
+      "url": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland",
+      "apply_url": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland",
+      "location_restrictions": [
+        "Poland"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-16",
+      "expiry_date": "",
+      "snippet": "ElevenLabs was founded by two Poles, and we're now building our strongest engineering teams in Poland. Teams here own products used by millions and some of the hardest problems in AI, with the autonomy to set direction and ship fast. We back our people in becoming recognised technical pioneers whose work is seen worldwide. If you've built something genuinely hard and can show it, this could be the most ambitious work of your career, done from Poland. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the w"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+      "url": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland",
+      "apply_url": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland",
+      "location_restrictions": [
+        "Poland"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-16",
+      "expiry_date": "",
+      "snippet": "ElevenLabs was founded by two Poles, and we're now building our strongest engineering teams in Poland. Teams here own products used by millions and some of the hardest problems in AI, with the autonomy to set direction and ship fast. We back our people in becoming recognised technical pioneers whose work is seen worldwide. If you've built something genuinely hard and can show it, this could be the most ambitious work of your career, done from Poland. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the w"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Oowlish Technology",
+      "title": "Senior Software Engineer (Full Stack | Node.js & React | AI Focus)",
+      "url": "https://jobicy.com/jobs/162431-senior-software-engineer-full-stack-node-js-react-ai-focus-2",
+      "apply_url": "https://jobicy.com/jobs/162431-senior-software-engineer-full-stack-node-js-react-ai-focus-2",
+      "location_restrictions": [
+        "Argentina,  Brazil,  Mexico"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-16",
+      "expiry_date": "",
+      "snippet": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and pro"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Anima",
+      "title": "Product Engineer (all levels)",
+      "url": "https://jobicy.com/jobs/162100-product-engineer-all-levels",
+      "apply_url": "https://jobicy.com/jobs/162100-product-engineer-all-levels",
+      "location_restrictions": [
+        "UK"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-15",
+      "expiry_date": "",
+      "snippet": "I quit medicine because I kept watching patients die needlessly, for avoidable reasons. In almost every case, the medical knowledge and clinicians were there. It was the system that failed: the way information moved, decisions got routed, and fragmented teams and data turned solvable problems into tragedy. I started Anima to change that. Our mission is human wellbeing, and we believe personalised medicine will transform it. Our founding insight is that getting there requires a system that learns continuously from care and its outcomes, optimising for human wellbeing. Building that learning engine is the opportunity at the heart of Anima. We're now in 1,000+ clinics across 5 product lines, se"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Spotify",
+      "title": "Senior Fullstack Engineer",
+      "url": "https://jobicy.com/jobs/155655-senior-fullstack-engineer-3",
+      "apply_url": "https://jobicy.com/jobs/155655-senior-fullstack-engineer-3",
+      "location_restrictions": [
+        "Sweden,  UK"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-19",
+      "expiry_date": "",
+      "snippet": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work, creating the infrastructure, tooling, frameworks, and capabilities needed to welcome a billion customers. Our team builds Groove, a platform that helps thousands of employees plan, coordinate, and deliver work across Spotify. From initiative tracking to dependency management and collaborative planning, Groove helps teams stay aligned and execute with confidence. We're a small, cross-functional engineering team focused on building thoughtful tools that reduce friction"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "PolicyMe",
+      "title": "Senior Software Engineer",
+      "url": "https://jobicy.com/jobs/169411-senior-software-engineer-38",
+      "apply_url": "https://jobicy.com/jobs/169411-senior-software-engineer-38",
+      "location_restrictions": [
+        "Canada"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-16",
+      "expiry_date": "",
+      "snippet": "Overview of the role We’re on a mission to modernize insurance, making it simpler, more accessible, and customer-first. The insurance industry is a $1T market that’s remained largely untouched by the digital revolution, and PolicyMe is here to change that. As a remote-first, Toronto-based startup with big ambitions, we’re building the future of insurance in Canada and beyond. We're building a groundbreaking new product line that will transform the insurance broker experience through AI and machine learning. As an AI-Driven Full Stack Engineer, you'll be part of a team charting new territory - designing and implementing intelligent systems that automate manual processes and unlock powerful da"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Pleo",
+      "title": "Senior Fullstack Data Analyst (Commercial Analytics)",
+      "url": "https://jobicy.com/jobs/169202-senior-fullstack-data-analyst-commercial-analytics-2",
+      "apply_url": "https://jobicy.com/jobs/169202-senior-fullstack-data-analyst-commercial-analytics-2",
+      "location_restrictions": [
+        "Denmark,  Portugal,  Spain,  UK"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-15",
+      "expiry_date": "",
+      "snippet": "About Pleo At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork that comes with expense management needs to move out the way. That’s why we built a spend management platform that streamlines the whole process, from employee spending to approvals and reconciliation. Finance teams get clarity and control of all the numbers and data in one place and employees get an experience that they actually enjoy. The word “Pleo” in Greek means “more than you’d expect,” and that mindset has driven our growth since 201"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Brafton",
+      "title": "Full Stack Developer (Frontend-Focused) - Canada",
+      "url": "https://jobicy.com/jobs/155840-full-stack-developer-frontend-focused-canada",
+      "apply_url": "https://jobicy.com/jobs/155840-full-stack-developer-frontend-focused-canada",
+      "location_restrictions": [
+        "Canada"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-20",
+      "expiry_date": "",
+      "snippet": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement and leads for our clients. Our teams continuously build expertise across new media formats, including video, blogs, infographics and web design. We're looking for a Full Stack Developer who loves building clean, performant interfaces and knows their way around a CMS well enough to make the backend work for the frontend, not against it. You'll spend most of your time in HTML, CSS/SASS, and JavaScript — building custom "
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Brafton",
+      "title": "Full Stack Developer (Frontend-Focused) - Mexico",
+      "url": "https://jobicy.com/jobs/155665-full-stack-developer-frontend-focused-mexico",
+      "apply_url": "https://jobicy.com/jobs/155665-full-stack-developer-frontend-focused-mexico",
+      "location_restrictions": [
+        "Mexico"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Contract",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-19",
+      "expiry_date": "",
+      "snippet": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement and leads for our clients. Our teams continuously build expertise across new media formats, including video, blogs, infographics and web design. We're looking for a Full Stack Developer who loves building clean, performant interfaces and knows their way around a CMS well enough to make the backend work for the frontend, not against it. You'll spend most of your time in HTML, CSS/SASS, and JavaScript — building custom "
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Brafton",
+      "title": "Full Stack Developer (Frontend-Focused) - Brazil",
+      "url": "https://jobicy.com/jobs/155661-full-stack-developer-frontend-focused-brazil",
+      "apply_url": "https://jobicy.com/jobs/155661-full-stack-developer-frontend-focused-brazil",
+      "location_restrictions": [
+        "Brazil"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Contract",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-19",
+      "expiry_date": "",
+      "snippet": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement and leads for our clients. Our teams continuously build expertise across new media formats, including video, blogs, infographics and web design. We're looking for a Full Stack Developer who loves building clean, performant interfaces and knows their way around a CMS well enough to make the backend work for the frontend, not against it. You'll spend most of your time in HTML, CSS/SASS, and JavaScript — building custom "
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Supabase",
+      "title": "Software Engineer - Auth",
+      "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+      "apply_url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+      "location_restrictions": [
+        "Anywhere"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-19",
+      "expiry_date": "",
+      "snippet": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role Auth , written in Go (server) and with client libraries for TypeScript , SSR and for other frameworks and technologies, is one of the most popular products in the Supabase stack. We are seeking someone to help us build new and maintain existing Auth features. What you’ll be responsible for Designing and implementing secure, scalable authentication features in Go and TypeScript. Working across the stack: f"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Civis Analytics",
+      "title": "Software Engineer (Contract)",
+      "url": "https://jobicy.com/jobs/169772-software-engineer-contract",
+      "apply_url": "https://jobicy.com/jobs/169772-software-engineer-contract",
+      "location_restrictions": [
+        "USA"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Contract",
+      "seniority": [
+        "Any"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-18",
+      "expiry_date": "",
+      "snippet": "Please note that candidates must currently live in the following states: DC, Florida, Illinois, Maryland, Michigan, North Carolina, New York, Pennsylvania, Texas, Vermont. Virginia Civis is hiring a Software Engineer (Contract) to build and ship high-quality software across the full stack in service of our clients' most important missions. This is a 6-month contract role for an early-career engineer who is ready to work across the stack. React on the front end, Python/Ruby/Node on the back end, and SQL alongside a team of engineers, designers, and product managers who care deeply about what they build and who they build it for. Responsibilities Develop high-quality software Support and colla"
+    },
+    {
+      "source": "jobicy",
+      "category": "fullstack",
+      "company": "Aker Systems",
+      "title": "Lead Full Stack Engineer",
+      "url": "https://jobicy.com/jobs/170154-lead-full-stack-engineer",
+      "apply_url": "https://jobicy.com/jobs/170154-lead-full-stack-engineer",
+      "location_restrictions": [
+        "UK"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [
+        "Senior"
+      ],
+      "salary": null,
+      "date_posted": "2026-12-20",
+      "expiry_date": "",
+      "snippet": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the enterprise. Our proprietary technology solutions drive performance and reduce costs while helping our clients to improve the management and sharing of data across their organisations. In 2024, Aker Systems won the Breakthrough Culture Awards highlighting growth companies putting culture first. In 2020 Aker Systems was recognised as a ‘One to Watch’ on the Sunday Times Tech Track. The Company was als"
+    },
+    {
+      "source": "workingnomads",
+      "category": "fullstack",
+      "company": "lemon.io",
+      "title": "Senior Vue Developer",
+      "url": "https://www.workingnomads.com/job/go/2087212/",
+      "apply_url": "https://www.workingnomads.com/job/go/2087212/",
+      "location_restrictions": [
+        "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-10",
+      "expiry_date": "",
+      "tags": [
+        "vuejs",
+        "typescript",
+        "javascript",
+        "back-end"
+      ],
+      "snippet": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior Vue Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based. You join the client’s team and work as part of it. Direct hire: some clients hire engineers full-time, and we support you through the process. Because companies trust our vetting, applying through Lemon.io is often a shortcut. You get to the client faster than going through their full hiring process on"
+    },
+    {
+      "source": "workingnomads",
+      "category": "fullstack",
+      "company": "Proxify",
+      "title": "Senior Fullstack Developer (React.js / Node.js)",
+      "url": "https://www.workingnomads.com/job/go/2086569/",
+      "apply_url": "https://www.workingnomads.com/job/go/2086569/",
+      "location_restrictions": [
+        "Time zone: CET (+/- 3 hours)"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-10",
+      "expiry_date": "",
+      "tags": [
+        "nodejs",
+        "react",
+        "mongodb",
+        "architecture",
+        "sql",
+        "english"
+      ],
+      "snippet": "About us: Talent has no borders. Proxify's mission is to connect top developers around the world with opportunities they deserve. So, it doesn't matter where you are; we are here to help you fast-track your independent career in the right direction. 🙂 Since our launch, Proxify's developers have successfully worked with 1200+ happy clients to build their products and growth features. 5000+ talented developers trust Proxify and its network to fulfill their dreams and objectives. Proxify is shaped by a global network of supportive, talented developers interested in remote full-time jobs. Our Glassdoor (4.5/5) and Trustpilot (4.8/5) ratings reflect the trust developers place in us and our commit"
+    },
+    {
+      "source": "arbeitnow",
+      "category": "fullstack",
+      "company": "notara GmbH",
+      "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "location_restrictions": [
+        "Berlin"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-21",
+      "expiry_date": "",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "snippet": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgängen. Dazu kommen digitale Akten und die Urkundenerstellung - eingebunden in Word, Outlook und die bestehende Notarsoftware. Wir wachsen und bauen dafür ein Inhouse-Engineering-Team auf. Als Engineering Lead führst du unser Entwicklungsteam und schreibst gleichzeitig selbst Code. Du kommst in ein Team aus drei festen Engineers und Product, das in den nächsten Monaten wachsen wird. Kurze Wege, direkter Draht zur Geschäftsführung, technische"
+    },
+    {
+      "source": "arbeitnow",
+      "category": "fullstack",
+      "company": "notara GmbH",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "location_restrictions": [
+        "Berlin"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-21",
+      "expiry_date": "",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "snippet": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgängen. Dazu kommen digitale Akten und die Urkundenerstellung - eingebunden in Word, Outlook und die bestehende Notarsoftware. Wir wachsen und bauen dafür ein Inhouse-Engineering-Team auf. Als Junior Product Engineer verantwortest du Funktionen vom Problem im Kanzleialltag bis zur fertigen Lösung - mit echtem Einfluss auf Produkt, Architektur und Tempo. Aufgaben - Du verantwortest Funktionen von Anfang bis Ende: Du verstehst das Problem, ent"
+    },
+    {
+      "source": "wwr_all",
+      "category": "fullstack",
+      "company": "FansAPI",
+      "title": "Technical Support Engineer (Laravel/PHP)",
+      "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "location_restrictions": [
+        "Anywhere in the World"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "Tue, 15 Dec 2026",
+      "expiry_date": "",
+      "snippet": "Headquarters: Tallinn, Estonia URL: https://fansapi.com Contractor (B2B), remote. Europe or the Americas preferred. We mainly need coverage of US time zones. You're a developer who likes helping customers of every technical level, from senior developers to people building their first integration with AI coding tools. Our AI handles most of our support. You'll support our customers at L1 and L2 for everything the AI doesn't resolve, debugging our API and webhooks with them, and you'll build the support tooling that keeps the same problems from coming back. Over time, we expect you to grow into handling L3 as well, with deeper debugging and fixes in our codebase. About us FansAPI is an API com"
+    },
+    {
+      "source": "wwr_all",
+      "category": "fullstack",
+      "company": "Proxify AB",
+      "title": "Senior Fullstack Developer (React.js / Node.js)",
+      "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location_restrictions": [
+        "Anywhere in the World"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "Thu, 19 Nov 2026",
+      "expiry_date": "",
+      "snippet": "Headquarters: Sweden URL: http://career.proxify.io The Role: We are looking for a Senior Fullstack Developer skilled in React.js and Node.js for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products. What we are looking for: 5+ years experience as a Fullstack Developer. Backend experience with: Node.js Microservices architecture Database experience with: SQL MongoDB Intermediate-advanced English Nice-to-have: Located in CET timezone (+/- 3 hours). Database Architecture knowledge. Responsibilities: Ability to build libraries and frameworks of reusable efficient code. Competence in desig"
+    },
+    {
+      "source": "wwr_all",
+      "category": "fullstack",
+      "company": "Yooli",
+      "title": "FULL TIME: Software Engineer Position - React and Rest",
+      "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location_restrictions": [
+        "Anywhere in the World"
+      ],
+      "timezone_restrictions": [],
+      "employment_type": "Full-Time",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "Wed, 05 Aug 2026",
+      "expiry_date": "",
+      "snippet": "Headquarters: Australia URL: http://yooli.co Job description We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare. This critical role involves developing, integrating, and optimising our backend and database systems. You will work closely with our Chief Engineer and CTO to build and refine our software solutions, ensuring they remain at the cutting edge of innovation. Your Role: Develop and maintain robust backend services using NestJS and Node.js , ensuring top-tier performance and security. Design and manage efficient REST API endpoints to optimise interactions with our SQL database. Collaborate with cro"
+    },
+    {
+      "source": "hn_2026-12-01",
+      "category": "fullstack",
+      "company": "Osean Labs K.K.",
+      "title": "Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We wo",
+      "url": "https://news.ycombinator.com/item?id=50916734",
+      "apply_url": "https://news.ycombinator.com/item?id=50916734",
+      "location_restrictions": [],
+      "timezone_restrictions": [],
+      "employment_type": "",
+      "seniority": [],
+      "salary": null,
+      "date_posted": "2026-12-16",
+      "expiry_date": "",
+      "snippet": "Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities. We're looking for experienced software developers to contribute to programming-focused AI projects. Work includes writing code examples, reviewing AI-generated code, creating programming challenges and test cases, and evaluating model responses. We're open to full-stack, backend, frontend, and other software engineering backgrounds. Strong proficiency in Python, JavaScript, TypeScript, Go, Rust, Java, C++, or other programming languages is welcome. 3+ years of professional software development experience required. No prior AI or machine learning experience is necessary. Remote, flexible "
+    }
+  ]
+}

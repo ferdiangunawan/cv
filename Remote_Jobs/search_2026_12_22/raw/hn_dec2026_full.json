@@ -1,0 +1,106 @@
+{
+  "info": {
+    "story_id": "50716606",
+    "title": "Ask HN: Who is hiring? (December 2026)",
+    "created_at": "2026-12-01T16:01:40Z",
+    "total_comments": 228
+  },
+  "matches": [
+    {
+      "id": 50716810,
+      "created_at": "2026-12-01",
+      "url": "https://news.ycombinator.com/item?id=50716810",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "Affitor | Software Engineer Intern | San Francisco Bay Area | ONSITE (hybrid: remote most of the week, in person weekly) | INTERNS | https://affitor.com/careers/engineer-intern?utm_source=hn Affitor is the AI-native affiliate network: AI and software companies grow through partners, from affiliates and creators to AI agents. We earn a share only after their partners bring revenue. Tracking accuracy is the core of the product, because a sale we miss is income a partner never receives. What you'll work on, shipping real production code with the founder: - Tracking: count every click, lead, sale and refund exactly once, and write the tests that prove it. - Payments: brand invoices, partner commissions and payouts worldwide, right to the cent. - MCP and integrations: the tools AI agents use to work with Affitor, plus our SDK, CLI and docs. - Small PRs that go to production after review, with AI coding agents doing much of the typing and you checking every line. Who: students and recent grads in the Bay Area who use AI coding agents every day and can show a bug they caught in code an agent wrote. Part-time during the school year (up to 20 h/week), full-time in summer. OPT/CPT accepted Stack: TypeScript, Node.js, Next.js, Strapi 5, PostgreSQL, Stripe. Apply: https://affitor.com/careers/engineer-intern?utm_source=hn (or careers@affitor.com). We reply within 5 business days"
+    },
+    {
+      "id": 50718432,
+      "created_at": "2026-12-01",
+      "url": "https://news.ycombinator.com/item?id=50718432",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "Namespace | San Francisco, CA / New York, NY / Zurich, Switzerland / Germany / United Kingdom | Full-time | REMOTE or HYBRID (Switzerland) | https://namespace.so At Namespace, we’re building a global, vertically integrated infra stack (custom server racks, scheduler, and much more) for the next wave of software development. We’re hiring for the following openings * Security Engineer * Product Engineer * Infrastructure Software Engineer * DevOps Engineer * Customer-Facing Software Engineer * Technical Project Manager * Senior Data Center Operations Manager * Account Manager * Account Executive Today, we power software development for SpaceXAI, Ramp, Sierra, Fal, Vanta, Framer, ElevenLabs, and many more. Come work see what we're building! Apply at: https://namespace.so/careers"
+    },
+    {
+      "id": 50759507,
+      "created_at": "2026-12-04",
+      "url": "https://news.ycombinator.com/item?id=50759507",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "CORTEX | REMOTE (UK) | Staff Engineer, Software Engineer, Product Engineer, Business Operations Lead | £45k–£175k | Equity https://www.cortex-labs.ai We're building an open, sovereign AI platform that enables organisations to own and control their AI, data, models and agents, running on infrastructure of their choosing. Our first customers are in UK defence and national security. We're an early-stage company working across distributed systems, model training and fine-tuning, agent orchestration, secure execution environments and complex analytical interfaces. We're hiring: - Staff Engineer (£150–175k): Hands-on technical leadership, architecture and solving difficult engineering problems across the platform. - Software Engineer (Core) (£80–100k):* Distributed systems, backend services, AI infrastructure, model training and security. - Product Engineer (Frontend & UX) (£80–100k): Own problems from user research and interaction design through to production software. Maps, graphs, collaborative documents and AI-native interfaces. - Business Operations Lead (£45–75k): Own business operations and build agentic systems to help the company scale. Our stack includes Rust, TypeScript, React, PostgreSQL, Neo4j, Temporal, Kubernetes, gVisor, OpenFGA and AWS. We're building an open platform because we believe organisations should have control over their AI capabilities without being locked"
+    },
+    {
+      "id": 50785111,
+      "created_at": "2026-12-06",
+      "url": "https://news.ycombinator.com/item?id=50785111",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000/month Hi, I'm James (Germany, TUM/Oxford). We're a 15-person AI sound lab building tools used by 4 million music producers. Our goal is to make music production more creative with AI rather than replacing producers. Small team, no corporate politics, just people who care about what they build. On the web side it's you and one other developer working directly with me to build our new product from scratch. I'm looking for someone who can own things end to end, with strong product taste and solid first-principles engineering underneath (clean schemas, fast queries, global audio delivery, reliability, per-request cost). Ideally you also genuinely love music, or have produced music / played around in a DAW yourself at some point. Stack: TypeScript end to end, Next.js and React on Cloudflare Workers, Hono, PostgreSQL (PlanetScale, Drizzle), R2, Queues and Workflows, GPU inference on RunPod. Looking for 5+ years building web products and at least one you owned end to end with real users. Since we're pre-launch on this product, current compensation is USD 3,000/month (remote, full-time, contractor-based). Fast process: short call + task, answer within days. Apply: email jamesdohn@protonmail.com with: 1. Who you are + CV (and any music"
+    },
+    {
+      "id": 50807781,
+      "created_at": "2026-12-08",
+      "url": "https://news.ycombinator.com/item?id=50807781",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "Serendy | Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more permanent from July 2027 with stock options New consumer app, built to become a daily habit: beta from 1 March 2027 in France, Switzerland and Belgium; launch there end of August 2027, rest of Europe and the US mid-November 2027. Self-funded until a funding round in 2027. The founder builds most of it with Claude Code; you review it in January, run the beta March–May while preparing the launch connections, and from July we keep one or both in a more permanent role, half- or full-time. Two separate engineers, each running their own side, checking each other's work weekly against clear KPIs. One of you reachable every day during the beta. Apply by 22 Dec: info@serendy.ai, \"Mobile\" or \"Backend\" in the subject."
+    },
+    {
+      "id": 50818380,
+      "created_at": "2026-12-09",
+      "url": "https://news.ycombinator.com/item?id=50818380",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https://talentg.io HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com Subject: Senior Full Stack Developer - Your Name. In the proposal: who you are, what you have built, your GitHub link and portfolio. TalentGro Global is an edtech company. We help schools, colleges and universities map each learner's strengths and build career-ready skills. We are hiring one Senior Full Stack Developer. You build full features from database to screen, ship AI features (agents, MCP servers) into every product, release with zero downtime, and keep our School, Campus and App portals fast, secure and affordable. Stack: Next.js, React, TypeScript, Node.js, PostgreSQL, Drizzle, Redis, AWS, Cloudflare, Docker, GitHub Actions, Turborepo, Claude Code, Anthropic and OpenAI APIs. 3+ years in edtech, joining within 30 days. 1 opening. HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.com"
+    },
+    {
+      "id": 50824515,
+      "created_at": "2026-12-09",
+      "url": "https://news.ycombinator.com/item?id=50824515",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "Hi James, I came across your Hacker News post and was particularly interested in your vision of finding an engineer who can take ownership of a product from end to end. I’m Youssef, a Software Engineer currently working at CalibtOS, a German software development and consulting company. My experience spans full-stack development, software architecture, requirements engineering, quality engineering, CI/CD, and technical delivery, with hands-on experience in TypeScript, React, Node.js, NestJS, and PostgreSQL. What differentiates me is my approach to engineering. I enjoy challenging assumptions, understanding business objectives, investigating complex problems, and contributing to product decisions rather than simply implementing assigned tasks. I have also developed my own AI orchestration workflow using Claude Code, Codex, and Cursor to support research, architectural decisions, implementation, independent review, and automated verification. I’m particularly excited about joining a pre-launch product where I can take meaningful ownership, contribute directly to its growth, and become genuinely invested in its success. I’m based in Egypt and open to a full-time remote contractor arrangement. I’d love to have a conversation, learn more about your vision, and demonstrate what I can bring through a technical assessment. I’ve attached my CV for your consideration. Best regards, Yousse"
+    },
+    {
+      "id": 50828528,
+      "created_at": "2026-12-09",
+      "url": "https://news.ycombinator.com/item?id=50828528",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "SEEKING WORK | Remote (CET / UTC+1) | Async-first Python / Data Engineer & Technical DACH Localization / AI QA Specialist (10+ yrs). - Python, Data & Web Engineering: Production Python, ETL/scraping, statistical & time-series/changepoint modeling, TypeScript/React/Next.js, Fastify/REST APIs, Turso/SQL, Stripe, GitHub Actions CI/CD. Built & shipped naturespen.com (15 deterministic DACH localization/compliance checkers + open-source npm CLIs & GitHub Actions) and flipeye.de (DACH resale pricing/comps intelligence platform with live eBay API & vision pipelines). - Localization, MTPE & DACH QA (DE native, EN/RU near-native, FR fluent): Technical, SaaS, finance, and medical/life-sciences translation, LQA, and high-throughput MTPE (Trados Studio 2022 RWS L3, MemoQ, Smartcat). Past client work includes Siemens, Fujitsu, Apple/Beats, KIA, TenneT, Eurofins Genomics, ABBYY, and Synergium. - AI / LLM Evaluation: Prompt engineering, rubric design, multimodal/MT quality auditing, and technical QA since 2016. Available immediately for fixed-price sprints, 24–48h urgent fixes/audits, or ongoing freelance contracts (B2B invoice / SEPA Instant / Wise). Portfolio: https://www.naturespen.com | https://flipeye.de GitHub: https://github.com/Rage47 ProZ: https://www.proz.com/profile/2342144 LinkedIn: https://www.linkedin.com/in/alex-rotar-b9190b282/ Email: alexrotar97@icloud.com"
+    },
+    {
+      "id": 50843259,
+      "created_at": "2026-12-10",
+      "url": "https://news.ycombinator.com/item?id=50843259",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "ALBERT | REMOTE, ALMOST ANYWHERE | New grads who’ve SHIPPED AI features (max 2 years out of school) + Principal/Distinguished engineers for net-new consumer products | senior track up to ~$750k cash plus meaningful equity Consumer fintech, 20M+ users, profitable 4+ years, 3.6-year average tenure. People stay because the work is good and the people are sharp. We hire like a barbell: exceptional builders at the top, exceptional builders at the start, nothing in the middle. NEW GRADS (0 to 2 years out): We care that you’ve already shipped something with an LLM in it that real people used, and you can show us the link. You haven’t learned to hedge or wait for a ticket yet. Come here before a big company sands that off you. You’ll ship to 20M users in your first weeks, working directly with the principal engineers below. PRINCIPAL/DISTINGUISHED: Building net-new consumer products from zero. Top fraction of a percentile in craft. Builds for fun and ships prototypes on weekends. Owns 0 to 1 end-to-end. Founding engineer experience is a strong signal. Allergic to politics and bureaucracy. Both tracks: comp that beats the market (base, year-end bonus, meaningful 401(k) match, meaningful equity in a profitable unicorn), platinum PPO for your whole family, small senior-heavy teams with no layers, full transparency on business metrics, catered lunches, wellness stipend, offsites. Stack: py"
+    },
+    {
+      "id": 50858355,
+      "created_at": "2026-12-11",
+      "url": "https://news.ycombinator.com/item?id=50858355",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "UPDATE (Dec 18): Applications for the Lead Full Stack Engineer role will close at 11:59 p.m. on Sunday, December 20 (Anywhere on Earth time). The Head of Engineering and Head of Applied AI roles remain open. Global Development Incubator (GDI) | Head of Engineering, Head of Applied AI, Lead Full Stack Engineer | REMOTE (global; London hub preferred) | Full-time GDI is incubating a new initiative, launching Q1 2027, that helps governments in low- and middle-income countries use AI to improve public services. We're building a non-commercial, mostly open-source team that works directly with governments to find high-value problems, build and deploy AI tools, and hand them over. The initiative is co-founded by Shahrukh Wani ( https://www.linkedin.com/in/shahrukhwani/ ) and Oliver Hanney ( https://www.linkedin.com/in/oliver-hanney-114822151/ ), who are joined on the founding leadership team by Joanne Ke Edelman ( https://www.linkedin.com/in/jkedelman/ ) and Laura Gilbert ( https://www.linkedin.com/in/dr-laura-gilbert/ ). We're looking for people who have shipped production AI systems and want to use that for public good: hands-on engineers for the engineering roles, and for Head of Applied AI, someone who can turn government problems into AI tools that actually get adopted. No visa sponsorship. Up to 20% travel. Head of Engineering: https://jobs.ashbyhq.com/GDI/96aae89c-4214-46e6-b5c5"
+    },
+    {
+      "id": 50893107,
+      "created_at": "2026-12-14",
+      "url": "https://news.ycombinator.com/item?id=50893107",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "half radiation llc | offensive security / red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook infrastructure. we operate as an ai-native engineering team - coding agents write most of our boilerplate, so we ship fast and need an attacker-minded security engineer to break our systems before anyone else does. stack: python, typescript/next.js, postgresql, cloudflare workers/r2, linux. what you'll break and harden: - source-assisted white-box auditing and exploit chaining across multi-tenant apis, auth/session boundaries, postgres rls, ssrf, race conditions, and webhook signature/replay bypasses. - adversarial red teaming of llm/agent tool-use pipelines (prompt injection, indirect data exfiltration, mcp/tool-call abuse, sandbox/container escapes). - ai-assisted variant analysis, custom fuzzing harnesses, reproducible exploit pocs, and automated ci regression gates so patched bug classes stay dead. ai-native workflow preferred: you use llms, custom scripts, and fuzzers to audit codebases at machine speed - no compliance theater, no grc spreadsheets, no meetings, no slop. hard filter (0 exceptions): you must have shipped or broken something in the real world and have verifiable receipts - either published cves/bug-bounty write-ups or a live product/stripe-monetized tool you built yourself. no autom"
+    },
+    {
+      "id": 50916734,
+      "created_at": "2026-12-16",
+      "url": "https://news.ycombinator.com/item?id=50916734",
+      "is_flutter": false,
+      "is_strict_us": false,
+      "text": "Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical problem-solving capabilities. We're looking for experienced software developers to contribute to programming-focused AI projects. Work includes writing code examples, reviewing AI-generated code, creating programming challenges and test cases, and evaluating model responses. We're open to full-stack, backend, frontend, and other software engineering backgrounds. Strong proficiency in Python, JavaScript, TypeScript, Go, Rust, Java, C++, or other programming languages is welcome. 3+ years of professional software development experience required. No prior AI or machine learning experience is necessary. Remote, flexible schedule, approximately 10–30 hours/week depending on project availability. Independent contractor engagement. Apply: Send your resume or LinkedIn profile and GitHub/portfolio (if available) to contact@oseanlabs.com. https://oseanlabs.com"
+    }
+  ]
+}

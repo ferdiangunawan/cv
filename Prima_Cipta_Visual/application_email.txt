@@ -1,0 +1,21 @@
+To: effendypatrick@visualexpert.co.id
+Subject: PCV Application – AI Product Engineer – Ferdian Gunawan
+Attachment: CV_Ferdian_Gunawan_software_engineer.pdf
+
+Hi Effendy,
+
+I'm Ferdian Gunawan, a Jakarta-based Software Engineer with 5+ years of experience building web/mobile apps, internal tools, and AI automations end-to-end. I'd love to apply for the AI Product Engineer role at PT Prima Cipta Visual.
+
+I work daily with AI-assisted development workflows (Claude, Codex, Gemini, MCP, and agent loops) and have shipped LLM and n8n automations, a PostgreSQL (pgvector) RAG system, Next.js/Vue web apps, and internal AI agent tooling independently.
+
+Portfolio & shipped apps:
+- Freelance portfolio (AI, web & mobile): https://craftgit.com
+- Professional apps: Kick Avenue, Dealls, and Majoo (Google Play & App Store)
+- GitHub & AI tooling: https://github.com/ferdiangunawan
+
+My CV is attached. Happy to demo my AI projects and chat further anytime.
+
+Best regards,
+Ferdian Gunawan
+(+62) 856-786-3202 | ferdiangunawan18@gmail.com
+https://linkedin.com/in/ferdiangunawan

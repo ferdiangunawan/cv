@@ -1,0 +1,21 @@
+To: AssistX Enterprise Hiring Team
+Subject: Application - Software Engineer (Mobile, Fullstack Web & AI) - Ferdian Gunawan
+
+Dear AssistX Enterprise Hiring Team,
+
+I'm a Software Engineer with 5+ years of experience, with my strongest foundation in mobile. I have shipped Flutter apps for phones, tablets, and desktop to the App Store and Google Play.
+
+For web, I own the Next.js buying and seller flows at Kick Avenue. Through Craftgit, I also modernized the Smartven vending CMS from Nuxt to Vue 3 and built its Three.js 3D simulator for live machine monitoring and stock control.
+
+I am growing into AI engineering through applied work. At Craftgit, I built a RAG pipeline on PostgreSQL (pgvector) with a Go backend, plus Gemini and n8n automations for client operations.
+
+AssistX Vision joins all three areas, so it is a natural next step for me. I have attached my Software Engineer CV and would welcome a short conversation.
+
+Best regards,
+Ferdian Gunawan
+Jakarta, Indonesia
+(+62) 856-786-3202 | ferdiangunawan18@gmail.com
+https://linkedin.com/in/ferdiangunawan
+https://github.com/ferdiangunawan
+
+Attachment: CV_Ferdian_Gunawan_software_engineer.pdf

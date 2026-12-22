@@ -1,0 +1,206 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage[a4paper,left=0.55in,right=0.55in,top=0.38in,bottom=0.38in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage[hidelinks,pdfencoding=auto,psdextra]{hyperref}
+
+% Clean Professional Color Palette (Deep Tech Slate Blue Accent)
+\definecolor{primary}{RGB}{12, 74, 110}        % Deep Tech Slate / Cyan Accent
+\definecolor{darkgray}{RGB}{30, 30, 30}
+\definecolor{textgray}{RGB}{50, 50, 50}
+\definecolor{linegray}{RGB}{180, 180, 180}
+\definecolor{linkblue}{RGB}{0, 95, 160}
+
+\color{darkgray}
+
+% PDF Metadata for ATS Scanning
+\hypersetup{
+    pdftitle={Ferdian Gunawan - Software Engineer Resume},
+    pdfauthor={Ferdian Gunawan},
+    pdfsubject={Software Engineer - Backend, AI Engineering, Fullstack, and Mobile},
+    pdfkeywords={Software Engineer, Backend Engineer, AI Engineer, Fullstack Engineer, Senior Software Engineer, TypeScript, JavaScript, Node.js, NestJS, Express, Python, FastAPI, Go, Golang, Laravel, PHP, RESTful APIs, WebSockets, MCP, Model Context Protocol, RAG, n8n, AI Agents, PostgreSQL, pgvector, MySQL, Redis, Supabase, Firebase, Database Transactions, Pessimistic Locking, Next.js, React, Vue.js, Nuxt.js, Three.js, Flutter, Dart, iOS, Swift, Android, Kotlin, Electron, FFI, AWS, Docker, Kubernetes, CI/CD, GitHub Actions, Codemagic, Sentry, Grafana, Crashlytics, Playwright, TCG Scanner, Kick Avenue, Smartven, Garapin, United Tractors}
+}
+
+% Section Title Formatting
+\titleformat{\section}
+  {\large\bfseries\color{primary}\uppercase}
+  {}{0em}
+  {}[\vspace{-0.35em}\rule{\textwidth}{0.85pt}\vspace{-0.35em}]
+
+\titlespacing*{\section}{0pt}{4pt}{1.8pt}
+
+% Bullet List Formatting
+\setlist[itemize]{
+  leftmargin=1.15em,
+  labelsep=0.45em,
+  itemsep=0.8pt,
+  parsep=0pt,
+  topsep=0.4pt,
+  partopsep=0pt
+}
+\renewcommand{\labelitemi}{\small\textbullet}
+\renewcommand{\baselinestretch}{0.95}
+
+\begin{document}
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%   HEADER
+%----------------------------------------------------------------------------------------
+\begin{center}
+    {\Huge \textbf{\color{primary}FERDIAN GUNAWAN}}\\[0.20em]
+    {\large \textbf{Software Engineer}}\\[0.20em]
+    {\small Backend \enspace$\bullet$\enspace AI Engineering \enspace$\bullet$\enspace Fullstack \enspace$\bullet$\enspace Mobile \enspace$\bullet$\enspace FDE}\\[0.30em]
+    \small
+    Jakarta, Indonesia \enspace$\bullet$\enspace 
+    (+62) 856-786-3202 \enspace$\bullet$\enspace 
+    \href{mailto:ferdiangunawan18@gmail.com}{\color{linkblue}ferdiangunawan18@gmail.com}\\[0.18em]
+    \href{https://linkedin.com/in/ferdiangunawan}{\color{linkblue}linkedin.com/in/ferdiangunawan} \enspace$\bullet$\enspace 
+    \href{https://github.com/ferdiangunawan}{\color{linkblue}github.com/ferdiangunawan}
+\end{center}
+\vspace{-0.75em}
+
+%----------------------------------------------------------------------------------------
+%   PROFESSIONAL SUMMARY
+%----------------------------------------------------------------------------------------
+\section{Professional Summary}
+\normalsize
+\textbf{Software Engineer with 5+ years of experience}, strongest in \textbf{Flutter across mobile and desktop}. Delivers fullstack with \textbf{Go, Node.js, and Next.js}, and works as an \textbf{AI Engineer and Forward Deployed Engineer} on \textbf{RAG systems and client-embedded automation}. Led application architecture and production releases across e-commerce, HR tech, and smart vending.
+
+%----------------------------------------------------------------------------------------
+%   CORE TECHNICAL COMPETENCIES
+%----------------------------------------------------------------------------------------
+\section{Technical Skills}
+\normalsize
+\begin{itemize}[leftmargin=0em,label={}]
+    \item \textbf{Backend \& APIs:} Node.js (NestJS, Express), TypeScript, JavaScript, Python (FastAPI), Go, Laravel, REST, WebSockets.
+    \item \textbf{AI Workflows \& Automation:} MCP, agent skills, agent loops, RAG, Codex, Claude, Gemini, Orca, n8n.
+    \item \textbf{Databases \& Storage:} PostgreSQL, MySQL, Redis, Firestore, Supabase, Hive, SQL tuning, pessimistic locking.
+    \item \textbf{Observability \& Analytics:} Sentry, Grafana, Microsoft Clarity, Firebase Crashlytics, GA4.
+    \item \textbf{Mobile \& Desktop Applications:} Flutter, Electron, Dart, FFI, BLoC, Riverpod, Swift (iOS), Kotlin, MethodChannel, push notifications, deep links.
+    \item \textbf{Web Applications:} Next.js, Nuxt.js, Vue.js, React, Three.js, TypeScript, Tailwind CSS, PWAs.
+    \item \textbf{Cloud \& Authentication:} AWS (Amplify, Cognito, S3), Firebase, OAuth.
+    \item \textbf{Build \& Release:} CI/CD, GitHub Actions, Codemagic, Xcode Cloud, Fastlane, Shorebird, Railway deployments.
+    \item \textbf{Containers \& Orchestration:} Familiarity with Docker containers and Kubernetes.
+    \item \textbf{Embedded \& IoT Systems:} Arduino, LoRa, RS-232 serial, MQTT, HTTP, sensor telemetry.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   WORK EXPERIENCE (PAGE 1)
+%----------------------------------------------------------------------------------------
+\section{Work Experience}
+\normalsize
+
+\noindent\textbf{Kick Avenue} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Software Engineer} \hfill \textit{Mar 2026 --- Dec 2026}
+\begin{itemize}
+    \item Owned \textbf{Laravel selling, disbursement, and offer workflows}; investigated backend production incidents with \textbf{Sentry and Grafana}, corrected transactional discrepancies, and delivered hotfixes.
+    \item \textbf{Bug resolution --- duplicate offers under concurrent requests} \textit{(anonymized details):} \textit{What users noticed:} duplicate offers were created for the same item when users tapped twice or retried on slow connections. \textit{Cause:} a check-then-insert race condition without an atomic transaction or row-level lock allowed overlapping requests to pass validation before the first write committed. \textit{Fix \& verification:} wrapped the workflow in a database transaction with \textbf{pessimistic row-level locking} and verified the fix post-deploy via \textbf{Grafana and Sentry}.
+    \item Built a \textbf{shared internal repository of AI agent skills and MCP tooling} for mobile and frontend development, code reviews, and releases.
+    \item Contributed to the \textbf{Python (FastAPI)} backend API for the \textbf{TCG scanner}.
+    \item Led \textbf{Flutter architecture, feature development, and the app revamp across the entire application}; raised \textbf{code review standards}, mentored engineers, and owned \textbf{App Store and Google Play releases}.
+    \item Owned \textbf{Next.js buying and seller flows}, including storefront and checkout improvements.
+\end{itemize}
+
+\vspace{0.15em}
+\noindent\textit{Software Engineer} \hfill \textit{Aug 2025 --- Feb 2026}
+\begin{itemize}
+    \item Revamped the \textbf{checkout UX flow} in the Flutter app using GA4 funnel insights; refactored checkout business logic, increasing checkout completion by \textbf{47\%}.
+    \item Resolved \textbf{iOS-only OOM crashes, image rendering issues, and scroll lag}; led the \textbf{Swift Package Manager migration} and adopted Android R8 shrinking and asset audits, reducing app size from approximately \textbf{119 MB to 68 MB}.
+    \item Implemented \textbf{push notifications with images} and a \textbf{custom debugging tool for developers and QA}; defined the \textbf{deep-link strategy} and built \textbf{contextual install banners} for web-to-app conversion, checkout, and affiliate features.
+    \item Automated mobile release workflows with \textbf{Fastlane} and delivered over-the-air updates using \textbf{Shorebird}.
+\end{itemize}
+
+\vspace{0.15em}
+\noindent\textbf{Craftgit} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{AI Engineer \& FDE (Part-time)} \hfill \textit{Mar 2025 --- Present}
+\begin{itemize}
+    \item Built \textbf{AI-powered operations system (IOMS)} with a \textbf{RAG pipeline on PostgreSQL (pgvector)}, \textbf{Go backend}, and \textbf{Flutter client}, deployed on \textbf{Railway}; stack spans \textbf{Go, Flutter, Node.js, Vue, Three.js, PostgreSQL (pgvector), and n8n}.
+    \item Embedded with hospital stakeholders for \textbf{RSBT Pangkalpinang}: scoped, deployed, and iterated on \textbf{automated doctor scheduling and patient notifications} with \textbf{n8n, Gemini, and WhatsApp API}.
+    \item Modernized the \textbf{Smartven vending CMS} via Craftgit: contributed to \textbf{Node.js (NestJS/Express) APIs} and \textbf{Playwright end-to-end tests}; migrated the \textbf{legacy Nuxt 3 CMS to Vue 3 + Vite (v2)} with \textbf{TypeScript and Tailwind CSS}, mirroring routes, permissions, and API contracts; built the \textbf{Three.js 3D simulator} (design upload, 4-side sticker mapping, live preview, snapshot export) across 11 machine models with \textbf{real-time monitoring and stock control}. Led scoping, architecture, and delivery with direct client collaboration.
+\end{itemize}
+
+\newpage
+
+%----------------------------------------------------------------------------------------
+%   WORK EXPERIENCE CONTINUED (PAGE 2)
+%----------------------------------------------------------------------------------------
+\section{Work Experience (Continued)}
+\normalsize
+
+\noindent\textbf{Dealls (YC W22)} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Mobile Engineer} \hfill \textit{Jan 2023 --- May 2025}
+\begin{itemize}
+    \item Developed attendance, leave, scheduling, and mentorship features for \textbf{Kantorku HRIS and Dealls Jobs, serving 100K+ active users}; completed the Flutter null-safety migration \textbf{2 months ahead of schedule}.
+    \item Restored \textbf{Google Play publishing for the legacy Sejuta Cita app} by upgrading \textbf{Flutter and Gradle} and developing \textbf{Flutter plugins}.
+    \item Implemented \textbf{GPS-based check-in and check-out}, retaining valid attendance records offline and synchronizing them when connectivity returned.
+    \item Set up build and release infrastructure with \textbf{Codemagic and GitHub Actions}, and integrated Firebase Crashlytics and Sentry for application monitoring.
+\end{itemize}
+
+\vspace{0.25em}
+\noindent\textbf{Majoo Indonesia} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Senior Mobile \& Desktop Engineer --- Merchant POS Solutions} \hfill \textit{Apr 2022 --- Jan 2023}
+\begin{itemize}
+    \item Built \textbf{POS cashier features} for desktop registers and tablets; used the \textbf{outbox pattern} to queue offline transactions and synchronize them through APIs when connectivity resumed.
+    \item Resolved \textbf{Bluetooth and socket communication issues} with thermal receipt printers through native platform integrations.
+    \item Migrated the Android codebase to \textbf{shared mobile and desktop applications} with iOS support; built reusable components for registers, tablets, and phones.
+\end{itemize}
+
+\vspace{0.25em}
+\noindent\textbf{Smartven} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Fullstack \& IoT Engineer} \hfill \textit{Jan 2022 --- Apr 2022}
+\begin{itemize}
+    \item Contributed to \textbf{Node.js/NestJS and Laravel backend services} supporting vending-machine inventory, dispense status, and telemetry through \textbf{REST and WebSocket APIs}.
+    \item Developed \textbf{desktop applications, Android kiosks, and web portals} for smart vending machines using Electron, Flutter, Vue.js, and Nuxt.js.
+    \item Integrated native libraries via \textbf{Foreign Function Interface (FFI)} and added \textbf{RS-232 serial communication} to desktop vending applications.
+    \item Built \textbf{offline transaction queues, IPC socket handling, and retry logic} to support vending operations and payment processing during connectivity interruptions.
+\end{itemize}
+
+\vspace{0.25em}
+\noindent\textbf{Garapin} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Tech Lead (Part-time / Contract)} \hfill \textit{Feb 2020 --- Jan 2023}
+\begin{itemize}
+    \item Developed \textbf{Node.js Firebase Cloud Functions} for order creation, PDF invoice generation, payment webhooks, and vendor notifications.
+    \item Built and deployed \textbf{B2B/B2C manufacturer e-commerce applications} for web and mobile using Next.js and Flutter.
+    \item Used \textbf{Firestore batched writes} and integrated JNE/SiCepat logistics and inventory synchronization APIs to automate order processing.
+\end{itemize}
+
+\vspace{0.25em}
+\noindent\textbf{United Tractors} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Research Engineer --- IoT \& Embedded Systems - Team Lead} \hfill \textit{Nov 2019 --- Nov 2021}
+\begin{itemize}
+    \item Built an \textbf{industrial IoT monitoring system} combining Arduino sensors, a \textbf{Node.js backend}, and mobile/web dashboards; won \textbf{1st place in the INTIM category} at the United Tractors Value Innovation Awards.
+    \item Integrated \textbf{LoRa wireless links and RS-232 serial interfaces} for equipment telemetry; processed sensor data over MQTT and HTTP for time-series dashboards and fault alerts.
+    \item Developed a \textbf{native Android learning management system (LMS)} using \textbf{Java and XML layouts}.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   FEATURED PRODUCTS & OPEN SOURCE
+%----------------------------------------------------------------------------------------
+\section{Open Source \& Developer Tools}
+\normalsize
+\begin{itemize}
+    \item \href{https://github.com/ferdiangunawan/debate-agent-mcp}{\color{linkblue}\textbf{debate-agent-mcp}} and \href{https://github.com/ferdiangunawan/rpi-stack}{\color{linkblue}\textbf{rpi-stack}}: Built MCP and workflow tools for AI-assisted code analysis, API contract verification, and development workflows.
+    \item \href{https://pub.dev/packages/adaptive_screen_flutter}{\color{linkblue}\textbf{adaptive\_screen\_flutter}}: Responsive layout utilities for mobile, web, and desktop applications.
+    \item \href{https://pub.dev/packages/virtual_keyboard_flutter}{\color{linkblue}\textbf{virtual\_keyboard\_flutter}}: Configurable on-screen keyboard for kiosks, POS registers, and embedded touch displays.
+    \item \href{https://marketplace.visualstudio.com/items?itemName=FerdianGunawan.dart-getter}{\color{linkblue}\textbf{Dart Getter}}: Published a VS Code extension that generates getters and setters for Dart classes.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   EDUCATION, CERTIFICATIONS & AWARDS
+%----------------------------------------------------------------------------------------
+\section{Education \& Certifications}
+\normalsize
+\noindent\textbf{Polytechnic of Astra} \hfill \textbf{Jakarta, Indonesia}\\
+\textit{Associate Degree / Diploma in Mechanical Engineering} \hfill \textit{Sep 2016 --- Sep 2019}
+\vspace{0.30em}
+\begin{itemize}
+    \item \textbf{Certifications:} Mobile Application Development, Swift iOS Engineering (Dicoding).
+    \item \textbf{Languages:} English (Professional Working Proficiency), Indonesian (Native).
+\end{itemize}
+
+\end{document}
