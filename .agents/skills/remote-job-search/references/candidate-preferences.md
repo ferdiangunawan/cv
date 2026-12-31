@@ -18,7 +18,7 @@ Use the files in this repository, resolving paths from the repository root:
 
 - `Result/CV_Ferdian_Gunawan_mobile.tex` and `CV_Ferdian_Gunawan_mobile.pdf`: senior Flutter applications. This CV also covers backend, Next.js, Nuxt.js, Three.js, and AI workflows.
 - `Result/CV_Ferdian_Gunawan_software_engineer.tex` and `CV_Ferdian_Gunawan_software_engineer.pdf`: broader software/fullstack roles (Flutter, Laravel, Next.js, Nuxt.js, Three.js).
-- `Result/CV_Ferdian_Gunawan_Engineer.tex` and `CV_Ferdian_Gunawan_Engineer.pdf`: software plus IoT, embedded, and research roles (ESP8266, LoRa, RS-232, MQTT).
+- `Result/CV_Ferdian_Gunawan_Engineer.tex` and `CV_Ferdian_Gunawan_IoT.pdf`: software plus IoT, embedded, and research roles (ESP8266, LoRa, RS-232, MQTT).
 
 Filenames and claims can change. Locate the latest versions instead of relying on obsolete Fullstack filenames. Check that a selected root PDF matches its generated copy under `Result/` before sharing.
 

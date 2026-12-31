@@ -17,7 +17,9 @@ build-se:
 
 build-engineer:
 	@$(TECTONIC) Result/CV_Ferdian_Gunawan_Engineer.tex
-	@cp Result/CV_Ferdian_Gunawan_Engineer.pdf CV_Ferdian_Gunawan_Engineer.pdf
+	@mv Result/CV_Ferdian_Gunawan_Engineer.pdf Result/CV_Ferdian_Gunawan_IoT.pdf
+	@cp Result/CV_Ferdian_Gunawan_IoT.pdf CV_Ferdian_Gunawan_IoT.pdf
+	@rm -f CV_Ferdian_Gunawan_Engineer.pdf
 	@$(MAKE) sync
 
 build: build-mobile build-se build-engineer
